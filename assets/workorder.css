@@ -1,0 +1,407 @@
+/* Zeplanix Flow – werkbon, eerst voor de gsm (grote tikvlakken, één kolom), ook gebruikt op de klantpagina. */
+.zfw {
+	max-width: 760px;
+}
+.zfw-card {
+	margin: 0 0 14px;
+}
+.zfw-card h2 small {
+	margin-left: 6px;
+	color: var(--zfa-mute, #66736f);
+	font-weight: 500;
+}
+.zfw-head h1 {
+	font-size: 24px;
+}
+.zfw-inline {
+	display: inline;
+	margin: 0;
+}
+.zfw-tabs {
+	display: flex;
+	gap: 6px;
+}
+.zfw-tabs a {
+	padding: 7px 14px;
+	border: 1px solid var(--zfa-line, #e3e8e6);
+	border-radius: 999px;
+	background: #fff;
+	color: inherit;
+	text-decoration: none;
+}
+.zfw-tabs a.is-on {
+	border-color: var(--zfa-acc, #0e7c66);
+	background: var(--zfa-acc, #0e7c66);
+	color: #fff;
+}
+.zfw-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.zfw-list li {
+	margin: 0 0 10px;
+}
+.zfw-list a {
+	display: grid;
+	gap: 2px;
+	padding: 14px 16px;
+	border: 1px solid var(--zfa-line, #e3e8e6);
+	border-radius: 14px;
+	background: #fff;
+	color: inherit;
+	text-decoration: none;
+	box-shadow: var(--zfa-shadow);
+}
+.zfw-list a:focus,
+.zfw-list a:hover {
+	border-color: var(--zfa-acc, #0e7c66);
+}
+.zfw-list-top {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 8px;
+}
+.zfw-list small {
+	color: var(--zfa-mute, #66736f);
+}
+.zfw-st-planned {
+	background: #eef3ff;
+	color: #2a4a9a;
+}
+.zfw-st-in_progress {
+	background: #fff3d6;
+	color: #7a5300;
+}
+.zfw-st-done {
+	background: #dff3ea;
+	color: #0b5c45;
+}
+.zfw-st-cancelled {
+	background: #fbeaea;
+	color: #b4232a;
+}
+.zfw-x-pending {
+	background: #fff3d6;
+	color: #7a5300;
+}
+.zfw-x-accepted {
+	background: #dff3ea;
+	color: #0b5c45;
+}
+.zfw-x-declined {
+	background: #fbeaea;
+	color: #b4232a;
+}
+.zfw-info .zfa-dl a {
+	color: var(--zfa-acc, #0e7c66);
+	font-weight: 600;
+}
+.zfw-info .zfa-message {
+	margin-top: 12px;
+}
+.zfw-tasks,
+.zfw-lines {
+	margin: 0 0 6px;
+	padding: 0;
+	list-style: none;
+}
+.zfw-tasks li,
+.zfw-lines li {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 10px 0;
+	border-bottom: 1px solid var(--zfa-line, #e3e8e6);
+}
+.zfw-l {
+	flex: 1;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+.zfw-l small {
+	display: block;
+	color: var(--zfa-mute, #66736f);
+}
+.zfw-a {
+	font-weight: 600;
+	white-space: nowrap;
+}
+.zfw-tick {
+	display: inline-block;
+	flex: none;
+	width: 34px;
+	height: 34px;
+	padding: 0;
+	border: 2px solid #b9c4c0;
+	border-radius: 10px;
+	background: #fff;
+	cursor: pointer;
+	vertical-align: middle;
+}
+.is-done .zfw-tick {
+	border-color: var(--zfa-acc, #0e7c66);
+	background: var(--zfa-acc, #0e7c66) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 22px no-repeat;
+}
+.is-done .zfw-l {
+	color: var(--zfa-mute, #66736f);
+	text-decoration: line-through;
+}
+.zfw-x {
+	width: 34px;
+	height: 34px;
+	border: 1px solid var(--zfa-line, #e3e8e6);
+	border-radius: 50%;
+	background: #fff;
+	color: #b4232a;
+	font-size: 18px;
+	line-height: 1;
+	cursor: pointer;
+}
+.zfw-clock {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	margin: 0 0 10px;
+}
+.zfw-clock.is-on {
+	padding: 12px 14px;
+	border-radius: 12px;
+	background: #fff3d6;
+	color: #5c3f00;
+}
+.zfa-btn.zfw-big {
+	min-height: 52px;
+	padding: 0 24px;
+	font-size: 16px;
+}
+.zfw-add {
+	margin-top: 10px;
+}
+.zfw-add summary {
+	padding: 10px 0;
+	color: var(--zfa-acc, #0e7c66);
+	font-weight: 650;
+	cursor: pointer;
+}
+.zfw *,
+.zfw *::before,
+.zfw *::after {
+	box-sizing: border-box; /* niet leunen op de beheer-CSS van WordPress */
+}
+.zfw .zfa-field input,
+.zfw .zfa-field select,
+.zfw .zfa-field textarea {
+	font-family: inherit;
+	width: 100%;
+	max-width: none;
+	min-height: 44px;
+	font-size: 16px; /* geen inzoomen op iOS */
+}
+.zfw .zfa-field textarea {
+	padding: 10px 12px;
+	border: 1px solid var(--zfa-line, #e3e8e6);
+	border-radius: 10px;
+}
+.zfw-row,
+.zfw-row3 {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	gap: 10px;
+	align-items: end;
+}
+.zfw-row3 {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.zfw-ask {
+	margin: 12px 0;
+	padding: 14px;
+	border: 2px solid #f0c75e;
+	border-radius: 14px;
+	background: #fffaf0;
+}
+.zfw-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 10px;
+}
+.zfw-pad {
+	position: relative;
+	margin: 0 0 6px;
+	border: 1.5px dashed rgba(23, 32, 29, 0.3);
+	border-radius: 14px;
+	background: #fbfcfb linear-gradient(to top, transparent 22%, rgba(23, 32, 29, 0.22) 22%, rgba(23, 32, 29, 0.22) calc(22% + 1px), transparent calc(22% + 1px));
+	overflow: hidden;
+}
+.zfw-pad.zf-invalid {
+	border-color: #b4232a;
+}
+.zfw-pad canvas {
+	display: block;
+	width: 100%;
+	touch-action: none;
+	cursor: crosshair;
+}
+.zfw-link {
+	padding: 4px 10px;
+	border: 1px solid var(--zfa-line, #e3e8e6);
+	border-radius: 999px;
+	background: #fff;
+	color: inherit;
+	font: inherit;
+	font-size: 13px;
+	cursor: pointer;
+}
+.zfw-pad .zfw-link {
+	position: absolute;
+	top: 8px;
+	right: 8px;
+}
+.zfw-danger {
+	color: #b4232a;
+}
+.zfw-file {
+	display: block;
+	margin: 0 0 10px;
+}
+.zfw-file input {
+	display: block;
+	width: 100%;
+	font-size: 16px;
+}
+.zfw-file span {
+	display: block;
+	margin-top: 4px;
+	color: var(--zfa-mute, #66736f);
+}
+.zfw-copy {
+	width: 100%;
+	margin-top: 10px;
+	font-size: 14px;
+}
+.zfw-total a,
+.zfw-closed a {
+	color: var(--zfa-acc, #0e7c66);
+	font-weight: 600;
+}
+.zfw-total .zfa-dl dd {
+	margin: 0;
+	text-align: right;
+}
+.zfw-finish {
+	border: 2px solid var(--zfa-acc, #0e7c66);
+}
+.zfw-closed {
+	border: 2px solid #9fd8c4;
+	background: #f4fbf8;
+}
+.zfw-sign .zfa-check {
+	margin: 0 0 12px;
+}
+/* Klantpagina */
+.zfw-client .zfw-sign {
+	margin-top: 18px;
+}
+.zfw-client .zfw-decline {
+	margin-top: 18px;
+}
+.zfw-client .zfw-decline summary {
+	color: var(--zf-mute, #5e6b67);
+	cursor: pointer;
+}
+.zfw-client .zf-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin: 0 0 12px;
+}
+.zfw-client .zf-field input,
+.zfw-client .zf-field textarea {
+	min-height: 44px;
+	padding: 8px 12px;
+	border: 1px solid var(--zf-line, rgba(23, 32, 29, 0.14));
+	border-radius: 10px;
+	font: inherit;
+}
+.zf-alert.zf-ok {
+	background: #e3f4ef;
+	color: #0b5c45;
+}
+@media (max-width: 782px) {
+	.zfw.wrap {
+		margin-right: 10px;
+	}
+	.zfw .zfa-card {
+		padding: 16px 14px;
+	}
+	.zfw-row3 {
+		grid-template-columns: 1fr 1fr;
+	}
+	.zfw-row3 .zfa-field:first-child {
+		grid-column: 1 / -1;
+	}
+}
+
+/* 0.11.0: regel wijzigen, werk al gedaan op een andere werkbon, foto's in de pdf */
+.zfw-tasks li,
+.zfw-lines li {
+	flex-wrap: wrap;
+}
+.zfw-edit {
+	flex: 1 0 100%;
+	margin: -4px 0 0 46px;
+}
+.zfw-lines .zfw-edit {
+	margin-left: 0;
+}
+.zfw-edit summary {
+	display: inline-block;
+	padding: 4px 0;
+	color: var(--zfa-acc, #0e7c66);
+	font-size: 13px;
+	font-weight: 600;
+	cursor: pointer;
+}
+.zfw-edit form {
+	margin-top: 6px;
+	padding: 12px;
+	border: 1px solid var(--zfa-line, #e3e8e6);
+	border-radius: 12px;
+	background: #fbfcfb;
+}
+.is-elsewhere .zfw-tick {
+	border-style: dashed;
+	background: #f2f5f4;
+	cursor: default;
+}
+.is-elsewhere .zfw-l {
+	color: var(--zfa-mute, #66736f);
+}
+.zfa-files li.zfw-photo-item {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 4px;
+}
+.zfw-pdf {
+	padding: 4px 10px;
+	border: 1px solid var(--zfa-line, #e3e8e6);
+	border-radius: 999px;
+	background: #fff;
+	color: var(--zfa-mute, #66736f);
+	font-size: 12px;
+	line-height: 1.4;
+	cursor: pointer;
+}
+.zfw-pdf.is-on {
+	border-color: var(--zfa-acc, #0e7c66);
+	color: var(--zfa-acc, #0e7c66);
+	font-weight: 600;
+}
+small.zfw-pdf {
+	cursor: default;
+}

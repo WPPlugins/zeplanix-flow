@@ -1,0 +1,230 @@
+/* Zeplanix Flow – offertes in het beheer (aanvulling op admin.css). */
+.zfa-stage-accepted,
+.zfq-st-accepted {
+	background: #dcf3ea;
+	color: #0b5d4d;
+}
+.zfq-st-draft {
+	background: #eef0ef;
+	color: #46524e;
+}
+.zfq-st-sent {
+	background: #e5effc;
+	color: #1f4f8f;
+}
+.zfq-st-declined,
+.zfq-st-expired {
+	background: #fbe7e8;
+	color: #8c1c22;
+}
+.zfq-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 320px;
+	gap: 18px;
+	align-items: start;
+}
+@media (max-width: 1100px) {
+	.zfq-layout {
+		grid-template-columns: 1fr;
+	}
+}
+.zfq-form .zfa-card,
+.zfq-side .zfa-card {
+	margin: 0 0 16px;
+}
+.zfq-grow {
+	flex: 1 1 320px;
+}
+.zfq-form .zfa-field input[type=text],
+.zfq-form .zfa-field textarea {
+	width: 100%;
+}
+.zfq-ed td,
+.zfq-ed th {
+	padding: 6px 6px;
+	vertical-align: top;
+}
+.zfq-ed textarea,
+.zfq-ed input,
+.zfq-ed select {
+	width: 100%;
+	min-width: 0;
+	box-sizing: border-box;
+}
+.zfq-ed .zfq-desc {
+	min-width: 220px;
+	width: 46%;
+}
+.zfq-ed .zfq-q {
+	width: 64px;
+}
+.zfq-ed .zfq-u {
+	width: 80px;
+}
+.zfq-ed .zfq-v {
+	width: 78px;
+}
+.zfq-ed .zfq-v select {
+	min-width: 70px;
+	padding-right: 20px;
+}
+.zfq-ed .zfq-p {
+	width: 100px;
+}
+.zfq-ed .zfq-c {
+	width: 100px;
+}
+.zfq-ed .zfq-c input {
+	background: #fffbea;
+}
+.zfq-ed.zfq-has-cost .zfq-desc {
+	width: auto;
+	min-width: 160px;
+}
+.zfq-ed.zfq-has-cost .zfq-p {
+	width: 100px;
+}
+.zfq-ed.zfq-has-cost .zfq-c {
+	width: 84px;
+}
+.zfq-n {
+	text-align: right !important;
+	white-space: nowrap;
+}
+.zfq-tot {
+	padding-top: 12px !important;
+	font-weight: 600;
+}
+.zfq-rm {
+	border: 0;
+	background: none;
+	color: #8c1c22;
+	font-size: 20px;
+	line-height: 1;
+	cursor: pointer;
+	padding: 6px;
+}
+.zfq-addbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 10px 0 0;
+}
+.zfq-addbar select {
+	max-width: 280px;
+}
+.zfq-pkg {
+	margin: 0 0 16px;
+	padding: 14px;
+	border: 1px solid rgba(23, 32, 29, 0.14);
+	border-radius: 12px;
+	background: #fafcfb;
+}
+.zfq-pkg-h {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 0 0 8px;
+}
+.zfq-pkg-h input {
+	flex: 1 1 auto;
+	font-weight: 600;
+	font-size: 15px;
+}
+.zfq-pkg-n {
+	display: inline-grid;
+	place-items: center;
+	width: 26px;
+	height: 26px;
+	border-radius: 50%;
+	background: #0e7c66;
+	color: #fff;
+	font-weight: 700;
+	flex: 0 0 auto;
+}
+.zfq-pkg > textarea {
+	width: 100%;
+	margin: 0 0 8px;
+}
+.zfq-rmpkg {
+	color: #8c1c22 !important;
+	white-space: nowrap;
+}
+.zfq-totals td,
+.zfq-totals th {
+	padding: 8px 10px;
+}
+.zfq-internal {
+	border-left: 4px solid #d9a400;
+}
+.zfq-actions {
+	position: sticky;
+	bottom: 0;
+	z-index: 5;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	padding: 12px 0;
+	background: #f0f0f1;
+}
+.zfq-newbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 12px;
+	margin: 0 0 16px;
+}
+.zfq-newbar .zfa-field {
+	margin: 0;
+	flex: 1 1 320px;
+}
+.zfq-newbar select {
+	width: 100%;
+	max-width: none;
+}
+.zfq-accepted p {
+	margin: 4px 0 8px;
+}
+.zfq-card .zfq-plan {
+	margin-top: 6px;
+}
+.zfq-sigimg {
+	display: block;
+	width: 100%;
+	max-width: 360px;
+	margin-top: 10px;
+	border: 1px dashed rgba(23, 32, 29, 0.25);
+	border-radius: 10px;
+	background: #fbfcfb;
+}
+.zfq-admin .zf.zfq {
+	max-width: none;
+}
+.zfq-admin .zfq-total {
+	position: static;
+}
+.zfq-ed .zfq-q input {
+	min-width: 58px;
+}
+.zfq-ed .zfq-u input {
+	min-width: 74px;
+}
+/* C5: met de kostkolom mogen de koppen afbreken, zodat alle kolommen in de kaart passen. */
+.zfq-ed.zfq-has-cost thead th {
+	white-space: normal;
+	vertical-align: bottom;
+}
+.zfq-ed.zfq-has-cost .zfq-u {
+	width: 64px;
+}
+.zfq-ed.zfq-has-cost .zfq-tot {
+	white-space: nowrap;
+}
+.zfq-ed.zfq-has-cost th,
+.zfq-ed.zfq-has-cost td {
+	padding-left: 4px;
+	padding-right: 4px;
+}
+.zfq-ed.zfq-has-cost .zfq-desc {
+	min-width: 140px;
+}

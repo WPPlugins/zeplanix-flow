@@ -1,0 +1,5829 @@
+msgid ""
+msgstr "Project-Id-Version: Zeplanix Flow\nLanguage: nl_NL\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Flow"
+msgstr "Flow"
+
+msgid "Files"
+msgstr "Dossiers"
+
+msgid "You are not allowed to view this page."
+msgstr "Je hebt geen toegang tot deze pagina."
+
+msgid "Name, phone, address or number"
+msgstr "Naam, telefoon, adres of nummer"
+
+msgid "Search files"
+msgstr "Dossiers zoeken"
+
+msgid "Stage"
+msgstr "Fase"
+
+msgid "All stages"
+msgstr "Alle fasen"
+
+msgid "Search"
+msgstr "Zoeken"
+
+msgid "No files found."
+msgstr "Geen dossiers gevonden."
+
+msgid "No requests yet."
+msgstr "Nog geen aanvragen."
+
+msgid "Place the request form on a page with the shortcode %s. Every request becomes a file here."
+msgstr "Zet het aanvraagformulier op een pagina met de shortcode %s. Elke aanvraag wordt hier een dossier."
+
+msgid "Number"
+msgstr "Nummer"
+
+msgid "Customer"
+msgstr "Klant"
+
+msgid "Subject"
+msgstr "Onderwerp"
+
+msgid "Updated"
+msgstr "Bijgewerkt"
+
+msgid "Possible duplicate"
+msgstr "Mogelijk dubbel"
+
+msgid "File not found."
+msgstr "Dossier niet gevonden."
+
+msgid "All files"
+msgstr "Alle dossiers"
+
+msgid "This customer sent another request recently. Check whether it is the same question:"
+msgstr "Deze klant stuurde onlangs nog een aanvraag. Kijk of het om dezelfde vraag gaat:"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Phone"
+msgstr "Telefoon"
+
+msgid "Company"
+msgstr "Bedrijf"
+
+msgid "Address"
+msgstr "Adres"
+
+msgid "Request"
+msgstr "Aanvraag"
+
+msgid "Messages"
+msgstr "Berichten"
+
+msgid "No messages yet."
+msgstr "Nog geen berichten."
+
+msgid "History"
+msgstr "Geschiedenis"
+
+msgid "File created from the website form"
+msgstr "Dossier aangemaakt via het websiteformulier"
+
+msgid "Customer entered details that differ from the known details"
+msgstr "Klant vulde gegevens in die afwijken van de bekende gegevens"
+
+msgid "User"
+msgstr "Gebruiker"
+
+msgid "System"
+msgstr "Systeem"
+
+msgid "sent"
+msgstr "verzonden"
+
+msgid "not sent"
+msgstr "niet verzonden"
+
+msgid "sending"
+msgstr "wordt verzonden"
+
+msgid "scheduled"
+msgstr "gepland"
+
+msgid "Tell us what you need"
+msgstr "Vertel ons wat je nodig hebt"
+
+msgid "Sending…"
+msgstr "Bezig met versturen…"
+
+msgid "You can add at most %d files."
+msgstr "Je kunt maximaal %d bestanden toevoegen."
+
+msgid "Each file can be at most %d MB."
+msgstr "Elk bestand mag maximaal %d MB zijn."
+
+msgid "Your request could not be sent. Please try again."
+msgstr "Je aanvraag kon niet worden verstuurd. Probeer het opnieuw."
+
+msgid "Remove"
+msgstr "Verwijderen"
+
+msgid "Thank you, we received your request."
+msgstr "Bedankt, we hebben je aanvraag ontvangen."
+
+msgid "You will receive a confirmation by email. We will get back to you as soon as possible."
+msgstr "Je krijgt een bevestiging per e-mail. We nemen zo snel mogelijk contact met je op."
+
+msgid "Your reference:"
+msgstr "Je referentie:"
+
+msgid "Your request could not be sent. Please check the fields and try again."
+msgstr "Je aanvraag kon niet worden verstuurd. Controleer de velden en probeer het opnieuw."
+
+msgid "Website"
+msgstr "Website"
+
+msgid "First name"
+msgstr "Voornaam"
+
+msgid "Last name"
+msgstr "Achternaam"
+
+msgid "Company (optional)"
+msgstr "Bedrijf (optioneel)"
+
+msgid "Street and number"
+msgstr "Straat en huisnummer"
+
+msgid "Postcode"
+msgstr "Postcode"
+
+msgid "City"
+msgstr "Gemeente"
+
+msgid "What can we do for you?"
+msgstr "Wat mogen we voor je doen?"
+
+msgid "Photos or documents (optional)"
+msgstr "Foto's of documenten (optioneel)"
+
+msgid "Add photos"
+msgstr "Foto's toevoegen"
+
+msgid "Up to %1$d files, %2$d MB each. JPG, PNG, WEBP or PDF."
+msgstr "Maximaal %1$d bestanden van elk %2$d MB. JPG, PNG, WEBP of PDF."
+
+msgid "I agree that my details are used to handle this request."
+msgstr "Ik ga ermee akkoord dat mijn gegevens gebruikt worden om deze aanvraag te behandelen."
+
+msgid "Send request"
+msgstr "Aanvraag versturen"
+
+msgid "New"
+msgstr "Nieuw"
+
+msgid "Quote"
+msgstr "Offerte"
+
+msgid "Planned"
+msgstr "Gepland"
+
+msgid "In progress"
+msgstr "In uitvoering"
+
+msgid "Completed"
+msgstr "Afgerond"
+
+msgid "Closed"
+msgstr "Afgesloten"
+
+msgid "Cancelled"
+msgstr "Geannuleerd"
+
+msgid "Too many requests in a short time. Please wait a few minutes."
+msgstr "Te veel aanvragen op korte tijd. Wacht een paar minuten."
+
+msgid "Please enter your name."
+msgstr "Vul je naam in."
+
+msgid "Please enter a valid email address."
+msgstr "Vul een geldig e-mailadres in."
+
+msgid "Please tell us briefly what we can do for you."
+msgstr "Vertel kort wat we voor je mogen doen."
+
+msgid "Please agree that we use your details to handle your request."
+msgstr "Geef toestemming om je gegevens te gebruiken voor je aanvraag."
+
+msgid "Please check the highlighted fields."
+msgstr "Controleer de aangeduide velden."
+
+msgid "We received your request (%s)"
+msgstr "We hebben je aanvraag ontvangen (%s)"
+
+msgid "Hello %s,"
+msgstr "Hallo %s,"
+
+msgid "Thank you for your request. We will get back to you as soon as possible."
+msgstr "Bedankt voor je aanvraag. We nemen zo snel mogelijk contact met je op."
+
+msgid "Your reference: %s"
+msgstr "Je referentie: %s"
+
+msgid "New request %1$s from %2$s"
+msgstr "Nieuwe aanvraag %1$s van %2$s"
+
+msgid "Open the file"
+msgstr "Open het dossier"
+
+msgid "A file could not be uploaded."
+msgstr "Een bestand kon niet worden geüpload."
+
+msgid "Only photos (JPG, PNG, WEBP) and PDF files are allowed."
+msgstr "Alleen foto's (JPG, PNG, WEBP) en pdf-bestanden zijn toegestaan."
+
+msgid "You are not allowed to view this file."
+msgstr "Je hebt geen toegang tot dit bestand."
+
+msgid "The change could not be saved. Nothing was changed."
+msgstr "De wijziging kon niet worden opgeslagen. Er is niets veranderd."
+
+msgid "File"
+msgstr "Dossier"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Free"
+msgstr "Gratis"
+
+msgid "Settings saved."
+msgstr "Instellingen opgeslagen."
+
+msgid "Your business"
+msgstr "Je zaak"
+
+msgid "Business name in emails"
+msgstr "Bedrijfsnaam in e-mails"
+
+msgid "Send new requests to"
+msgstr "Nieuwe aanvragen sturen naar"
+
+msgid "Country (for phone numbers)"
+msgstr "Land (voor telefoonnummers)"
+
+msgid "Uploads"
+msgstr "Bestanden"
+
+msgid "Maximum number of files per request"
+msgstr "Maximaal aantal bestanden per aanvraag"
+
+msgid "Maximum size per file (MB)"
+msgstr "Maximale grootte per bestand (MB)"
+
+msgid "Customer files are stored in a protected folder and can only be opened by signed-in staff."
+msgstr "Bestanden van klanten staan in een beschermde map en kunnen alleen door aangemelde medewerkers geopend worden."
+
+msgid "Privacy"
+msgstr "Privacy"
+
+msgid "Delete all Flow data (files, customers, documents and uploads) when Flow is deleted. Off by default: a reinstall keeps everything."
+msgstr "Alle Flow-gegevens (dossiers, klanten, documenten en bestanden) wissen wanneer de software wordt verwijderd. Standaard uit: bij een herinstallatie is niets kwijt."
+
+msgid "Customers can ask for their data via Tools › Export Personal Data and Tools › Erase Personal Data; Flow takes part in both."
+msgstr "Klanten kunnen hun gegevens opvragen of laten wissen via Extra › Persoonsgegevens exporteren en Extra › Persoonsgegevens wissen; Flow doet bij beide mee."
+
+msgid "Save settings"
+msgstr "Instellingen opslaan"
+
+msgid "Zeplanix Flow"
+msgstr "Zeplanix Flow"
+
+msgid "Customer details"
+msgstr "Klantgegevens"
+
+msgid "VAT number"
+msgstr "Btw-nummer"
+
+msgid "Addresses"
+msgstr "Adressen"
+
+msgid "Requests and files"
+msgstr "Aanvragen en dossiers"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Attachments"
+msgstr "Bijlagen"
+
+msgid "(erased)"
+msgstr "(gewist)"
+
+msgid "Payment records were kept without personal details because of the legal retention period for accounting."
+msgstr "Betalingen zijn bewaard zonder persoonsgegevens, vanwege de wettelijke bewaartermijn voor de boekhouding."
+
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+msgid "%1$s has arrived (%2$s)"
+msgstr "%1$s is aangekomen (%2$s)"
+
+msgid "%d at the same time"
+msgstr "%d tegelijk"
+
+msgid "%s paid"
+msgstr "%s betaald"
+
+msgid "A service that is paid online needs a price."
+msgstr "Een dienst die online betaald wordt, heeft een prijs nodig."
+
+msgid "Absence saved. Check the appointments below."
+msgstr "Afwezigheid opgeslagen. Bekijk de afspraken hieronder."
+
+msgid "Add"
+msgstr "Toevoegen"
+
+msgid "Add location"
+msgstr "Vestiging toevoegen"
+
+msgid "Add services first."
+msgstr "Voeg eerst diensten toe."
+
+msgid "Add to calendar"
+msgstr "In mijn agenda zetten"
+
+msgid "Add yourself or your first team member to start taking bookings."
+msgstr "Voeg jezelf of je eerste medewerker toe om boekingen te ontvangen."
+
+msgid "Affected appointments of %1$s: %2$d"
+msgstr "Geraakte afspraken van %1$s: %2$d"
+
+msgid "Anything we should know? (optional)"
+msgstr "Iets dat we moeten weten? (niet verplicht)"
+
+msgid "Arrived"
+msgstr "Aangekomen"
+
+msgid "Ask customer to choose a new time"
+msgstr "Klant een nieuw moment laten kiezen"
+
+msgid "Ask for a new time"
+msgstr "Nieuw moment vragen"
+
+msgid "At my place"
+msgstr "Bij mij thuis of op locatie"
+
+msgid "At the customer (on location)"
+msgstr "Bij de klant (op locatie)"
+
+msgid "At your business"
+msgstr "In je zaak"
+
+msgid "At your place"
+msgstr "In de zaak"
+
+msgid "Available in Flow Pro: customers pay a deposit or the full amount when booking, with Bancontact, iDEAL or card."
+msgstr "Beschikbaar in Flow Pro: klanten doen een aanbetaling of betalen het volledige bedrag bij het boeken, met Bancontact, iDEAL of kaart."
+
+msgid "Awaiting payment"
+msgstr "Wacht op betaling"
+
+msgid "Back"
+msgstr "Terug"
+
+msgid "Book a new appointment"
+msgstr "Nieuwe afspraak maken"
+
+msgid "Book an appointment"
+msgstr "Afspraak maken"
+
+msgid "Booking page"
+msgstr "Boekingspagina"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Cancel appointment"
+msgstr "Afspraak annuleren"
+
+msgid "Cancelled by the customer: %1$s, %2$s"
+msgstr "Geannuleerd door de klant: %1$s, %2$s"
+
+msgid "Category (optional)"
+msgstr "Categorie (niet verplicht)"
+
+msgid "Change"
+msgstr "Wijzigen"
+
+msgid "Change time"
+msgstr "Ander moment kiezen"
+
+msgid "Changes are possible up to %d hours before the appointment. Please contact us."
+msgstr "Wijzigen kan tot %d uur voor de afspraak. Neem contact met ons op."
+
+msgid "Check in"
+msgstr "Aanmelden"
+
+msgid "Check the dates (at most two months)."
+msgstr "Controleer de data (maximaal twee maanden)."
+
+msgid "Check-in page (for the QR code at your desk)"
+msgstr "Aanmeldpagina (voor de QR-code aan je balie)"
+
+msgid "Choose"
+msgstr "Kiezen"
+
+msgid "Choose a new time"
+msgstr "Kies een nieuw moment"
+
+msgid "Choose a time."
+msgstr "Kies een moment."
+
+msgid "Choose photo"
+msgstr "Foto kiezen"
+
+msgid "Clean-up time after (min)"
+msgstr "Opruimtijd achteraf (min)"
+
+msgid "Confirm appointment"
+msgstr "Afspraak bevestigen"
+
+msgid "Confirmed"
+msgstr "Bevestigd"
+
+msgid "Customer chooses"
+msgstr "Klant kiest"
+
+msgid "Customers can book this service online"
+msgstr "Klanten kunnen deze dienst online boeken"
+
+msgid "Customers can book up to (days ahead)"
+msgstr "Klanten kunnen boeken tot (dagen vooruit)"
+
+msgid "Customers can change or cancel up to (hours before)"
+msgstr "Klanten kunnen wijzigen of annuleren tot (uur vooraf)"
+
+msgid "Customers can tell you they have arrived (button in their link and QR page)"
+msgstr "Klanten kunnen laten weten dat ze aangekomen zijn (knop in hun link en QR-pagina)"
+
+msgid "Day"
+msgstr "Dag"
+
+msgid "Deposit"
+msgstr "Aanbetaling"
+
+msgid "Deposit %s when booking"
+msgstr "Aanbetaling %s bij het boeken"
+
+msgid "Deposit when booking"
+msgstr "Aanbetaling bij het boeken"
+
+msgid "Description (shown to customers)"
+msgstr "Beschrijving (zichtbaar voor klanten)"
+
+msgid "Do you really want to cancel this appointment?"
+msgstr "Wil je deze afspraak echt annuleren?"
+
+msgid "Done"
+msgstr "Afgerond"
+
+msgid "Done."
+msgstr "Gedaan."
+
+msgid "Duration"
+msgstr "Duur"
+
+msgid "Duration (minutes)"
+msgstr "Duur (minuten)"
+
+msgid "Earlier"
+msgstr "Vroeger"
+
+msgid "Edit service"
+msgstr "Dienst bewerken"
+
+msgid "Email (for arrival messages)"
+msgstr "E-mail (voor aankomstmeldingen)"
+
+msgid "Email address or phone number of your booking"
+msgstr "E-mailadres of telefoonnummer van je boeking"
+
+msgid "Enter a name for the location."
+msgstr "Geef de vestiging een naam."
+
+msgid "Enter a name for the service."
+msgstr "Geef de dienst een naam."
+
+msgid "Enter a name."
+msgstr "Vul een naam in."
+
+msgid "Enter the email address or phone number you booked with."
+msgstr "Vul het e-mailadres of telefoonnummer in waarmee je geboekt hebt."
+
+msgid "Expired"
+msgstr "Verlopen"
+
+msgid "Flow closes the agenda for these days and shows which appointments are affected, with colleagues who are free at the same time."
+msgstr "Flow sluit de agenda voor deze dagen en toont welke afspraken geraakt worden, met collega's die op hetzelfde moment vrij zijn."
+
+msgid "Friday"
+msgstr "Vrijdag"
+
+msgid "From"
+msgstr "Van"
+
+msgid "Full amount"
+msgstr "Volledig bedrag"
+
+msgid "Give to %s"
+msgstr "Geef aan %s"
+
+msgid "Good to know"
+msgstr "Goed om te weten"
+
+msgid "Good to know (in confirmation and reminder)"
+msgstr "Goed om te weten (in bevestiging en herinnering)"
+
+msgid "Hello %s, this is a reminder of your appointment."
+msgstr "Hallo %s, dit is een herinnering aan je afspraak."
+
+msgid "Hello %s, unfortunately your appointment below cannot go ahead at this time. We are sorry. Please choose a new time that suits you."
+msgstr "Hallo %s, je afspraak hieronder kan helaas niet doorgaan op dit moment. Het spijt ons. Kies een nieuw moment dat voor je uitkomt."
+
+msgid "Hello %s, your appointment has been cancelled."
+msgstr "Hallo %s, je afspraak is geannuleerd."
+
+msgid "Hello %s, your appointment is confirmed. See you soon!"
+msgstr "Hallo %s, je afspraak is bevestigd. Tot snel!"
+
+msgid "Hello %s, your appointment now takes place at the time below."
+msgstr "Hallo %s, je afspraak gaat nu door op het moment hieronder."
+
+msgid "How many at the same time"
+msgstr "Hoeveel tegelijk"
+
+msgid "I have arrived"
+msgstr "Ik ben aangekomen"
+
+msgid "I will be there"
+msgstr "Ik kom"
+
+msgid "It is very busy right now. Please try again."
+msgstr "Het is nu erg druk. Probeer het opnieuw."
+
+msgid "Later"
+msgstr "Later"
+
+msgid "Live: customers pay for real. Money goes straight to your Mollie account."
+msgstr "Live: klanten betalen echt. Het geld gaat rechtstreeks naar je Mollie-rekening."
+
+msgid "Loading free times…"
+msgstr "Vrije momenten laden…"
+
+msgid "Location"
+msgstr "Vestiging"
+
+msgid "Locations"
+msgstr "Vestigingen"
+
+msgid "Mark absent and show affected appointments"
+msgstr "Afwezig melden en geraakte afspraken tonen"
+
+msgid "Minimum notice before an appointment (minutes)"
+msgstr "Minimale tijd voor een afspraak (minuten)"
+
+msgid "Mollie API key (starts with live_ or test_)"
+msgstr "Mollie API-sleutel (begint met live_ of test_)"
+
+msgid "Monday"
+msgstr "Maandag"
+
+msgid "My appointment"
+msgstr "Mijn afspraak"
+
+msgid "My appointment page"
+msgstr "Pagina Mijn afspraak"
+
+msgid "Name"
+msgstr "Naam"
+
+msgid "Needs a new time"
+msgstr "Nieuw moment nodig"
+
+msgid "Needs room or equipment"
+msgstr "Heeft een ruimte of toestel nodig"
+
+msgid "New booking: %1$s, %2$s"
+msgstr "Nieuwe boeking: %1$s, %2$s"
+
+msgid "New service"
+msgstr "Nieuwe dienst"
+
+msgid "New team member"
+msgstr "Nieuwe medewerker"
+
+msgid "Next"
+msgstr "Volgende"
+
+msgid "No appointments are affected."
+msgstr "Er zijn geen afspraken geraakt."
+
+msgid "No appointments on this day."
+msgstr "Geen afspraken op deze dag."
+
+msgid "No free times on this day."
+msgstr "Geen vrije momenten op deze dag."
+
+msgid "No payment online"
+msgstr "Niet online betalen"
+
+msgid "No preference"
+msgstr "Om het even"
+
+msgid "No services yet. Add your first service."
+msgstr "Nog geen diensten. Voeg je eerste dienst toe."
+
+msgid "No-show"
+msgstr "Niet gekomen"
+
+msgid "Note (internal)"
+msgstr "Notitie (intern)"
+
+msgid "One moment…"
+msgstr "Even geduld…"
+
+msgid "Online"
+msgstr "Online"
+
+msgid "Online booking"
+msgstr "Online boeken"
+
+msgid "Online booking is not available at the moment."
+msgstr "Online boeken is op dit moment niet mogelijk."
+
+msgid "Open the schedule"
+msgstr "Agenda openen"
+
+msgid "Open this page with the link from your confirmation email."
+msgstr "Open deze pagina via de link in je bevestigingsmail."
+
+msgid "Out of order today"
+msgstr "Vandaag buiten gebruik"
+
+msgid "Paid when booking"
+msgstr "Betalen bij het boeken"
+
+msgid "Pay when booking (Mollie)"
+msgstr "Betalen bij het boeken (Mollie)"
+
+msgid "Payment when booking"
+msgstr "Betaling bij het boeken"
+
+msgid "Photo"
+msgstr "Foto"
+
+msgid "Please choose a new time for your appointment"
+msgstr "Kies een nieuw moment voor je afspraak"
+
+msgid "Please enable JavaScript to book online, or contact us."
+msgstr "Zet JavaScript aan om online te boeken, of neem contact met ons op."
+
+msgid "Preparation time before (min)"
+msgstr "Voorbereidingstijd vooraf (min)"
+
+msgid "Previous"
+msgstr "Vorige"
+
+msgid "Price"
+msgstr "Prijs"
+
+msgid "Price (€)"
+msgstr "Prijs (€)"
+
+msgid "Reference"
+msgstr "Referentie"
+
+msgid "Reminder: your appointment on %s"
+msgstr "Herinnering: je afspraak op %s"
+
+msgid "Reminders (hours before, separated by commas)"
+msgstr "Herinneringen (uren vooraf, gescheiden door komma's)"
+
+msgid "Remove the saved key"
+msgstr "Opgeslagen sleutel verwijderen"
+
+msgid "Removed from the list. Existing appointments stay."
+msgstr "Uit de lijst gehaald. Bestaande afspraken blijven."
+
+msgid "Role (shown to customers)"
+msgstr "Functie (zichtbaar voor klanten)"
+
+msgid "Rooms and equipment"
+msgstr "Ruimtes en toestellen"
+
+msgid "Saturday"
+msgstr "Zaterdag"
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "Saved."
+msgstr "Opgeslagen."
+
+msgid "Saved. Leave empty to keep it."
+msgstr "Opgeslagen. Laat leeg om te behouden."
+
+msgid "Schedule"
+msgstr "Agenda"
+
+msgid "Service"
+msgstr "Dienst"
+
+msgid "Service area for appointments on location (postcodes, ranges like 9000-9999 or prefixes like 90*; empty = everywhere)"
+msgstr "Werkgebied voor afspraken op locatie (postcodes, reeksen zoals 9000-9999 of begin zoals 90*; leeg = overal)"
+
+msgid "Services"
+msgstr "Diensten"
+
+msgid "Services this person does"
+msgstr "Diensten van deze medewerker"
+
+msgid "Sick or absent"
+msgstr "Ziek of afwezig"
+
+msgid "Someone just booked this time. Please choose another time."
+msgstr "Iemand heeft dit moment net geboekt. Kies een ander moment."
+
+msgid "Something went wrong. Please try again."
+msgstr "Er ging iets mis. Probeer het opnieuw."
+
+msgid "Sorry, we do not work in this area."
+msgstr "Sorry, in deze regio werken we niet."
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Steps"
+msgstr "Stappen"
+
+msgid "Sunday"
+msgstr "Zondag"
+
+msgid "Team"
+msgstr "Team"
+
+msgid "Test mode: no real money is charged."
+msgstr "Testmodus: er wordt geen echt geld in rekening gebracht."
+
+msgid "The appointment has been moved. The customer has been informed."
+msgstr "De afspraak is verplaatst. De klant is verwittigd."
+
+msgid "The customer has been asked to choose a new time."
+msgstr "De klant is gevraagd een nieuw moment te kiezen."
+
+msgid "The deposit must be more than 0 and not more than the price."
+msgstr "De aanbetaling moet meer dan 0 zijn en niet meer dan de prijs."
+
+msgid "The key is stored encrypted. Per service you choose: no payment, a deposit or the full amount."
+msgstr "De sleutel wordt versleuteld opgeslagen. Per dienst kies je: niet betalen, een aanbetaling of het volledige bedrag."
+
+msgid "The payment could not be started. Please try again."
+msgstr "De betaling kon niet starten. Probeer het opnieuw."
+
+msgid "The service could not be saved."
+msgstr "De dienst kon niet opgeslagen worden."
+
+msgid "This appointment can no longer be changed online. Please contact us."
+msgstr "Deze afspraak kan niet meer online gewijzigd worden. Neem contact met ons op."
+
+msgid "This appointment does not need a payment."
+msgstr "Voor deze afspraak is geen betaling nodig."
+
+msgid "This appointment is not active."
+msgstr "Deze afspraak is niet actief."
+
+msgid "This link is no longer valid."
+msgstr "Deze link is niet meer geldig."
+
+msgid "This service cannot be booked online."
+msgstr "Deze dienst kan niet online geboekt worden."
+
+msgid "This time is no longer available. Please choose another time."
+msgstr "Dit moment is niet meer vrij. Kies een ander moment."
+
+msgid "Thursday"
+msgstr "Donderdag"
+
+msgid "Time"
+msgstr "Tijd"
+
+msgid "Today"
+msgstr "Vandaag"
+
+msgid "Too many attempts. Please wait a few minutes."
+msgstr "Te veel pogingen. Wacht enkele minuten."
+
+msgid "Treatment room 1"
+msgstr "Behandelkamer 1"
+
+msgid "Tuesday"
+msgstr "Dinsdag"
+
+msgid "Two blocks per day, for example 09:00–12:30 and 13:30–18:00. Leave empty for a day off."
+msgstr "Twee blokken per dag, bijvoorbeeld 09:00–12:30 en 13:30–18:00. Leeg laten voor een vrije dag."
+
+msgid "Until"
+msgstr "Tot"
+
+msgid "View my appointment"
+msgstr "Mijn afspraak bekijken"
+
+msgid "View or change"
+msgstr "Bekijken of wijzigen"
+
+msgid "We are refunding %s. It can take a few working days to arrive."
+msgstr "We betalen %s terug. Het kan enkele werkdagen duren voor het op je rekening staat."
+
+msgid "We are waiting for confirmation of your payment. Refresh this page in a moment."
+msgstr "We wachten op de bevestiging van je betaling. Vernieuw deze pagina zo meteen."
+
+msgid "We could not find an appointment for now. Please tell us at the desk."
+msgstr "We vinden nu geen afspraak. Meld je aan de balie."
+
+msgid "We only use your details for this appointment."
+msgstr "We gebruiken je gegevens alleen voor deze afspraak."
+
+msgid "Wednesday"
+msgstr "Woensdag"
+
+msgid "Welcome! Let us know you have arrived"
+msgstr "Welkom! Laat weten dat je er bent"
+
+msgid "When"
+msgstr "Wanneer"
+
+msgid "Where"
+msgstr "Waar"
+
+msgid "Where?"
+msgstr "Waar?"
+
+msgid "Who"
+msgstr "Wie"
+
+msgid "With"
+msgstr "Met"
+
+msgid "With whom?"
+msgstr "Bij wie?"
+
+msgid "Without a key customers can still book; they pay on site."
+msgstr "Zonder sleutel kunnen klanten nog steeds boeken; ze betalen ter plaatse."
+
+msgid "Working hours"
+msgstr "Werkuren"
+
+msgid "You are checked in. We will be with you shortly."
+msgstr "Je bent aangemeld. We zijn zo bij je."
+
+msgid "You can check in from one hour before your appointment."
+msgstr "Aanmelden kan vanaf een uur voor je afspraak."
+
+msgid "You will receive a confirmation by email with a link to change or cancel."
+msgstr "Je krijgt een bevestiging per e-mail met een link om te wijzigen of te annuleren."
+
+msgid "Your appointment has been cancelled"
+msgstr "Je afspraak is geannuleerd"
+
+msgid "Your appointment has been moved"
+msgstr "Je afspraak is verzet"
+
+msgid "Your appointment is confirmed"
+msgstr "Je afspraak is bevestigd"
+
+msgid "Your appointment is confirmed (%s)"
+msgstr "Je afspraak is bevestigd (%s)"
+
+msgid "Your booking could not be saved. Please try again."
+msgstr "Je boeking kon niet opgeslagen worden. Probeer het opnieuw."
+
+msgid "Your details"
+msgstr "Je gegevens"
+
+msgid "Your session has expired. Please reload the page."
+msgstr "Je sessie is verlopen. Laad de pagina opnieuw."
+
+msgid "from"
+msgstr "van"
+
+msgid "min"
+msgstr "min"
+
+msgid "not found"
+msgstr "niet gevonden"
+
+msgid "until"
+msgstr "tot"
+
+msgid "Appointments"
+msgstr "Afspraken"
+
+msgid "Appointment booked online"
+msgstr "Afspraak online geboekt"
+
+msgid "Appointment moved"
+msgstr "Afspraak verzet"
+
+msgid "Appointment cancelled"
+msgstr "Afspraak geannuleerd"
+
+msgid "Customer arrived"
+msgstr "Klant aangekomen"
+
+msgid "Customer asked to choose a new time"
+msgstr "Klant gevraagd een nieuw moment te kiezen"
+
+msgid "Appointment done"
+msgstr "Afspraak afgerond"
+
+msgid "Customer did not show up"
+msgstr "Klant niet gekomen"
+
+msgid "Payment arrived after the time was released"
+msgstr "Betaling kwam binnen nadat het moment was vrijgegeven"
+
+msgid "Payment started"
+msgstr "Betaling gestart"
+
+msgid "Payment received"
+msgstr "Betaling ontvangen"
+
+msgid "Payment failed"
+msgstr "Betaling mislukt"
+
+msgid "Payment stopped by the customer"
+msgstr "Betaling gestopt door de klant"
+
+msgid "Payment expired"
+msgstr "Betaling verlopen"
+
+msgid "Payment refunded"
+msgstr "Betaling terugbetaald"
+
+msgid "Refund failed: check Mollie"
+msgstr "Terugbetaling mislukt: controleer Mollie"
+
+msgid "Payment with a different amount: check Mollie"
+msgstr "Betaling met een ander bedrag: controleer Mollie"
+
+msgid "Appointments: %1$d · arrived: %2$d"
+msgstr "Afspraken: %1$d · aangekomen: %2$d"
+
+msgid "Welcome! %s knows you are here."
+msgstr "Welkom! %s weet dat je er bent."
+
+msgid "%d left"
+msgstr "nog %d"
+
+msgid "%d persons"
+msgstr "%d personen"
+
+msgid "A place became free"
+msgstr "Er is een plaats vrijgekomen"
+
+msgid "A place became free! This offer is reserved for you until %s."
+msgstr "Er is een plaats vrijgekomen! Dit aanbod is voor jou gereserveerd tot %s."
+
+msgid "Afternoon"
+msgstr "Middag"
+
+msgid "Any time"
+msgstr "Om het even"
+
+msgid "Book this place"
+msgstr "Deze plaats boeken"
+
+msgid "Booked"
+msgstr "Geboekt"
+
+msgid "Did not respond"
+msgstr "Niet gereageerd"
+
+msgid "Evening"
+msgstr "Avond"
+
+msgid "Fewer"
+msgstr "Minder"
+
+msgid "Full"
+msgstr "Volzet"
+
+msgid "Good news: a place became free for %1$s on %2$s. Free times: %3$s."
+msgstr "Goed nieuws: er is een plaats vrijgekomen voor %1$s op %2$s. Vrije momenten: %3$s."
+
+msgid "Group or table bookings"
+msgstr "Groepen of tafels"
+
+msgid "How many persons?"
+msgstr "Met hoeveel personen?"
+
+msgid "Join the waitlist"
+msgstr "Op de wachtlijst"
+
+msgid "Leave places at 1 for normal appointments. For a group class or tables, enter how many places there are: bookings then share them and the price is per person."
+msgstr "Laat plaatsen op 1 voor gewone afspraken. Voor een groepsles of tafels vul je in hoeveel plaatsen er zijn: boekingen delen die plaatsen en de prijs geldt per persoon."
+
+msgid "Leave the waitlist?"
+msgstr "Van de wachtlijst gaan?"
+
+msgid "Left the waitlist"
+msgstr "Van de wachtlijst gegaan"
+
+msgid "Max. persons per booking"
+msgstr "Max. personen per boeking"
+
+msgid "Minutes a waitlist offer is reserved for one person before it goes to the next"
+msgstr "Minuten dat een wachtlijstaanbod voor één persoon gereserveerd blijft voor het naar de volgende gaat"
+
+msgid "More"
+msgstr "Meer"
+
+msgid "Morning"
+msgstr "Ochtend"
+
+msgid "Move your appointment to %s?"
+msgstr "Je afspraak verzetten naar %s?"
+
+msgid "Note"
+msgstr "Opmerking"
+
+msgid "Offer sent"
+msgstr "Aanbod verstuurd"
+
+msgid "Places per time slot"
+msgstr "Plaatsen per moment"
+
+msgid "Put me on the waitlist"
+msgstr "Zet me op de wachtlijst"
+
+msgid "Remove me from the waitlist"
+msgstr "Haal me van de wachtlijst"
+
+msgid "Removed"
+msgstr "Verwijderd"
+
+msgid "Start every (min, empty = automatic)"
+msgstr "Start om de (min, leeg = automatisch)"
+
+msgid "The waitlist is not available."
+msgstr "De wachtlijst is niet beschikbaar."
+
+msgid "There are free times on this day. Please choose one to book directly."
+msgstr "Er zijn nog vrije momenten op deze dag. Kies er een om meteen te boeken."
+
+msgid "This day is fully booked."
+msgstr "Deze dag is volzet."
+
+msgid "This offer has expired. You can still choose another free time below."
+msgstr "Dit aanbod is verlopen. Je kunt hieronder nog een ander vrij moment kiezen."
+
+msgid "This offer is reserved for you for %d minutes. After that, we offer it to the next person."
+msgstr "Dit aanbod blijft %d minuten voor jou gereserveerd. Daarna bieden we het aan de volgende aan."
+
+msgid "This waitlist link is no longer valid."
+msgstr "Deze wachtlijstlink is niet meer geldig."
+
+msgid "Waiting"
+msgstr "Wacht"
+
+msgid "Waitlist"
+msgstr "Wachtlijst"
+
+msgid "Waitlist: customers can join when a day is fully booked and get an offer as soon as a place becomes free"
+msgstr "Wachtlijst: klanten schrijven zich in als een dag volzet is en krijgen een aanbod zodra er een plaats vrijkomt"
+
+msgid "We will email you as soon as a place becomes free."
+msgstr "We mailen je zodra er een plaats vrijkomt."
+
+msgid "When a place becomes free, you get an email with a link to book it. The first person who fits gets the offer."
+msgstr "Komt er een plaats vrij, dan krijg je een mail met een link om te boeken. De eerste voor wie het past, krijgt het aanbod."
+
+msgid "Which part of the day suits you?"
+msgstr "Welk deel van de dag past je?"
+
+msgid "You already booked this place. Check your email for the confirmation."
+msgstr "Je hebt deze plaats al geboekt. De bevestiging staat in je mailbox."
+
+msgid "You are already on the waitlist for this day."
+msgstr "Je staat al op de wachtlijst voor deze dag."
+
+msgid "You are no longer on the waitlist."
+msgstr "Je staat niet meer op de wachtlijst."
+
+msgid "You are on the waitlist"
+msgstr "Je staat op de wachtlijst"
+
+msgid "You are on the waitlist for %1$s on %2$s (%3$s). As soon as a place becomes free, we will email you a link to book it."
+msgstr "Je staat op de wachtlijst voor %1$s op %2$s (%3$s). Zodra er een plaats vrijkomt, mailen we je een link om te boeken."
+
+msgid "You have been removed from the waitlist."
+msgstr "Je bent van de wachtlijst gehaald."
+
+msgid "per person"
+msgstr "per persoon"
+
+msgid "until %s"
+msgstr "tot %s"
+
+msgid "%d person"
+msgid_plural "%d persons"
+msgstr[0] "%d persoon"
+msgstr[1] "%d personen"
+
+msgid "Busy times from your own calendar: paste its secret address in iCal format"
+msgstr "Bezette tijden uit je eigen agenda: plak het geheime adres in iCal-indeling"
+
+msgid "Calendar (Google, Outlook, Apple)"
+msgstr "Agenda (Google, Outlook, Apple)"
+
+msgid "Check now"
+msgstr "Nu controleren"
+
+msgid "Connected"
+msgstr "Gekoppeld"
+
+msgid "Disconnect this calendar"
+msgstr "Deze agenda loskoppelen"
+
+msgid "Google: Settings › your calendar › Secret address in iCal format. Outlook: Settings › Calendar › Shared calendars › Publish a calendar › ICS. Only busy times are stored, never titles."
+msgstr "Google: Instellingen › je agenda › Geheim adres in iCal-indeling. Outlook: Instellingen › Agenda › Gedeelde agenda's › Een agenda publiceren › ICS. Alleen bezette tijden worden opgeslagen, nooit titels."
+
+msgid "Last checked %s"
+msgstr "Laatst gecontroleerd om %s"
+
+msgid "Make a new link (the old one stops working)"
+msgstr "Nieuwe link maken (de oude werkt dan niet meer)"
+
+msgid "Paste the secret address in iCal format (starts with https:// or webcal://)."
+msgstr "Plak het geheime adres in iCal-indeling (begint met https:// of webcal://)."
+
+msgid "Problem"
+msgstr "Probleem"
+
+msgid "Set. Leave empty to keep it."
+msgstr "Ingesteld. Laat leeg om te behouden."
+
+msgid "Subscribe to this link in your calendar app to see your Flow appointments there"
+msgstr "Abonneer je in je agenda-app op deze link om je Flow-afspraken daar te zien"
+
+msgid "The calendar answered with code %d. Check the address."
+msgstr "De agenda antwoordde met code %d. Controleer het adres."
+
+msgid "The calendar could not be saved. The previous copy is still used."
+msgstr "De agenda kon niet worden opgeslagen. De vorige kopie wordt nog gebruikt."
+
+msgid "The last good copy is still used."
+msgstr "De laatste goede kopie wordt nog gebruikt."
+
+msgid "This address does not return a calendar. Use the secret address in iCal format."
+msgstr "Dit adres geeft geen agenda terug. Gebruik het geheime adres in iCal-indeling."
+
+msgid "The calendar could not be reached. Check the address or try again later."
+msgstr "De agenda is niet bereikbaar. Controleer het adres of probeer het later opnieuw."
+
+msgid "A login with this email address already exists. Choose it in the list."
+msgstr "Er bestaat al een login met dit e-mailadres. Kies die in de lijst."
+
+msgid "A new login gets an email to choose a password. Team members see only their own appointments and files, and can only mark arrived, done or no-show."
+msgstr "Een nieuwe login krijgt een mail om een wachtwoord te kiezen. Medewerkers zien alleen hun eigen afspraken en dossiers, en kunnen alleen aangekomen, klaar of niet opgedaagd aanduiden."
+
+msgid "Create a login: planner (all files and the full schedule, no settings or costs)"
+msgstr "Login aanmaken: planner (alle dossiers en de volledige agenda, geen instellingen of kosten)"
+
+msgid "Create a login: team member (sees only own appointments)"
+msgstr "Login aanmaken: medewerker (ziet alleen eigen afspraken)"
+
+msgid "Enter an email address for this person first."
+msgstr "Vul eerst een e-mailadres in voor deze persoon."
+
+msgid "Login and rights"
+msgstr "Login en rechten"
+
+msgid "No login (only in the schedule)"
+msgstr "Geen login (alleen in de agenda)"
+
+msgid "This login does not exist."
+msgstr "Deze login bestaat niet."
+
+msgid "This login is already linked to another team member."
+msgstr "Deze login is al gekoppeld aan een andere medewerker."
+
+msgid "This person logs in as"
+msgstr "Deze persoon logt in als"
+
+msgid "Hello %1$s,\n\nUnfortunately %2$s cannot be there for your appointment on %3$s. %4$s will take over at the same time, so you do not need to do anything.\n\nWe are sorry for the change."
+msgstr "Hallo %1$s,\n\nHelaas kan %2$s er niet zijn voor je afspraak op %3$s. %4$s neemt over op hetzelfde tijdstip, je hoeft dus niets te doen.\n\nSorry voor de wijziging."
+
+msgid "Hello %1$s,\n\nUnfortunately %2$s cannot be there for your appointment on %3$s. We have planned you on %4$s with %5$s instead. Does this not suit you? Use the button below to choose another time.\n\nWe are sorry for the change."
+msgstr "Hallo %1$s,\n\nHelaas is %2$s niet beschikbaar voor je afspraak op %3$s. Je nieuwe afspraak is op %4$s bij %5$s. Komt dat niet uit? Kies dan met de knop hieronder een ander moment.\n\nHet spijt ons dat we je afspraak moeten wijzigen."
+
+msgid "Hello %1$s,\n\nUnfortunately your appointment on %2$s cannot go ahead because %3$s is absent. We are sorry. Please choose a new time that suits you with the button below."
+msgstr "Hallo %1$s,\n\nHelaas kan je afspraak op %2$s niet doorgaan omdat %3$s afwezig is. Het spijt ons. Kies met de knop hieronder een nieuw moment dat voor je uitkomt."
+
+msgid "%1$s: %2$d place became free while people were waiting, %3$d filled again via the waitlist (%4$d%%)."
+msgid_plural "%1$s: %2$d places became free while people were waiting, %3$d filled again via the waitlist (%4$d%%)."
+msgstr[0] "%1$s: %2$d plaats kwam vrij terwijl er mensen wachtten, %3$d opnieuw ingevuld via de wachtlijst (%4$d%%)."
+msgstr[1] "%1$s: %2$d plaatsen kwamen vrij terwijl er mensen wachtten, %3$d opnieuw ingevuld via de wachtlijst (%4$d%%)."
+
+msgid "%s does not do this service."
+msgstr "%s doet deze dienst niet."
+
+msgid "%s does not work on this day."
+msgstr "%s werkt niet op deze dag."
+
+msgid "%s is absent on this day (sick, leave or closed)."
+msgstr "%s is afwezig op deze dag (ziek, verlof of gesloten)."
+
+msgid "%s: no places became free while people were waiting."
+msgstr "%s: er kwamen geen plaatsen vrij terwijl er mensen wachtten."
+
+msgid "A place is free for you"
+msgstr "Er is een plaats vrij voor jou"
+
+msgid "All places are taken: %1$d left, %2$d needed."
+msgstr "Alle plaatsen zijn bezet: nog %1$d vrij, %2$d nodig."
+
+msgid "Busy %1$s–%2$s including preparation and clean-up time."
+msgstr "Bezet %1$s–%2$s inclusief voorbereidings- en opruimtijd."
+
+msgid "Busy in the external calendar of %1$s: %2$s–%3$s."
+msgstr "Bezet in de externe agenda van %1$s: %2$s–%3$s."
+
+msgid "Change to your appointment"
+msgstr "Wijziging van je afspraak"
+
+msgid "Check and confirm"
+msgstr "Nakijken en bevestigen"
+
+msgid "Check"
+msgstr "Controleren"
+
+msgid "Choose a service."
+msgstr "Kies een dienst."
+
+msgid "Choose a team member."
+msgstr "Kies een medewerker."
+
+msgid "Choose a valid date and time."
+msgstr "Kies een geldige datum en tijd."
+
+msgid "Confirm and send"
+msgstr "Bevestigen en versturen"
+
+msgid "Confirm this place"
+msgstr "Deze plaats bevestigen"
+
+msgid "Done. The change is saved and your message has been sent to the customer."
+msgstr "Klaar. De wijziging is opgeslagen en je bericht is naar de klant verstuurd."
+
+msgid "Done. You will not receive any more waitlist emails at this address."
+msgstr "Klaar. Je krijgt op dit adres geen wachtlijstmails meer."
+
+msgid "Edit"
+msgstr "Aanpassen"
+
+msgid "Existing appointment %1$s–%2$s: %3$s for %4$s (%5$s)."
+msgstr "Bestaande afspraak %1$s–%2$s: %3$s voor %4$s (%5$s)."
+
+msgid "Flow adds the appointment details and a button for the customer below the message."
+msgstr "Flow zet de gegevens van de afspraak en een knop voor de klant onder het bericht."
+
+msgid "Flow changes nothing on its own. Per appointment you see a proposal and a draft message. Check it, adjust it if needed and confirm: only then is the change saved and the message sent."
+msgstr "Flow wijzigt niets op eigen houtje. Per afspraak zie je een voorstel en een conceptbericht. Kijk het na, pas het aan waar nodig en bevestig: pas dan wordt de wijziging opgeslagen en het bericht verstuurd."
+
+msgid "Flow keeps this time free between two appointments at customers of the same team member. It is a fixed margin: real distances need a map service. You can set a different travel time per service."
+msgstr "Flow houdt deze tijd vrij tussen twee afspraken bij klanten van dezelfde medewerker. Het is een vaste marge: echte afstanden vragen een kaartdienst. Per dienst kun je een andere reistijd instellen."
+
+msgid "Give to %s at the same time"
+msgstr "Geven aan %s op hetzelfde tijdstip"
+
+msgid "Good news: a place became free for %1$s on %2$s with %3$s."
+msgstr "Goed nieuws: er kwam een plaats vrij voor %1$s op %2$s bij %3$s."
+
+msgid "Held for a waitlist offer"
+msgstr "Vastgehouden voor een wachtlijstaanbod"
+
+msgid "Let the customer choose a new time"
+msgstr "Klant een nieuw moment laten kiezen"
+
+msgid "Message to %1$s (%2$s)"
+msgstr "Bericht aan %1$s (%2$s)"
+
+msgid "Message to the customer (you can change it)"
+msgstr "Bericht aan de klant (je kunt het aanpassen)"
+
+msgid "Move to %1$s with %2$s"
+msgstr "Verplaatsen naar %1$s bij %2$s"
+
+msgid "No colleague is free at the same time."
+msgstr "Geen collega is op hetzelfde moment vrij."
+
+msgid "No free alternative times with colleagues were found."
+msgstr "Er zijn geen vrije alternatieve momenten bij collega's gevonden."
+
+msgid "No solution yet"
+msgstr "Nog geen oplossing"
+
+msgid "No thanks, give it to the next person"
+msgstr "Nee bedankt, geef het aan de volgende"
+
+msgid "Not a start time: this service starts every %d minutes from the start of the working hours."
+msgstr "Geen starttijd: deze dienst start om de %d minuten vanaf het begin van de werkuren."
+
+msgid "Outside the working hours of %1$s (%2$s)."
+msgstr "Buiten de werkuren van %1$s (%2$s)."
+
+msgid "Proposal ready"
+msgstr "Voorstel klaar"
+
+msgid "Proposal"
+msgstr "Voorstel"
+
+msgid "Replace your edited message with the draft for this solution?"
+msgstr "Je aangepaste bericht vervangen door het concept voor deze oplossing?"
+
+msgid "Review before sending"
+msgstr "Nakijken voor verzenden"
+
+msgid "Solution"
+msgstr "Oplossing"
+
+msgid "Sorry, this place is no longer available. You stay on the waitlist and we will email you when another place becomes free."
+msgstr "Sorry, deze plaats is niet meer beschikbaar. Je blijft op de wachtlijst en we mailen je zodra er een andere plaats vrijkomt."
+
+msgid "Still to decide: %1$d. Without a colleague free at the same time (no solution yet): %2$d."
+msgstr "Nog te beslissen: %1$d. Zonder collega die op hetzelfde moment vrij is (nog geen oplossing): %2$d."
+
+msgid "Stop all waitlist emails"
+msgstr "Alle wachtlijstmails stoppen"
+
+msgid "Stop all waitlist emails?"
+msgstr "Alle wachtlijstmails stoppen?"
+
+msgid "Team member"
+msgstr "Medewerker"
+
+msgid "The appointment of %1$s moves from %2$s to %3$s with %4$s."
+msgstr "De afspraak van %1$s wordt verplaatst van %2$s naar %3$s bij %4$s."
+
+msgid "The appointment of %1$s on %2$s gets the status \"needs a new time\" and the customer is asked to choose a new time."
+msgstr "De afspraak van %1$s op %2$s krijgt de status \"nieuw moment nodig\" en de klant wordt gevraagd een nieuw moment te kiezen."
+
+msgid "The appointment of %1$s on %2$s moves from %3$s to %4$s, at the same time."
+msgstr "De afspraak van %1$s op %2$s gaat van %3$s naar %4$s, op hetzelfde tijdstip."
+
+msgid "The room or equipment \"%1$s\" is fully in use at this time (%2$d at the same time)."
+msgstr "De ruimte of het toestel \"%1$s\" is op dit moment volledig in gebruik (%2$d tegelijk)."
+
+msgid "The room or equipment \"%s\" is not in use."
+msgstr "De ruimte of het toestel \"%s\" is niet in gebruik."
+
+msgid "The room or equipment \"%s\" is out of order on this day."
+msgstr "De ruimte of het toestel \"%s\" is buiten gebruik op deze dag."
+
+msgid "The schedule could not be read, so Flow treats this time as busy."
+msgstr "De agenda kon niet gelezen worden, dus Flow beschouwt deze tijd als bezet."
+
+msgid "The subject and the message to the customer cannot be empty."
+msgstr "Het onderwerp en het bericht aan de klant mogen niet leeg zijn."
+
+msgid "This booking is still waiting for payment. Decide after the payment, or contact the customer."
+msgstr "Deze boeking wacht nog op betaling. Beslis na de betaling, of neem contact op met de klant."
+
+msgid "This email address has stopped all waitlist emails. Tick the box to receive offers again."
+msgstr "Dit e-mailadres heeft alle wachtlijstmails stopgezet. Vink het vakje aan om weer aanbiedingen te krijgen."
+
+msgid "This proposal was already handled or has expired. Nothing was changed."
+msgstr "Dit voorstel werd al afgehandeld of is verlopen. Er is niets gewijzigd."
+
+msgid "This solution is no longer available. Choose another one."
+msgstr "Deze oplossing is niet meer beschikbaar. Kies een andere."
+
+msgid "This solution is no longer possible (the time was taken or the appointment changed). Nothing was sent. Choose another solution."
+msgstr "Deze oplossing kan niet meer (het moment is bezet of de afspraak is gewijzigd). Er is niets verstuurd. Kies een andere oplossing."
+
+msgid "This time is free: customers can book it."
+msgstr "Dit tijdstip is vrij: klanten kunnen het boeken."
+
+msgid "This time is in the past."
+msgstr "Dit tijdstip ligt in het verleden."
+
+msgid "Too far ahead: customers can book up to %d days ahead."
+msgstr "Te ver vooruit: klanten kunnen tot %d dagen vooruit boeken."
+
+msgid "Too soon: customers must book at least %d minutes ahead."
+msgstr "Te kort dag: klanten moeten minstens %d minuten vooraf boeken."
+
+msgid "Travel time between two appointments on location (minutes, 0 = off)"
+msgstr "Reistijd tussen twee afspraken op locatie (minuten, 0 = uit)"
+
+msgid "Travel time on location (min, empty = general setting)"
+msgstr "Reistijd op locatie (min, leeg = algemene instelling)"
+
+msgid "Travel time: %1$d minutes are kept free around the appointment on location %2$s–%3$s."
+msgstr "Reistijd: %1$d minuten blijven vrij rond de afspraak op locatie %2$s–%3$s."
+
+msgid "Waiting for the customer to choose a new time"
+msgstr "Wacht tot de klant een nieuw moment kiest"
+
+msgid "Waitlist on this day"
+msgstr "Wachtlijst op deze dag"
+
+msgid "Waitlist, last 30 days"
+msgstr "Wachtlijst, laatste 30 dagen"
+
+msgid "We are holding this place for you for %1$d minutes, until %2$s. After that, we offer it to the next person."
+msgstr "We houden deze plaats %1$d minuten voor je vast, tot %2$s. Daarna bieden we ze aan de volgende aan."
+
+msgid "We are holding this place for you until %s."
+msgstr "We houden deze plaats voor je vast tot %s."
+
+msgid "When a place becomes free, we hold it for you for a short time and email you a link to confirm it. The first person who fits gets the offer."
+msgstr "Komt er een plaats vrij, dan houden we ze even voor je vast en mailen we je een link om ze te bevestigen. De eerste voor wie het past, krijgt het aanbod."
+
+msgid "Why is this time not free?"
+msgstr "Waarom is dit tijdstip niet vrij?"
+
+msgid "Yes, I want to receive waitlist offers again."
+msgstr "Ja, ik wil weer wachtlijstaanbiedingen krijgen."
+
+msgid "You only get offers for this day and part of the day. Every email has a link to stop all waitlist emails."
+msgstr "Je krijgt alleen aanbiedingen voor deze dag en dit dagdeel. Elke mail heeft een link om alle wachtlijstmails te stoppen."
+
+msgid "You pay %s online when you confirm."
+msgstr "Je betaalt %s online bij het bevestigen."
+
+msgid "You will no longer receive waitlist offers for any day or time. You can join a waitlist again later."
+msgstr "Je krijgt geen wachtlijstaanbiedingen meer, voor geen enkele dag of tijd. Je kunt later opnieuw op een wachtlijst gaan staan."
+
+msgid "%1$s approved quote %2$s (version %3$d)."
+msgstr "%1$s heeft offerte %2$s goedgekeurd (versie %3$d)."
+
+msgid "%1$s declined quote %2$s (version %3$d)."
+msgstr "%1$s heeft offerte %2$s geweigerd (versie %3$d)."
+
+msgid "%s incl. VAT"
+msgstr "%s incl. btw"
+
+msgid "%d extra"
+msgid_plural "%d extras"
+msgstr[0] "%d extra"
+msgstr[1] "%d extra's"
+
+msgid "+ From services…"
+msgstr "+ Uit diensten…"
+
+msgid "+ Line"
+msgstr "+ Regel"
+
+msgid "+ Package"
+msgstr "+ Pakket"
+
+msgid "A decision was already recorded for this version."
+msgstr "Voor deze versie is al een beslissing vastgelegd."
+
+msgid "Accepted"
+msgstr "Akkoord"
+
+msgid "Add at least one line to the quote."
+msgstr "Voeg minstens één regel toe aan de offerte."
+
+msgid "All statuses"
+msgstr "Alle statussen"
+
+msgid "Always part of the quote. With packages, these lines are included in every package."
+msgstr "Altijd deel van de offerte. Met pakketten zitten deze regels in elk pakket."
+
+msgid "Amounts per line excl. VAT."
+msgstr "Bedragen per regel excl. btw."
+
+msgid "Appointment planned from the quote"
+msgstr "Afspraak gepland vanuit de offerte"
+
+msgid "Approve quote"
+msgstr "Offerte goedkeuren"
+
+msgid "Approve the quote"
+msgstr "Offerte goedkeuren"
+
+msgid "Approved by %1$s on %2$s."
+msgstr "Goedgekeurd door %1$s op %2$s."
+
+msgid "Approved by the customer"
+msgstr "Goedgekeurd door de klant"
+
+msgid "Approved online"
+msgstr "Online goedgekeurd"
+
+msgid "Awaiting approval"
+msgstr "Wacht op akkoord"
+
+msgid "Basic"
+msgstr "Basis"
+
+msgid "Choose an option to see your total."
+msgstr "Kies een optie om je totaal te zien."
+
+msgid "Choose one of the options."
+msgstr "Kies een van de opties."
+
+msgid "Choose one option. Optional extras are added to the chosen option."
+msgstr "Kies één optie. Extra's komen bovenop de gekozen optie."
+
+msgid "Choose your option"
+msgstr "Kies je optie"
+
+msgid "Chosen option"
+msgstr "Gekozen optie"
+
+msgid "Clear"
+msgstr "Wissen"
+
+msgid "Comfort"
+msgstr "Comfort"
+
+msgid "Complete"
+msgstr "Compleet"
+
+msgid "Confirmation: quote %s approved"
+msgstr "Bevestiging: offerte %s goedgekeurd"
+
+msgid "Customer link"
+msgstr "Klantlink"
+
+msgid "DRAFT: not sent to the customer"
+msgstr "ONTWERP: niet naar de klant verstuurd"
+
+msgid "Date and time"
+msgstr "Datum en uur"
+
+msgid "Decisions"
+msgstr "Beslissingen"
+
+msgid "Decline the quote"
+msgstr "Offerte weigeren"
+
+msgid "Declined"
+msgstr "Geweigerd"
+
+msgid "Declined by the customer"
+msgstr "Geweigerd door de klant"
+
+msgid "Description"
+msgstr "Omschrijving"
+
+msgid "Description of the work"
+msgstr "Omschrijving van het werk"
+
+msgid "Device"
+msgstr "Toestel"
+
+msgid "Do you really want to decline this quote?"
+msgstr "Wil je deze offerte echt weigeren?"
+
+msgid "Download as PDF"
+msgstr "Downloaden als pdf"
+
+msgid "Download the signed quote (PDF)"
+msgstr "Ondertekende offerte downloaden (pdf)"
+
+msgid "Draft"
+msgstr "Concept"
+
+msgid "Draft saved. The customer does not see changes until you send the quote."
+msgstr "Concept opgeslagen. De klant ziet wijzigingen pas als je de offerte verstuurt."
+
+msgid "Enable JavaScript to edit the lines of a quote."
+msgstr "Zet JavaScript aan om de regels van een offerte te bewerken."
+
+msgid "Enter a valid-until date."
+msgstr "Vul een geldig-tot-datum in."
+
+msgid "Excl. VAT"
+msgstr "Excl. btw"
+
+msgid "Extra: %s"
+msgstr "Extra: %s"
+
+msgid "Extras"
+msgstr "Extra's"
+
+msgid "File %s"
+msgstr "Dossier %s"
+
+msgid "Filter"
+msgstr "Filteren"
+
+msgid "Fingerprint of the approved version (SHA-256): %s"
+msgstr "Vingerafdruk van de goedgekeurde versie (SHA-256): %s"
+
+msgid "For"
+msgstr "Voor"
+
+msgid "For %s"
+msgstr "Voor %s"
+
+msgid "Give the quote a title."
+msgstr "Geef de offerte een titel."
+
+msgid "Hello,"
+msgstr "Hallo,"
+
+msgid "I approve this quote with the chosen option and extras."
+msgstr "Ik keur deze offerte goed met de gekozen optie en extra's."
+
+msgid "Incl. VAT"
+msgstr "Incl. btw"
+
+msgid "Included in every option"
+msgstr "Inbegrepen in elke optie"
+
+msgid "Internal note"
+msgstr "Interne notitie"
+
+msgid "Introduction for the customer (optional)"
+msgstr "Inleiding voor de klant (optioneel)"
+
+msgid "Let the customer choose one package, for example Basic, Comfort or Complete."
+msgstr "Laat de klant één pakket kiezen, bijvoorbeeld Basis, Comfort of Compleet."
+
+msgid "Lines"
+msgstr "Regels"
+
+msgid "Make a new link? The old link stops working."
+msgstr "Nieuwe link maken? De oude link werkt dan niet meer."
+
+msgid "New customer link for the quote"
+msgstr "Nieuwe klantlink voor de offerte"
+
+msgid "New customer link made. The old link no longer works."
+msgstr "Nieuwe klantlink gemaakt. De oude link werkt niet meer."
+
+msgid "New link"
+msgstr "Nieuwe link"
+
+msgid "New quote"
+msgstr "Nieuwe offerte"
+
+msgid "New quote for file"
+msgstr "Nieuwe offerte voor dossier"
+
+msgid "No lines yet."
+msgstr "Nog geen regels."
+
+msgid "No quote yet."
+msgstr "Nog geen offerte."
+
+msgid "No quotes yet."
+msgstr "Nog geen offertes."
+
+msgid "Not sent yet. Sending fixes the content as version 1."
+msgstr "Nog niet verstuurd. Versturen legt de inhoud vast als versie 1."
+
+msgid "Not what you want? Decline this quote"
+msgstr "Niet wat je zoekt? Weiger deze offerte"
+
+msgid "Nothing changed since the last version. Change the quote first."
+msgstr "Er is niets gewijzigd sinds de laatste versie. Pas de offerte eerst aan."
+
+msgid "Nothing changed, so no new version was made. The customer has been reminded (at most once a day)."
+msgstr "Er is niets gewijzigd, dus er is geen nieuwe versie gemaakt. De klant kreeg een herinnering (hoogstens één per dag)."
+
+msgid "One of the chosen extras is not part of this quote."
+msgstr "Een van de gekozen extra's hoort niet bij deze offerte."
+
+msgid "Only for your team. Never shown to the customer, never in the PDF or in emails."
+msgstr "Alleen voor je team. Nooit zichtbaar voor de klant, nooit in de pdf of in e-mails."
+
+msgid "Open"
+msgstr "Openen"
+
+msgid "Open a file and click \"New quote\", or choose a file above."
+msgstr "Open een dossier en klik op \"Nieuwe offerte\", of kies hierboven een dossier."
+
+msgid "Open the quote"
+msgstr "Offerte openen"
+
+msgid "Open the quote and plan the work"
+msgstr "Offerte openen en het werk plannen"
+
+msgid "Option"
+msgstr "Optie"
+
+msgid "Option %d"
+msgstr "Optie %d"
+
+msgid "Option: %s"
+msgstr "Optie: %s"
+
+msgid "Optional extras"
+msgstr "Extra's naar keuze"
+
+msgid "Optional extras (if all are ticked):"
+msgstr "Extra's naar keuze (als alles aangevinkt is):"
+
+msgid "PDF could not be made"
+msgstr "Pdf kon niet gemaakt worden"
+
+msgid "Package name"
+msgstr "Naam van het pakket"
+
+msgid "Packages (optional)"
+msgstr "Pakketten (optioneel)"
+
+msgid "Page %1$s of %2$s"
+msgstr "Pagina %1$s van %2$s"
+
+msgid "Plan appointment"
+msgstr "Afspraak plannen"
+
+msgid "Planning for file %1$s (quote %2$s). The appointment is added to this file."
+msgstr "Planning voor dossier %1$s (offerte %2$s). De afspraak komt in dit dossier."
+
+msgid "Please enable JavaScript to approve the quote online, or contact us."
+msgstr "Zet JavaScript aan om de offerte online goed te keuren, of neem contact met ons op."
+
+msgid "Please sign in the box."
+msgstr "Teken in het vak."
+
+msgid "Preview PDF (saved draft)"
+msgstr "Voorbeeld-pdf (opgeslagen concept)"
+
+msgid "Price excl."
+msgstr "Prijs excl."
+
+msgid "Price excl. VAT"
+msgstr "Prijs excl. btw"
+
+msgid "Qty"
+msgstr "Aantal"
+
+msgid "Quote %1$s approved by %2$s"
+msgstr "Offerte %1$s goedgekeurd door %2$s"
+
+msgid "Quote %s declined"
+msgstr "Offerte %s geweigerd"
+
+msgid "Quote (draft)"
+msgstr "Offerte (concept)"
+
+msgid "Quote approved and signed by the customer"
+msgstr "Offerte goedgekeurd en ondertekend door de klant"
+
+msgid "Quote changed"
+msgstr "Offerte gewijzigd"
+
+msgid "Quote created"
+msgstr "Offerte aangemaakt"
+
+msgid "Quote declined by the customer"
+msgstr "Offerte geweigerd door de klant"
+
+msgid "Quote not found."
+msgstr "Offerte niet gevonden."
+
+msgid "Quote sent to the customer"
+msgstr "Offerte naar de klant verstuurd"
+
+msgid "Quotes"
+msgstr "Offertes"
+
+msgid "Quotes were kept without personal details (numbers, lines and amounts only) because of the legal retention period for accounting."
+msgstr "Offertes zijn bewaard zonder persoonsgegevens (alleen nummers, regels en bedragen) wegens de wettelijke bewaartermijn voor de boekhouding."
+
+msgid "Reason"
+msgstr "Reden"
+
+msgid "Reason:"
+msgstr "Reden:"
+
+msgid "Reason: %s"
+msgstr "Reden: %s"
+
+msgid "Remove package"
+msgstr "Pakket verwijderen"
+
+msgid "Remove this package and its lines?"
+msgstr "Dit pakket en zijn regels verwijderen?"
+
+msgid "Replaced"
+msgstr "Vervangen"
+
+msgid "Save and send as version %d"
+msgstr "Opslaan en versturen als versie %d"
+
+msgid "Save and send to customer"
+msgstr "Opslaan en naar de klant sturen"
+
+msgid "Save draft"
+msgstr "Concept opslaan"
+
+msgid "Send again"
+msgstr "Opnieuw versturen"
+
+msgid "Send this quote to the customer? The content is then fixed as a version."
+msgstr "Deze offerte naar de klant sturen? De inhoud wordt dan vastgelegd als versie."
+
+msgid "Sent %1$s · valid until %2$s"
+msgstr "Verstuurd %1$s · geldig tot %2$s"
+
+msgid "Short description for the customer (optional)"
+msgstr "Korte omschrijving voor de klant (optioneel)"
+
+msgid "Show the new version"
+msgstr "Nieuwe versie tonen"
+
+msgid "Sign with your finger or mouse."
+msgstr "Teken met je vinger of muis."
+
+msgid "Signature"
+msgstr "Handtekening"
+
+msgid "Signed PDF"
+msgstr "Ondertekende pdf"
+
+msgid "Signed by"
+msgstr "Ondertekend door"
+
+msgid "Tell us briefly why, so we can improve our offer."
+msgstr "Laat ons kort weten waarom, zodat we ons aanbod kunnen verbeteren."
+
+msgid "Thank you for your request. Here is our quote for: %s."
+msgstr "Bedankt voor je aanvraag. Hier is onze offerte voor: %s."
+
+msgid "Thank you! We have received your approval of quote %s."
+msgstr "Bedankt! We hebben je akkoord op offerte %s ontvangen."
+
+msgid "Thank you, your approval has been recorded"
+msgstr "Bedankt, je akkoord is vastgelegd"
+
+msgid "The customer can tick these on top of the chosen package."
+msgstr "De klant kan deze aanvinken bovenop het gekozen pakket."
+
+msgid "The customer declined version %1$d on %2$s."
+msgstr "De klant weigerde versie %1$d op %2$s."
+
+msgid "The lines could not be read. Nothing was changed. Reload the page and try again."
+msgstr "De regels konden niet gelezen worden. Er is niets gewijzigd. Laad de pagina opnieuw en probeer het nog eens."
+
+msgid "The quote could not be sent. Nothing was changed. Please try again."
+msgstr "De offerte kon niet verstuurd worden. Er is niets gewijzigd. Probeer het opnieuw."
+
+msgid "The quote has been sent to the customer."
+msgstr "De offerte is naar de klant verstuurd."
+
+msgid "The quote is ready, but the customer has no valid email address. Copy the customer link below and send it yourself."
+msgstr "De offerte is klaar, maar de klant heeft geen geldig e-mailadres. Kopieer de klantlink hieronder en stuur die zelf door."
+
+msgid "The quote is ready, but the email could not be sent. Copy the customer link below and send it yourself."
+msgstr "De offerte is klaar, maar de e-mail kon niet verstuurd worden. Kopieer de klantlink hieronder en stuur die zelf door."
+
+msgid "The total of an option cannot be negative."
+msgstr "Het totaal van een optie kan niet negatief zijn."
+
+msgid "The valid-until date is in the past."
+msgstr "De geldig-tot-datum ligt in het verleden."
+
+msgid "This is an older version. The customer now sees version %d."
+msgstr "Dit is een oudere versie. De klant ziet nu versie %d."
+
+msgid "This link is no longer valid. Open the quote with the link from our most recent email, or contact us."
+msgstr "Deze link is niet meer geldig. Open de offerte met de link uit onze laatste e-mail, of neem contact met ons op."
+
+msgid "This quote cannot be approved online. Please contact us."
+msgstr "Deze offerte kan niet online goedgekeurd worden. Neem contact met ons op."
+
+msgid "This quote cannot be shown. Please contact us."
+msgstr "Deze offerte kan niet getoond worden. Neem contact met ons op."
+
+msgid "This quote expired on %s and can no longer be approved online. Please contact us for a new quote."
+msgstr "Deze offerte is verlopen op %s en kan niet meer online goedgekeurd worden. Vraag ons een nieuwe offerte."
+
+msgid "This quote has expired and can no longer be approved. Please contact us for a new quote."
+msgstr "Deze offerte is verlopen en kan niet meer goedgekeurd worden. Vraag ons een nieuwe offerte."
+
+msgid "This quote has expired: the customer can no longer approve it. Change the valid-until date and send it again."
+msgstr "Deze offerte is verlopen: de klant kan ze niet meer goedkeuren. Pas de geldig-tot-datum aan en verstuur ze opnieuw."
+
+msgid "This quote is not available yet."
+msgstr "Deze offerte is nog niet beschikbaar."
+
+msgid "This quote is valid until %s."
+msgstr "Deze offerte is geldig tot %s."
+
+msgid "This quote was changed in the meantime. Please review the new version before you decide."
+msgstr "Deze offerte is intussen gewijzigd. Bekijk eerst de nieuwe versie voor je beslist."
+
+msgid "Tick the box to confirm your approval."
+msgstr "Vink het vakje aan om je akkoord te bevestigen."
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Total excl."
+msgstr "Totaal excl."
+
+msgid "Total excl. VAT"
+msgstr "Totaal excl. btw"
+
+msgid "Total incl. VAT"
+msgstr "Totaal incl. btw"
+
+msgid "Total incl. VAT: %s"
+msgstr "Totaal incl. btw: %s"
+
+msgid "Totals"
+msgstr "Totalen"
+
+msgid "Type your full name."
+msgstr "Typ je volledige naam."
+
+msgid "Unit"
+msgstr "Eenheid"
+
+msgid "VAT"
+msgstr "Btw"
+
+msgid "VAT %1$s%% on %2$s"
+msgstr "Btw %1$s%% op %2$s"
+
+msgid "VAT %d%%"
+msgstr "Btw %d%%"
+
+msgid "VAT %s%%"
+msgstr "Btw %s%%"
+
+msgid "Valid until"
+msgstr "Geldig tot"
+
+msgid "Valid until %s"
+msgstr "Geldig tot %s"
+
+msgid "Version"
+msgstr "Versie"
+
+msgid "Version %1$d approved by %2$s on %3$s"
+msgstr "Versie %1$d goedgekeurd door %2$s op %3$s"
+
+msgid "Version %d"
+msgstr "Versie %d"
+
+msgid "Version not found."
+msgstr "Versie niet gevonden."
+
+msgid "Versions"
+msgstr "Versies"
+
+msgid "View and approve the quote"
+msgstr "Offerte bekijken en goedkeuren"
+
+msgid "Warning: the stored content does not match its fingerprint."
+msgstr "Let op: de opgeslagen inhoud komt niet overeen met de vingerafdruk."
+
+msgid "We have updated your quote. The new version replaces the previous one and needs your approval."
+msgstr "We hebben je offerte aangepast. De nieuwe versie vervangt de vorige en vraagt je akkoord."
+
+msgid "We will contact you to plan the work."
+msgstr "We nemen contact met je op om het werk te plannen."
+
+msgid "Why do you decline? We use this to improve our offer."
+msgstr "Waarom weiger je? We gebruiken dit om ons aanbod te verbeteren."
+
+msgid "You already approved this version of the quote."
+msgstr "Je hebt deze versie van de offerte al goedgekeurd."
+
+msgid "You already declined this version of the quote."
+msgstr "Je hebt deze versie van de offerte al geweigerd."
+
+msgid "You approved version %1$d on %2$s. We have changed the quote since then: please review version %3$d and approve it again."
+msgstr "Je keurde versie %1$d goed op %2$s. We hebben de offerte sindsdien gewijzigd: bekijk versie %3$d en keur ze opnieuw goed."
+
+msgid "You can approve this quote online with the link in our email."
+msgstr "Je kunt deze offerte online goedkeuren met de link in onze e-mail."
+
+msgid "You can choose the option that suits you best and approve the quote online."
+msgstr "Je kunt de optie kiezen die het best bij je past en de offerte online goedkeuren."
+
+msgid "You changed the quote after sending version %1$d. The customer still sees version %1$d. Send it again to create version %2$d; the customer then has to approve again."
+msgstr "Je wijzigde de offerte na het versturen van versie %1$d. De klant ziet nog versie %1$d. Verstuur opnieuw om versie %2$d te maken; de klant moet dan opnieuw akkoord geven."
+
+msgid "You declined this quote on %s. Thank you for letting us know."
+msgstr "Je weigerde deze offerte op %s. Bedankt om het ons te laten weten."
+
+msgid "Your full name"
+msgstr "Je volledige naam"
+
+msgid "Your option"
+msgstr "Je optie"
+
+msgid "Your quote"
+msgstr "Je offerte"
+
+msgid "Your quote %1$s from %2$s"
+msgstr "Je offerte %1$s van %2$s"
+
+msgid "Your signature"
+msgstr "Je handtekening"
+
+msgid "days"
+msgstr "dagen"
+
+msgid "excl. VAT"
+msgstr "excl. btw"
+
+msgid "from %s"
+msgstr "vanaf %s"
+
+msgid "hrs"
+msgstr "u"
+
+msgid "incl. VAT"
+msgstr "incl. btw"
+
+msgid "incl. the lines included in every option"
+msgstr "incl. de regels die in elke optie zitten"
+
+msgid "lump sum"
+msgstr "forfait"
+
+msgid "none"
+msgstr "geen"
+
+msgid "pcs"
+msgstr "st."
+
+msgid "version %d"
+msgstr "versie %d"
+
+#: Privacy.php:160
+msgid "Work orders"
+msgstr "Werkbonnen"
+
+#: Workorders.php:64
+msgid "running for %s"
+msgstr "loopt al %s"
+
+#: Workorders.php:100
+msgid "Added."
+msgstr "Toegevoegd."
+
+#: Workorders.php:101
+msgid "Removed."
+msgstr "Verwijderd."
+
+#: Workorders.php:102
+msgid "The clock is running. Stop it when you finish; the time is added automatically."
+msgstr "De klok loopt. Stop ze als je klaar bent; de tijd wordt automatisch toegevoegd."
+
+#: Workorders.php:103
+msgid "Clock stopped. The time has been added under Hours."
+msgstr "Klok gestopt. De tijd staat nu onder Uren."
+
+#: Workorders.php:104
+msgid "Photos added."
+msgstr "Foto's toegevoegd."
+
+#: Workorders.php:105
+msgid "The customer approved the extra work."
+msgstr "De klant heeft het meerwerk goedgekeurd."
+
+#: Workorders.php:106
+msgid "The customer declined the extra work. Do not carry it out."
+msgstr "De klant heeft het meerwerk geweigerd. Voer het niet uit."
+
+#: Workorders.php:107
+msgid "The customer received an email to approve the extra work. You will see the decision here."
+msgstr "De klant kreeg een e-mail om het meerwerk goed te keuren. Je ziet de beslissing hier."
+
+#: Workorders.php:108
+msgid "The customer has no valid email address. Send the link below yourself (for example by text message)."
+msgstr "De klant heeft geen geldig e-mailadres. Stuur de link hieronder zelf door (bijvoorbeeld per sms)."
+
+#: Workorders.php:109
+msgid "Work order completed. The customer received the work order by email."
+msgstr "Werkbon afgerond. De klant kreeg de werkbon per e-mail."
+
+#: Workorders.php:110
+msgid "Work order completed. The customer has no valid email address, so no email was sent."
+msgstr "Werkbon afgerond. De klant heeft geen geldig e-mailadres, dus er ging geen e-mail weg."
+
+#: Workorders.php:111
+msgid "Work order reopened. Completing it again makes a new version; the previous one is kept."
+msgstr "Werkbon heropend. Opnieuw afronden maakt een nieuwe versie; de vorige blijft bewaard."
+
+#: Workorders.php:112
+msgid "Work order cancelled."
+msgstr "Werkbon geannuleerd."
+
+#: Workorders.php:133
+msgid "You are not allowed to view this work order."
+msgstr "Je hebt geen toegang tot deze werkbon."
+
+#: Workorders.php:150
+msgid "All"
+msgstr "Alle"
+
+#: Workorders.php:153
+msgid "My work orders"
+msgstr "Mijn werkbonnen"
+
+#: Workorders.php:163
+msgid "No work orders here."
+msgstr "Hier staan geen werkbonnen."
+
+#: Workorders.php:164
+msgid "Open a work order from an appointment in the schedule, or from a file with an approved quote."
+msgstr "Open een werkbon vanuit een afspraak in de agenda, of vanuit een dossier met een goedgekeurde offerte."
+
+#: Workorders.php:211
+msgid "Let the customer sign with a finger in the box."
+msgstr "Laat de klant met een vinger in het vak tekenen."
+
+#: WorkorderPdf.php:81
+msgid "Appointment"
+msgstr "Afspraak"
+
+#: Workorders.php:255
+msgid "Carried out by"
+msgstr "Uitgevoerd door"
+
+#: Workorders.php:887
+msgid "Work"
+msgstr "Werk"
+
+#: Workorders.php:270
+msgid "No work lines from a quote or appointment."
+msgstr "Geen werkregels uit een offerte of afspraak."
+
+#: Workorders.php:277
+msgid "Mark as not done"
+msgstr "Markeren als niet klaar"
+
+#: Workorders.php:277
+msgid "Mark as done"
+msgstr "Markeren als klaar"
+
+#: Workorders.php:288
+msgid "Add work"
+msgstr "Werk toevoegen"
+
+#: Workorders.php:298
+msgid "Hours"
+msgstr "Uren"
+
+#: Workorders.php:302
+msgid "Clock running"
+msgstr "Klok loopt"
+
+#: Workorders.php:303
+msgid "Stop clock"
+msgstr "Klok stoppen"
+
+#: Workorders.php:306
+msgid "Start clock"
+msgstr "Klok starten"
+
+#: Workorders.php:311
+msgid "Add hours by hand"
+msgstr "Uren met de hand toevoegen"
+
+#: Workorders.php:313
+msgid "Time worked (hours:minutes)"
+msgstr "Gewerkte tijd (uren:minuten)"
+
+#: WorkorderPdf.php:149
+msgid "Materials"
+msgstr "Materiaal"
+
+#: Workorders.php:327
+msgid "Add material"
+msgstr "Materiaal toevoegen"
+
+#: Workorders.php:331
+msgid "From the list (optional)"
+msgstr "Uit de lijst (optioneel)"
+
+#: Workorders.php:341
+msgid "Extra work"
+msgstr "Meerwerk"
+
+#: Workorders.php:342
+msgid "Work that is not in the quote needs the customer's approval before you do it."
+msgstr "Werk dat niet in de offerte staat, heeft het akkoord van de klant nodig voor je het uitvoert."
+
+#: Workorders.php:346
+msgid "Waiting for approval: %s incl. VAT"
+msgstr "Wacht op akkoord: %s incl. btw"
+
+#: Workorders.php:435
+msgid "Name of the customer"
+msgstr "Naam van de klant"
+
+#: Workorders.php:350
+msgid "Customer approves the extra work"
+msgstr "Klant keurt het meerwerk goed"
+
+#: Workorders.php:353
+msgid "Customer declines"
+msgstr "Klant weigert"
+
+#: Workorders.php:353
+msgid "Record that the customer declines this extra work?"
+msgstr "Vastleggen dat de klant dit meerwerk weigert?"
+
+#: Workorders.php:354
+msgid "Customer not here: send link"
+msgstr "Klant niet aanwezig: link sturen"
+
+#: Workorders.php:363
+msgid "Add extra work"
+msgstr "Meerwerk toevoegen"
+
+#: Workorders.php:373
+msgid "Photos"
+msgstr "Foto's"
+
+#: Workorders.php:385
+msgid "Take or choose photos"
+msgstr "Foto's nemen of kiezen"
+
+#: Workorders.php:386
+msgid "Upload"
+msgstr "Uploaden"
+
+#: Privacy.php:167
+msgid "Findings"
+msgstr "Vaststellingen"
+
+#: Workorders.php:396
+msgid "Description of the job"
+msgstr "Omschrijving van de opdracht"
+
+#: Workorders.php:398
+msgid "What did you find and do?"
+msgstr "Wat heb je vastgesteld en gedaan?"
+
+#: Workorders.php:399
+msgid "Follow-up advice for the customer"
+msgstr "Advies voor de klant (vervolg)"
+
+#: Workorders.php:400
+msgid "Tip: tap the microphone on your keyboard to dictate instead of typing."
+msgstr "Tip: tik op de microfoon van je toetsenbord om in te spreken in plaats van te typen."
+
+#: Workorders.php:411
+msgid "Total"
+msgstr "Totaal"
+
+#: Workorders.php:419
+msgid "Cost price (internal)"
+msgstr "Kostprijs (intern)"
+
+#: Workorders.php:422
+msgid "Counts: work that is ticked off, hours, materials and approved extra work."
+msgstr "Telt mee: afgevinkt werk, uren, materiaal en goedgekeurd meerwerk."
+
+#: Workorders.php:423
+msgid "Preview the work order (PDF)"
+msgstr "Voorbeeld van de werkbon (pdf)"
+
+#: Workorders.php:1169
+msgid "There is still extra work waiting for the customer. Let the customer decide first, or remove those lines."
+msgstr "Er wacht nog meerwerk op de klant. Laat de klant eerst beslissen, of verwijder die regels."
+
+#: Workorders.php:433
+msgid "The customer signs for the work carried out. After completing, the work order can no longer be changed and the customer receives it by email."
+msgstr "De klant tekent voor het uitgevoerde werk. Na het afronden kan de werkbon niet meer gewijzigd worden en krijgt de klant ze per e-mail."
+
+#: Workorders.php:434
+msgid "The customer is not present (complete without signature)"
+msgstr "De klant is niet aanwezig (afronden zonder handtekening)"
+
+#: Workorders.php:436
+msgid "Complete the work order? It can no longer be changed afterwards."
+msgstr "Werkbon afronden? Daarna kun je niets meer wijzigen."
+
+#: Workorders.php:436
+msgid "Complete work order"
+msgstr "Werkbon afronden"
+
+#: Workorders.php:440
+msgid "Cancel work order"
+msgstr "Werkbon annuleren"
+
+#: Workorders.php:440
+msgid "Cancel this work order? Everything stays saved."
+msgstr "Deze werkbon annuleren? Alles blijft bewaard."
+
+#: Workorders.php:453
+msgid "Completed on %s"
+msgstr "Afgerond op %s"
+
+#: Workorders.php:459
+msgid "Work order version %d (PDF)"
+msgstr "Werkbon versie %d (pdf)"
+
+#: Workorders.php:459
+msgid "signed by the customer"
+msgstr "getekend door de klant"
+
+#: Workorders.php:459
+msgid "without signature"
+msgstr "zonder handtekening"
+
+#: Workorders.php:463
+msgid "Reopen"
+msgstr "Heropenen"
+
+#: Workorders.php:463
+msgid "Reopen this work order? Completing it again makes a new version."
+msgstr "Deze werkbon heropenen? Opnieuw afronden maakt een nieuwe versie."
+
+#: Workorders.php:480
+msgid "Default"
+msgstr "Standaard"
+
+#: Workorders.php:482
+msgid "Cost price per unit (internal)"
+msgstr "Kostprijs per eenheid (intern)"
+
+#: Workorders.php:497
+msgid "cost %s"
+msgstr "kost %s"
+
+#: Workorders.php:506
+msgid "Remove this line?"
+msgstr "Deze regel verwijderen?"
+
+#: Workorders.php:529
+msgid "No work order yet. Open one from the appointment in the schedule."
+msgstr "Nog geen werkbon. Open er een vanuit de afspraak in de agenda."
+
+#: Workorders.php:539
+msgid "New work order"
+msgstr "Nieuwe werkbon"
+
+#: WorkorderPdf.php:74
+msgid "Work order"
+msgstr "Werkbon"
+
+#: Workorders.php:561
+msgid "Open work order"
+msgstr "Werkbon openen"
+
+#: Dossiers.php:305
+msgid "Work order created"
+msgstr "Werkbon aangemaakt"
+
+#: Dossiers.php:306
+msgid "Work started"
+msgstr "Werk gestart"
+
+#: Dossiers.php:307
+msgid "Line added to the work order"
+msgstr "Regel toegevoegd aan de werkbon"
+
+#: Dossiers.php:308
+msgid "Line removed from the work order"
+msgstr "Regel verwijderd van de werkbon"
+
+#: Dossiers.php:309
+msgid "Time recorded with the clock"
+msgstr "Tijd geregistreerd met de klok"
+
+#: Dossiers.php:310
+msgid "Photos added to the work order"
+msgstr "Foto's toegevoegd aan de werkbon"
+
+#: Dossiers.php:311
+msgid "Work order assigned"
+msgstr "Werkbon toegewezen"
+
+#: Dossiers.php:312
+msgid "Extra work sent to the customer for approval"
+msgstr "Meerwerk ter goedkeuring naar de klant gestuurd"
+
+#: WorkorderPdf.php:154
+msgid "Extra work approved by the customer"
+msgstr "Meerwerk goedgekeurd door de klant"
+
+#: Dossiers.php:314
+msgid "Extra work declined by the customer"
+msgstr "Meerwerk geweigerd door de klant"
+
+#: Dossiers.php:315
+msgid "Work order completed"
+msgstr "Werkbon afgerond"
+
+#: Dossiers.php:316
+msgid "Work order reopened"
+msgstr "Werkbon heropend"
+
+#: Dossiers.php:317
+msgid "Work order cancelled"
+msgstr "Werkbon geannuleerd"
+
+#: Settings.php:121
+msgid "Hourly rate for recorded hours, excl. VAT (empty = only record the time)"
+msgstr "Uurtarief voor geregistreerde uren, excl. btw (leeg = alleen de tijd registreren)"
+
+#: Settings.php:123
+msgid "Leave empty for jobs with a fixed price from the quote, so hours are not charged twice. The planner can still set a rate per line."
+msgstr "Laat leeg bij opdrachten met een vaste prijs uit de offerte, zodat uren niet dubbel in rekening gebracht worden. De planner kan nog per regel een tarief invullen."
+
+#: Settings.php:124
+msgid "Internal cost per hour (only visible to the owner)"
+msgstr "Interne kost per uur (alleen zichtbaar voor de eigenaar)"
+
+#: WorkorderPage.php:51
+msgid "This link is no longer valid. Please contact us."
+msgstr "Deze link is niet meer geldig. Neem contact met ons op."
+
+#: WorkorderPage.php:64
+msgid "Thank you. Your approval has been recorded. We will carry out the extra work."
+msgstr "Bedankt. Je akkoord is geregistreerd. We voeren het meerwerk uit."
+
+#: WorkorderPage.php:65
+msgid "Your answer has been recorded. We will not carry out this extra work."
+msgstr "Je antwoord is geregistreerd. We voeren dit meerwerk niet uit."
+
+#: WorkorderPage.php:74
+msgid "Extra work for your approval"
+msgstr "Meerwerk ter goedkeuring"
+
+#: WorkorderPage.php:75
+msgid "During the work we found extra work that is not in the quote. We only carry it out with your approval."
+msgstr "Tijdens het werk zagen we meerwerk dat niet in de offerte staat. We voeren het alleen uit met je akkoord."
+
+#: WorkorderPage.php:83
+msgid "Approve"
+msgstr "Goedkeuren"
+
+#: WorkorderPage.php:86
+msgid "Sign with your finger, a pen or the mouse."
+msgstr "Teken met je vinger, een pen of de muis."
+
+#: WorkorderPage.php:87
+msgid "I approve the extra work"
+msgstr "Ik keur het meerwerk goed"
+
+#: WorkorderPage.php:89
+msgid "I do not want this extra work"
+msgstr "Ik wil dit meerwerk niet"
+
+#: WorkorderPage.php:90
+msgid "Reason (optional)"
+msgstr "Reden (optioneel)"
+
+#: WorkorderPage.php:91
+msgid "Decline this extra work?"
+msgstr "Dit meerwerk weigeren?"
+
+#: WorkorderPage.php:91
+msgid "Decline"
+msgstr "Weigeren"
+
+#: WorkorderPage.php:93
+msgid "The work is done. You can download the work order with everything we did."
+msgstr "Het werk is klaar. Je kunt de werkbon downloaden met alles wat we gedaan hebben."
+
+#: Workorders.php:1565
+msgid "Download the work order (PDF)"
+msgstr "Werkbon downloaden (pdf)"
+
+#: WorkorderPage.php:96
+msgid "There is no extra work waiting for your approval."
+msgstr "Er wacht geen meerwerk op je akkoord."
+
+#: WorkorderPage.php:162
+msgid "This work order cannot be shown. Please contact us."
+msgstr "Deze werkbon kan niet getoond worden. Neem contact met ons op."
+
+#: WorkorderPdf.php:74
+msgid "Work order (preview)"
+msgstr "Werkbon (voorbeeld)"
+
+#: WorkorderPdf.php:114
+msgid "Work address"
+msgstr "Werfadres"
+
+#: WorkorderPdf.php:130
+msgid "Carried out by: %s"
+msgstr "Uitgevoerd door: %s"
+
+#: WorkorderPdf.php:141
+msgid "Work carried out"
+msgstr "Uitgevoerd werk"
+
+#: WorkorderPdf.php:145
+msgid "Hours worked (%s)"
+msgstr "Gewerkte uren (%s)"
+
+#: WorkorderPdf.php:166
+msgid "Approved by %1$s on %2$s (%3$s)."
+msgstr "Goedgekeurd door %1$s op %2$s (%3$s)."
+
+#: WorkorderPdf.php:169
+msgid "online via link"
+msgstr "online via link"
+
+#: WorkorderPdf.php:169
+msgid "signed on site"
+msgstr "ter plaatse getekend"
+
+#: WorkorderPdf.php:178
+msgid "Extra work declined by the customer (not carried out)"
+msgstr "Meerwerk geweigerd door de klant (niet uitgevoerd)"
+
+#: WorkorderPdf.php:184
+msgid "Not carried out"
+msgstr "Niet uitgevoerd"
+
+#: Privacy.php:168
+msgid "Follow-up advice"
+msgstr "Advies (vervolg)"
+
+#: WorkorderPdf.php:201
+msgid "%d photo is kept in the file."
+msgid_plural "%d photos are kept in the file."
+msgstr[0] "%d foto wordt bewaard in het dossier."
+msgstr[1] "%d foto's worden bewaard in het dossier."
+
+#: WorkorderPdf.php:228
+msgid "PREVIEW: work order not completed yet"
+msgstr "VOORBEELD: werkbon nog niet afgerond"
+
+#: WorkorderPdf.php:325
+msgid "Rate excl."
+msgstr "Tarief excl."
+
+#: WorkorderPdf.php:383
+msgid "Completed without customer signature"
+msgstr "Afgerond zonder handtekening van de klant"
+
+#: WorkorderPdf.php:385
+msgid "The customer was not present when the work was completed."
+msgstr "De klant was niet aanwezig bij het afronden van het werk."
+
+#: Privacy.php:156
+msgid "Signed for completion"
+msgstr "Getekend voor uitvoering"
+
+#: WorkorderPdf.php:418
+msgid "Fingerprint of this work order (SHA-256): %s"
+msgstr "Vingerafdruk van deze werkbon (SHA-256): %s"
+
+#: Workorders.php:47
+msgid "To do"
+msgstr "Te doen"
+
+#: Workorders.php:58
+msgid "Approved"
+msgstr "Goedgekeurd"
+
+#: Workorders.php:184
+msgid "You are not allowed to change this work order."
+msgstr "Je mag deze werkbon niet wijzigen."
+
+#: Workorders.php:997
+msgid "This work order is completed. Ask the planner to reopen it."
+msgstr "Deze werkbon is afgerond. Vraag de planner om ze te heropenen."
+
+#: Workorders.php:1425
+msgid "Work order not found."
+msgstr "Werkbon niet gevonden."
+
+#: Workorders.php:270
+msgid "%1$d:%2$02d h"
+msgstr "%1$d:%2$02d u"
+
+#: Workorders.php:340
+msgid "Appointment not found."
+msgstr "Afspraak niet gevonden."
+
+#: Workorders.php:309
+msgid "A work order can only be made for a confirmed appointment."
+msgstr "Een werkbon kan alleen voor een bevestigde afspraak gemaakt worden."
+
+#: Workorders.php:584
+msgid "This work order has reached the maximum number of lines."
+msgstr "Deze werkbon heeft het maximale aantal regels bereikt."
+
+#: Workorders.php:615
+msgid "Enter the time worked, for example 1:30."
+msgstr "Vul de gewerkte tijd in, bijvoorbeeld 1:30."
+
+#: Workorders.php:631
+msgid "Describe what it is."
+msgstr "Omschrijf wat het is."
+
+#: Workorders.php:635
+msgid "Enter a quantity, for example 2 or 2,5."
+msgstr "Vul een aantal in, bijvoorbeeld 2 of 2,5."
+
+#: Workorders.php:706
+msgid "Line not found."
+msgstr "Regel niet gevonden."
+
+#: Workorders.php:721
+msgid "The customer already decided on this extra work. It stays on the work order."
+msgstr "De klant heeft al over dit meerwerk beslist. Het blijft op de werkbon."
+
+#: Workorders.php:772
+msgid "Team member not found."
+msgstr "Medewerker niet gevonden."
+
+#: Workorders.php:826
+msgid "At most %d files at once."
+msgstr "Hoogstens %d bestanden tegelijk."
+
+#: Workorders.php:989
+msgid "A decision was already recorded for this extra work."
+msgstr "Voor dit meerwerk is al een beslissing geregistreerd."
+
+#: Workorders.php:1087
+msgid "There is no extra work waiting for approval."
+msgstr "Er wacht geen meerwerk op akkoord."
+
+#: Workorders.php:1064
+msgid "The extra work was changed in the meantime. Please review it again before you decide."
+msgstr "Het meerwerk werd intussen gewijzigd. Bekijk het opnieuw voor je beslist."
+
+#: Workorders.php:1096
+msgid "During the work (%s) we found extra work that needs your approval before we do it."
+msgstr "Tijdens het werk (%s) zagen we meerwerk dat je akkoord nodig heeft voor we het uitvoeren."
+
+#: Workorders.php:1102
+msgid "View and approve the extra work"
+msgstr "Meerwerk bekijken en goedkeuren"
+
+#: Workorders.php:1104
+msgid "Extra work for your approval (%s)"
+msgstr "Meerwerk ter goedkeuring (%s)"
+
+#: Workorders.php:1183
+msgid "Let the customer type their name, or tick that the customer is not present."
+msgstr "Laat de klant de naam invullen, of vink aan dat de klant niet aanwezig is."
+
+#: Workorders.php:1238
+msgid "The work order could not be completed. Nothing was changed. Please try again."
+msgstr "De werkbon kon niet afgerond worden. Er is niets gewijzigd. Probeer het opnieuw."
+
+#: Workorders.php:1268
+msgid "Only a completed work order can be reopened."
+msgstr "Alleen een afgeronde werkbon kan heropend worden."
+
+#: Workorders.php:1291
+msgid "Only an open work order can be cancelled."
+msgstr "Alleen een open werkbon kan geannuleerd worden."
+
+#: Workorders.php:1537
+msgid "Thank you. You approved this extra work for work order %s:"
+msgstr "Bedankt. Je hebt dit meerwerk voor werkbon %s goedgekeurd:"
+
+#: Workorders.php:1539
+msgid "Confirmation: extra work approved (%s)"
+msgstr "Bevestiging: meerwerk goedgekeurd (%s)"
+
+#: Workorders.php:1544
+msgid "%1$s approved the extra work for work order %2$s."
+msgstr "%1$s heeft het meerwerk voor werkbon %2$s goedgekeurd."
+
+#: Workorders.php:1545
+msgid "%1$s declined the extra work for work order %2$s."
+msgstr "%1$s heeft het meerwerk voor werkbon %2$s geweigerd."
+
+#: Workorders.php:1550
+msgid "Open the work order"
+msgstr "Werkbon openen"
+
+#: Workorders.php:1552
+msgid "Extra work decided (%s)"
+msgstr "Beslissing over meerwerk (%s)"
+
+#: Workorders.php:1564
+msgid "The work is done. Here is the work order %s with everything we did."
+msgstr "Het werk is klaar. Hier is werkbon %s met alles wat we gedaan hebben."
+
+#: Workorders.php:1567
+msgid "This version %d replaces the previous work order."
+msgstr "Deze versie %d vervangt de vorige werkbon."
+
+#: Workorders.php:1570
+msgid "Your work order %1$s from %2$s"
+msgstr "Je werkbon %1$s van %2$s"
+
+#: Privacy.php:156
+msgid "Extra work approved"
+msgstr "Meerwerk goedgekeurd"
+
+#: Privacy.php:156
+msgid "Extra work declined"
+msgstr "Meerwerk geweigerd"
+
+#: Privacy.php:261
+msgid "Work orders were kept without personal details (numbers, lines, hours and amounts only) because of the legal retention period for accounting."
+msgstr "Werkbonnen werden bewaard zonder persoonsgegevens (alleen nummers, regels, uren en bedragen) wegens de wettelijke bewaartermijn voor de boekhouding."
+
+#: Workorders.php:428
+msgid "Finish"
+msgstr "Afronden"
+
+msgctxt "status"
+msgid "Open"
+msgstr "Open"
+
+msgid "File closed"
+msgstr "Dossier afgesloten"
+
+msgid "File reopened"
+msgstr "Dossier heropend"
+
+msgid "Task added"
+msgstr "Taak toegevoegd"
+
+msgid "Task handled"
+msgstr "Taak afgehandeld"
+
+msgid "Task ignored, with a reason"
+msgstr "Taak genegeerd, met reden"
+
+msgid "Task postponed"
+msgstr "Taak uitgesteld"
+
+msgid "Task put back"
+msgstr "Taak teruggezet"
+
+msgid "Automatic message sent"
+msgstr "Automatisch bericht verstuurd"
+
+msgid "Automatic message could not be sent"
+msgstr "Automatisch bericht kon niet verstuurd worden"
+
+msgid "Today and automations"
+msgstr "Vandaag en automatiseringen"
+
+msgid "Flag a quote without an answer after (days)"
+msgstr "Offerte zonder antwoord melden na (dagen)"
+
+msgid "Flag an approved quote without an appointment after (days)"
+msgstr "Aanvaarde offerte zonder afspraak melden na (dagen)"
+
+msgid "Link to your review page (Google, Trustpilot …, starts with https://)"
+msgstr "Link naar je reviewpagina (Google, Trustpilot …, begint met https://)"
+
+msgid "Automations only react to what happens after you switch them on. By default every message first appears in Today for approval; nothing is sent without your check unless you choose to send automatically."
+msgstr "Automatiseringen reageren alleen op wat gebeurt nadat je ze aanzet. Standaard verschijnt elk bericht eerst in Vandaag om goed te keuren; er gaat niets weg zonder jouw controle, tenzij je kiest voor automatisch versturen."
+
+msgid "After (days)"
+msgstr "Na (dagen)"
+
+msgid "Sending"
+msgstr "Versturen"
+
+msgid "First approve in Today"
+msgstr "Eerst goedkeuren in Vandaag"
+
+msgid "Send automatically"
+msgstr "Automatisch versturen"
+
+msgid "%d thing needs your attention."
+msgid_plural "%d things need your attention."
+msgstr[0] "%d zaak vraagt je aandacht."
+msgstr[1] "%d zaken vragen je aandacht."
+
+msgid "Nothing needs your attention right now."
+msgstr "Er vraagt nu niets je aandacht."
+
+msgid "Everything"
+msgstr "Alles"
+
+msgid "Only mine"
+msgstr "Alleen van mij"
+
+msgid "Overdue"
+msgstr "Te laat"
+
+msgid "Coming up"
+msgstr "Binnenkort"
+
+msgid "All clear."
+msgstr "Alles in orde."
+
+msgid "Flow checks quotes, work orders, absences, payments and calendar links every few minutes and lists here what needs a decision."
+msgstr "Flow controleert om de paar minuten offertes, werkbonnen, afwezigheden, betalingen en agendakoppelingen en zet hier wat een beslissing vraagt."
+
+msgid "Postponed"
+msgstr "Uitgesteld"
+
+msgid "Handled in the last 7 days"
+msgstr "Afgehandeld in de laatste 7 dagen"
+
+msgid "Put back"
+msgstr "Terugzetten"
+
+msgid "Marked as handled."
+msgstr "Afgehandeld."
+
+msgid "Ignored. This will not come back."
+msgstr "Genegeerd. Dit komt niet terug."
+
+msgid "Postponed."
+msgstr "Uitgesteld."
+
+msgid "Put back on the list."
+msgstr "Terug op de lijst gezet."
+
+msgid "Task added."
+msgstr "Taak toegevoegd."
+
+msgid "Message sent."
+msgstr "Bericht verstuurd."
+
+msgid "Not sent: the situation changed in the meantime."
+msgstr "Niet verstuurd: de situatie is intussen veranderd."
+
+msgid "The message could not be sent. A task was added."
+msgstr "Het bericht kon niet verstuurd worden. Er is een taak toegevoegd."
+
+msgid "File closed."
+msgstr "Dossier afgesloten."
+
+msgid "File reopened."
+msgstr "Dossier heropend."
+
+msgid "Planner"
+msgstr "Planner"
+
+msgid "postponed until %s"
+msgstr "uitgesteld tot %s"
+
+msgid "due %s"
+msgstr "uiterlijk %s"
+
+msgid "View message"
+msgstr "Bericht bekijken"
+
+msgid "To %1$s · %2$s"
+msgstr "Aan %1$s · %2$s"
+
+msgid "Handled"
+msgstr "Afgehandeld"
+
+msgid "Postpone until"
+msgstr "Uitstellen tot"
+
+msgid "Tomorrow"
+msgstr "Morgen"
+
+msgid "In 3 days"
+msgstr "Over 3 dagen"
+
+msgid "Next week"
+msgstr "Volgende week"
+
+msgid "Postpone"
+msgstr "Uitstellen"
+
+msgid "Ignore…"
+msgstr "Negeren…"
+
+msgid "Why can this be ignored? (required)"
+msgstr "Waarom mag dit genegeerd worden? (verplicht)"
+
+msgid "Ignore for good"
+msgstr "Definitief negeren"
+
+msgid "Send"
+msgstr "Versturen"
+
+msgid "Choose a solution"
+msgstr "Oplossing kiezen"
+
+msgid "Open quote"
+msgstr "Offerte openen"
+
+msgid "Check the calendar link"
+msgstr "Agendakoppeling nakijken"
+
+msgid "Close file"
+msgstr "Dossier afsluiten"
+
+msgid "Open file"
+msgstr "Dossier openen"
+
+msgid "Add a task"
+msgstr "Taak toevoegen"
+
+msgid "What needs to be done?"
+msgstr "Wat moet er gebeuren?"
+
+msgid "File number (optional)"
+msgstr "Dossiernummer (optioneel)"
+
+msgid "Responsible"
+msgstr "Verantwoordelijke"
+
+msgid "Due date (optional)"
+msgstr "Uiterste datum (optioneel)"
+
+msgid "Note (optional)"
+msgstr "Opmerking (optioneel)"
+
+msgid "Add task"
+msgstr "Taak toevoegen"
+
+msgid "Nothing to do for this file."
+msgstr "Niets te doen voor dit dossier."
+
+msgid "Closed on %s."
+msgstr "Afgesloten op %s."
+
+msgid "Reopen file"
+msgstr "Dossier heropenen"
+
+msgid "This file cannot be closed yet:"
+msgstr "Dit dossier kan nog niet afgesloten worden:"
+
+msgid "Note (optional, e.g. customer did not go ahead)"
+msgstr "Opmerking (optioneel, bv. klant ging niet verder)"
+
+msgid "Task not found."
+msgstr "Taak niet gevonden."
+
+msgid "Reminder for quotes without an answer"
+msgstr "Herinnering bij offertes zonder antwoord"
+
+msgid "Sends the customer a reminder with the link to the quote when there is no answer after the set number of days. Once per version, not for expired quotes."
+msgstr "Stuurt de klant een herinnering met de link naar de offerte als er na het ingestelde aantal dagen geen antwoord is. Eén keer per versie, niet voor verlopen offertes."
+
+msgid "Invite to plan after approval"
+msgstr "Uitnodigen om te plannen na akkoord"
+
+msgid "Sends the customer a link to choose a time when the quote is approved but no appointment has been made after the set number of days. Needs the booking page."
+msgstr "Stuurt de klant een link om een moment te kiezen als de offerte aanvaard is maar er na het ingestelde aantal dagen nog geen afspraak is. Vraagt de boekingspagina."
+
+msgid "Ask for a review"
+msgstr "Om een review vragen"
+
+msgid "Asks the customer for a review a few days after the last work order of the file is completed. Once per file. Needs the link to your review page."
+msgstr "Vraagt de klant om een review, een paar dagen nadat de laatste werkbon van het dossier is afgerond. Eén keer per dossier. Vraagt de link naar je reviewpagina."
+
+msgid "Message ready to send: %s"
+msgstr "Bericht klaar om te versturen: %s"
+
+msgid "Subject: \"%s\". Check the message and send it, or ignore it."
+msgstr "Onderwerp: \"%s\". Kijk het bericht na en verstuur het, of negeer het."
+
+msgid "Check the message and send it, or ignore it."
+msgstr "Kijk het bericht na en verstuur het, of negeer het."
+
+msgid "Sending was interrupted. Check in the file whether the customer received the message; Flow does not send it again by itself."
+msgstr "Het versturen werd onderbroken. Kijk in het dossier na of de klant het bericht kreeg; Flow verstuurt het niet zelf opnieuw."
+
+msgid "You are not allowed to change this task."
+msgstr "Je mag deze taak niet wijzigen."
+
+msgid "This task was already handled or changed in the meantime."
+msgstr "Deze taak is intussen al afgehandeld of gewijzigd."
+
+msgid "The message could not be sent (no valid email address or the mail server refused it). Contact the customer in another way."
+msgstr "Het bericht kon niet verstuurd worden (geen geldig e-mailadres of de mailserver weigerde het). Neem op een andere manier contact op met de klant."
+
+msgid "Message not sent: %s"
+msgstr "Bericht niet verstuurd: %s"
+
+msgid "The file was cancelled."
+msgstr "Het dossier is geannuleerd."
+
+msgid "The customer has already decided, or there is a newer version."
+msgstr "De klant heeft al beslist, of er is een nieuwere versie."
+
+msgid "The quote has expired."
+msgstr "De offerte is verlopen."
+
+msgid "The quote has no customer link."
+msgstr "De offerte heeft geen klantlink."
+
+msgid "The customer has no valid email address."
+msgstr "De klant heeft geen geldig e-mailadres."
+
+msgid "An appointment has already been made, or the quote changed."
+msgstr "Er is al een afspraak gemaakt, of de offerte is gewijzigd."
+
+msgid "There is no booking page."
+msgstr "Er is geen boekingspagina."
+
+msgid "Thank you for approving quote %s. You can now choose a time that suits you for the work."
+msgstr "Bedankt voor je akkoord op offerte %s. Je kunt nu zelf een moment voor het werk kiezen dat voor je uitkomt."
+
+msgid "Choose a time"
+msgstr "Moment kiezen"
+
+msgid "The link is valid for 7 days. Would you rather plan by phone? Just reply to this email."
+msgstr "De link is 7 dagen geldig. Plan je liever telefonisch? Antwoord dan gewoon op deze mail."
+
+msgid "Choose a time for your job (%s)"
+msgstr "Kies een moment voor je opdracht (%s)"
+
+msgid "There is no link to a review page."
+msgstr "Er is geen link naar een reviewpagina."
+
+msgid "The work in this file is not completed."
+msgstr "Het werk in dit dossier is niet afgerond."
+
+msgid "Thank you for your trust. We have completed the work: %s."
+msgstr "Bedankt voor je vertrouwen. We hebben het werk afgerond: %s."
+
+msgid "Thank you for your trust. We have completed the work."
+msgstr "Bedankt voor je vertrouwen. We hebben het werk afgerond."
+
+msgid "Would you take a minute to share your experience? It helps other customers and helps us a lot."
+msgstr "Wil je even de tijd nemen om je ervaring te delen? Dat helpt andere klanten en helpt ons enorm."
+
+msgid "Write a review"
+msgstr "Review schrijven"
+
+msgid "How did we do? %s"
+msgstr "Hoe hebben we het gedaan? %s"
+
+msgid "On %s we sent you a quote. Have you had a chance to look at it? If you have any questions, just reply to this email."
+msgstr "Op %s stuurden we je een offerte. Heb je ze al kunnen bekijken? Heb je vragen, antwoord dan gewoon op deze mail."
+
+msgid "This file is closed. Reopen the file first."
+msgstr "Dit dossier is afgesloten. Heropen eerst het dossier."
+
+msgid "%d work order is not completed or cancelled yet."
+msgid_plural "%d work orders are not completed or cancelled yet."
+msgstr[0] "%d werkbon is nog niet afgerond of geannuleerd."
+msgstr[1] "%d werkbonnen zijn nog niet afgerond of geannuleerd."
+
+msgid "%d appointment is still planned or waiting for a new time."
+msgid_plural "%d appointments are still planned or waiting for a new time."
+msgstr[0] "%d afspraak staat nog gepland of wacht op een nieuw moment."
+msgstr[1] "%d afspraken staan nog gepland of wachten op een nieuw moment."
+
+msgid "%d quote is still waiting for the customer."
+msgid_plural "%d quotes are still waiting for the customer."
+msgstr[0] "%d offerte wacht nog op de klant."
+msgstr[1] "%d offertes wachten nog op de klant."
+
+msgid "You are not allowed to close files."
+msgstr "Je mag geen dossiers afsluiten."
+
+msgid "This file is already closed."
+msgstr "Dit dossier is al afgesloten."
+
+msgid "The file was changed in the meantime. Nothing was changed. Please try again."
+msgstr "Het dossier is intussen gewijzigd. Er is niets veranderd. Probeer het opnieuw."
+
+msgid "Only a closed file can be reopened."
+msgstr "Alleen een afgesloten dossier kan heropend worden."
+
+msgid "Absence"
+msgstr "Afwezigheid"
+
+msgid "Payments"
+msgstr "Betalingen"
+
+msgid "Calendar link"
+msgstr "Agendakoppeling"
+
+msgid "Automation"
+msgstr "Automatisering"
+
+msgid "Added by hand"
+msgstr "Zelf toegevoegd"
+
+msgid "Appointment without a team member: %1$s on %2$s"
+msgstr "Afspraak zonder medewerker: %1$s op %2$s"
+
+msgid "%s is absent that day. The appointment has no replacement or new time yet."
+msgstr "%s is die dag afwezig. De afspraak heeft nog geen vervanger of nieuw moment."
+
+msgid "Quote %s expired without an answer"
+msgstr "Offerte %s verlopen zonder antwoord"
+
+msgid "The quote was valid until %s and the customer has not decided. Call the customer, send a new version or close the file."
+msgstr "De offerte was geldig tot %s en de klant heeft niet beslist. Bel de klant, stuur een nieuwe versie of sluit het dossier af."
+
+msgid "Quote %1$s: no answer after %2$d day"
+msgid_plural "Quote %1$s: no answer after %2$d days"
+msgstr[0] "Offerte %1$s: geen antwoord na %2$d dag"
+msgstr[1] "Offerte %1$s: geen antwoord na %2$d dagen"
+
+msgid "Sent on %s. Call the customer or send a reminder."
+msgstr "Verstuurd op %s. Bel de klant of stuur een herinnering."
+
+msgid "Quote %s approved, no appointment yet"
+msgstr "Offerte %s aanvaard, nog geen afspraak"
+
+msgid "The customer approved on %s. Plan the work so the customer is not left waiting."
+msgstr "De klant gaf akkoord op %s. Plan het werk, zodat de klant niet blijft wachten."
+
+msgid "Extra work waiting for the customer (%s)"
+msgstr "Meerwerk wacht op de klant (%s)"
+
+msgid "%1$d line of extra work has been waiting for approval since %2$s. The work order cannot be completed until the customer decides."
+msgid_plural "%1$d lines of extra work have been waiting for approval since %2$s. The work order cannot be completed until the customer decides."
+msgstr[0] "%1$d meerwerkregel wacht sinds %2$s op akkoord. De werkbon kan pas afgerond worden als de klant beslist."
+msgstr[1] "%1$d meerwerkregels wachten sinds %2$s op akkoord. De werkbon kan pas afgerond worden als de klant beslist."
+
+msgid "Work order %s is not completed"
+msgstr "Werkbon %s is niet afgerond"
+
+msgid "The appointment was on %s. Complete the work order with the customer's signature, or cancel it."
+msgstr "De afspraak was op %s. Rond de werkbon af met de handtekening van de klant, of annuleer hem."
+
+msgid "Work started on %s. Complete the work order with the customer's signature, or cancel it."
+msgstr "Het werk begon op %s. Rond de werkbon af met de handtekening van de klant, of annuleer hem."
+
+msgid "The clock is still running on work order %s"
+msgstr "De klok loopt nog op werkbon %s"
+
+msgid "Started on %1$s by %2$s. Stop the clock or correct the hours; a forgotten clock counts at most 16 hours."
+msgstr "Gestart op %1$s door %2$s. Stop de klok of verbeter de uren; een vergeten klok telt hoogstens 16 uur."
+
+msgid "Started on %s. Stop the clock or correct the hours; a forgotten clock counts at most 16 hours."
+msgstr "Gestart op %s. Stop de klok of verbeter de uren; een vergeten klok telt hoogstens 16 uur."
+
+msgid "Refund not done yet: %s"
+msgstr "Terugbetaling nog niet gebeurd: %s"
+
+msgid "The appointment was cancelled, but the paid amount has not been refunded. Flow retries every hour for up to 7 days after the payment. Check the payment in Mollie."
+msgstr "De afspraak is geannuleerd, maar het betaalde bedrag is niet terugbetaald. Flow probeert het elk uur opnieuw, tot 7 dagen na de betaling. Kijk de betaling na in Mollie."
+
+msgid "Calendar link of %s has a problem"
+msgstr "Agendakoppeling van %s heeft een probleem"
+
+msgid "Flow uses the last good copy from %s; newer appointments in that calendar are not blocked."
+msgstr "Flow gebruikt de laatste goede kopie van %s; nieuwere afspraken in die agenda worden niet geblokkeerd."
+
+msgid "Busy times from that calendar are not blocked yet."
+msgstr "Bezette tijden uit die agenda worden nog niet geblokkeerd."
+
+msgid "File %s can be closed"
+msgstr "Dossier %s kan afgesloten worden"
+
+msgid "All work is completed and nothing is waiting any more. Check that everything has been invoiced, then close the file."
+msgstr "Al het werk is afgerond en er wacht niets meer. Kijk na of alles gefactureerd is en sluit dan het dossier af."
+
+msgid "Send or ignore this message."
+msgstr "Verstuur of negeer dit bericht."
+
+msgid "Write briefly why this can be ignored."
+msgstr "Schrijf kort waarom dit genegeerd mag worden."
+
+msgid "Choose a moment in the future (at most one year ahead)."
+msgstr "Kies een moment in de toekomst (hoogstens een jaar vooruit)."
+
+msgid "A message from an automation cannot be put back."
+msgstr "Een bericht van een automatisering kan niet teruggezet worden."
+
+msgid "Describe the task."
+msgstr "Beschrijf de taak."
+
+msgid "This person has no access to Flow."
+msgstr "Deze persoon heeft geen toegang tot Flow."
+
+msgid "The date is not valid."
+msgstr "De datum is niet geldig."
+
+msgid "The form has expired. Reload the page and try again."
+msgstr "Het formulier is verlopen. Laad de pagina opnieuw en probeer het nog eens."
+
+msgid "Ignored"
+msgstr "Genegeerd"
+
+msgid "Solved"
+msgstr "Opgelost"
+
+msgid "Tasks"
+msgstr "Taken"
+
+msgid "Task"
+msgstr "Taak"
+
+msgid "Task (details erased)"
+msgstr "Taak (details gewist)"
+
+msgid "Payment %s needs checking"
+msgstr "Betaling %s nakijken"
+
+msgid "Mollie reports this payment as paid, but not for the expected %s. Flow did not confirm the appointment. Check the payment in Mollie and refund or contact the customer."
+msgstr "Mollie meldt deze betaling als betaald, maar niet voor de verwachte %s. Flow heeft de afspraak niet bevestigd. Kijk de betaling na in Mollie en stort terug of neem contact op met de klant."
+
+msgid "Invoice or credit note registered"
+msgstr "Factuur of creditnota geregistreerd"
+
+msgid "Invoice registration removed"
+msgstr "Factuurregistratie verwijderd"
+
+msgid "Invoicing postponed"
+msgstr "Facturatie uitgesteld"
+
+msgid "Marked as not invoiced, on purpose"
+msgstr "Bewust niet gefactureerd"
+
+msgid "Invoicing resumed"
+msgstr "Toch factureren"
+
+msgid "Invoicing"
+msgstr "Facturatie"
+
+msgid "your accounting software"
+msgstr "je boekhoudpakket"
+
+msgid "Flow does not number invoices itself. Make the invoice in %s, then register its number here. Flow then knows what is invoiced and warns you about forgotten invoices."
+msgstr "Flow nummert zelf geen facturen. Maak de factuur in %s en registreer daarna het nummer hier. Zo weet Flow wat gefactureerd is en waarschuwt het je voor vergeten facturen."
+
+msgid "To invoice"
+msgstr "Te factureren"
+
+msgid "Postponed or not invoiced"
+msgstr "Uitgesteld of niet gefactureerd"
+
+msgid "Invoiced"
+msgstr "Gefactureerd"
+
+msgid "Nothing here."
+msgstr "Hier staat niets."
+
+msgid "Select all"
+msgstr "Alles selecteren"
+
+msgid "Work done"
+msgstr "Uitgevoerd"
+
+msgid "Still to invoice"
+msgstr "Nog te factureren"
+
+msgid "Download invoice proposal (CSV)"
+msgstr "Factuurvoorstel downloaden (CSV)"
+
+msgid "One line per completed item, with quantity, unit price and VAT rate, to copy into your accounting software."
+msgstr "Eén regel per uitgevoerd onderdeel, met aantal, eenheidsprijs en btw-tarief, om over te nemen in je boekhoudpakket."
+
+msgid "Work done (incl. VAT)"
+msgstr "Uitgevoerd (incl. btw)"
+
+msgid "Paid online (deposits)"
+msgstr "Online betaald (aanbetalingen)"
+
+msgid "deduct on the invoice"
+msgstr "in mindering brengen op de factuur"
+
+msgid "Registered"
+msgstr "Geregistreerd"
+
+msgid "Credit note"
+msgstr "Creditnota"
+
+msgid "Invoice"
+msgstr "Factuur"
+
+msgid "Remove this registration? The invoice itself stays in your accounting software."
+msgstr "Deze registratie verwijderen? De factuur zelf blijft in je boekhoudpakket."
+
+msgid "Not invoiced, on purpose:"
+msgstr "Bewust niet gefactureerd:"
+
+msgid "Postponed until %s:"
+msgstr "Uitgesteld tot %s:"
+
+msgid "Invoice after all"
+msgstr "Toch factureren"
+
+msgid "Register an invoice from %s"
+msgstr "Factuur uit %s registreren"
+
+msgid "Type"
+msgstr "Soort"
+
+msgid "Amount incl. VAT"
+msgstr "Bedrag incl. btw"
+
+msgid "Register"
+msgstr "Registreren"
+
+msgid "Not now"
+msgstr "Niet nu"
+
+msgid "Postpone invoicing until"
+msgstr "Facturatie uitstellen tot"
+
+msgid "Why (optional)"
+msgstr "Waarom (optioneel)"
+
+msgid "Do not invoice…"
+msgstr "Niet factureren…"
+
+msgid "Why is this file not invoiced? (required)"
+msgstr "Waarom wordt dit dossier niet gefactureerd? (verplicht)"
+
+msgid "Do not invoice"
+msgstr "Niet factureren"
+
+msgid "Select at least one file."
+msgstr "Kies minstens één dossier."
+
+msgid "Your accounting software (name, optional)"
+msgstr "Je boekhoudpakket (naam, optioneel)"
+
+msgid "Flag a completed file that is not invoiced after (days)"
+msgstr "Afgewerkt dossier zonder factuur melden na (dagen)"
+
+msgid "Invoice registered."
+msgstr "Factuur geregistreerd."
+
+msgid "Registration removed."
+msgstr "Registratie verwijderd."
+
+msgid "Invoicing postponed."
+msgstr "Facturatie uitgesteld."
+
+msgid "Marked as not invoiced, on purpose."
+msgstr "Gemarkeerd als bewust niet gefactureerd."
+
+msgid "This file will be invoiced after all."
+msgstr "Dit dossier wordt toch gefactureerd."
+
+msgid "Register invoice"
+msgstr "Factuur registreren"
+
+msgid "Not fully invoiced yet: %s still to invoice. Register the invoice, or mark that this file is not invoiced on purpose."
+msgstr "Nog niet volledig gefactureerd: nog %s te factureren. Registreer de factuur, of duid aan dat dit dossier bewust niet gefactureerd wordt."
+
+msgid "More invoiced than completed (%s too much). Check whether a credit note is needed."
+msgstr "Meer gefactureerd dan uitgevoerd (%s te veel). Kijk na of er een creditnota nodig is."
+
+msgid "Nothing to invoice"
+msgstr "Niets te factureren"
+
+msgid "Not invoiced"
+msgstr "Niet gefactureerd"
+
+msgid "Partly invoiced"
+msgstr "Deels gefactureerd"
+
+msgid "Invoiced more than completed"
+msgstr "Meer gefactureerd dan uitgevoerd"
+
+msgid "Not invoiced, on purpose"
+msgstr "Bewust niet gefactureerd"
+
+msgid "You are not allowed to change invoicing."
+msgstr "Je mag de facturatie niet wijzigen."
+
+msgid "Enter the number from your accounting software."
+msgstr "Vul het nummer uit je boekhoudpakket in."
+
+msgid "Enter the date of the invoice (not in the future)."
+msgstr "Vul de datum van de factuur in (niet in de toekomst)."
+
+msgid "Enter the amount including VAT."
+msgstr "Vul het bedrag inclusief btw in."
+
+msgid "This number is already registered. Check the number, or remove the earlier registration first."
+msgstr "Dit nummer is al geregistreerd. Kijk het nummer na, of verwijder eerst de vorige registratie."
+
+msgid "This registration no longer exists."
+msgstr "Deze registratie bestaat niet meer."
+
+msgid "Write briefly why this file is not invoiced."
+msgstr "Schrijf kort waarom dit dossier niet gefactureerd wordt."
+
+msgid "Choose a date in the future (at most one year ahead)."
+msgstr "Kies een datum in de toekomst (hoogstens een jaar vooruit)."
+
+msgid "Quantity"
+msgstr "Aantal"
+
+msgid "Unit price excl. VAT"
+msgstr "Eenheidsprijs excl. btw"
+
+msgid "VAT %"
+msgstr "Btw %"
+
+msgid "File %s: more invoiced than completed"
+msgstr "Dossier %s: meer gefactureerd dan uitgevoerd"
+
+msgid "File %s is not fully invoiced"
+msgstr "Dossier %s is niet volledig gefactureerd"
+
+msgid "Invoiced %1$s, but the completed work orders come to %2$s. Check whether a credit note is needed."
+msgstr "Gefactureerd: %1$s, maar de afgeronde werkbonnen komen op %2$s. Kijk na of er een creditnota nodig is."
+
+msgid "%1$s still to invoice for work completed on %2$s. Make the invoice in your accounting software and register its number here, or postpone it on purpose."
+msgstr "Nog %1$s te factureren voor werk afgerond op %2$s. Maak de factuur in je boekhoudpakket en registreer het nummer hier, of stel bewust uit."
+
+msgid "All work is completed and invoiced, and nothing is waiting any more. Close the file."
+msgstr "Al het werk is afgerond en gefactureerd, en er wacht niets meer. Sluit het dossier af."
+
+msgid "Amount"
+msgstr "Bedrag"
+
+msgid "Line changed."
+msgstr "Regel gewijzigd."
+
+msgid "The photo is shown in the PDF for the customer."
+msgstr "De foto staat in de pdf voor de klant."
+
+msgid "The photo is no longer shown in the PDF. It stays in the file."
+msgstr "De foto staat niet meer in de pdf. Ze blijft in het dossier."
+
+msgid "done on work order %s"
+msgstr "gedaan op werkbon %s"
+
+msgid "Myself (%s)"
+msgstr "Ikzelf (%s)"
+
+msgid "In PDF ✓"
+msgstr "In pdf ✓"
+
+msgid "Not in PDF"
+msgstr "Niet in pdf"
+
+msgid "Also show in the PDF for the customer"
+msgstr "Ook in de pdf voor de klant"
+
+msgid "Hourly rate excl. VAT"
+msgstr "Uurtarief excl. btw"
+
+msgid "This line comes from the approved quote. A changed price counts for this work order and the invoice; the quote itself stays as the customer signed it."
+msgstr "Deze regel komt uit de aanvaarde offerte. Een gewijzigde prijs geldt voor deze werkbon en de factuur; de offerte zelf blijft zoals de klant ze tekende."
+
+msgid "The customer has not decided yet. After a change, the customer approves the new proposal."
+msgstr "De klant heeft nog niet beslist. Na een wijziging keurt de klant het nieuwe voorstel goed."
+
+msgid "Line on the work order changed"
+msgstr "Regel op de werkbon gewijzigd"
+
+msgid "Photo shown in the work order PDF"
+msgstr "Foto in de werkbon-pdf gezet"
+
+msgid "Photo removed from the work order PDF"
+msgstr "Foto uit de werkbon-pdf gehaald"
+
+msgid "Until a date…"
+msgstr "Tot een datum…"
+
+msgid "Show again on"
+msgstr "Opnieuw tonen op"
+
+msgid "Choose a date after today, at most one year ahead."
+msgstr "Kies een datum na vandaag, hoogstens een jaar vooruit."
+
+msgid "Carried out on another work order"
+msgstr "Uitgevoerd op een andere werkbon"
+
+msgid "This photo is no longer available."
+msgstr "Deze foto is niet meer beschikbaar."
+
+msgid "This photo cannot be shown in the PDF. It is kept in the file."
+msgstr "Deze foto kan niet in de pdf. Ze blijft bewaard in het dossier."
+
+msgid "Work order %s is still open. Complete the work order: that also marks the appointment as done."
+msgstr "Werkbon %s staat nog open. Rond de werkbon af: dan staat de afspraak ook op klaar."
+
+msgid "Work has already been registered on work order %s, so the customer was there."
+msgstr "Op werkbon %s is al werk geregistreerd, dus de klant was er wel."
+
+msgid "Someone else is changing this work at the same moment. Please try again."
+msgstr "Iemand anders wijzigt dit werk op hetzelfde moment. Probeer het opnieuw."
+
+msgid "This work is already ticked off on work order %s."
+msgstr "Dit werk is al afgevinkt op werkbon %s."
+
+msgid "Someone else changed this line in the meantime. Check it and try again."
+msgstr "Iemand anders wijzigde deze regel intussen. Kijk ze na en probeer opnieuw."
+
+msgid "Photo not found."
+msgstr "Foto niet gevonden."
+
+msgid "sent on %s"
+msgstr "verstuurd op %s"
+
+msgid "email not sent"
+msgstr "e-mail niet verstuurd"
+
+msgid "email being sent"
+msgstr "e-mail wordt verstuurd"
+
+msgid "not sent yet"
+msgstr "nog niet verstuurd"
+
+msgid "Payment requests"
+msgstr "Betaalverzoeken"
+
+msgid "The payment requests could not be checked. Nothing was changed. Please try again."
+msgstr "De betaalverzoeken konden niet gecontroleerd worden. Er is niets gewijzigd. Probeer het opnieuw."
+
+msgid "Ask for an advance, a partial payment or the balance. The customer pays by bank transfer or online. A payment request is not an invoice."
+msgstr "Vraag een aanbetaling, een deelbetaling of het saldo. De klant betaalt met een overboeking of online. Een betaalverzoek is geen factuur."
+
+msgid "Received so far: %s."
+msgstr "Tot nu toe ontvangen: %s."
+
+msgid "received %s"
+msgstr "%s ontvangen"
+
+msgid "still %s"
+msgstr "nog %s"
+
+msgid "reference %s"
+msgstr "mededeling %s"
+
+msgid "The start of an online payment was unclear. Check in Mollie whether the customer paid before you allow a new online payment."
+msgstr "De start van een online betaling was onduidelijk. Kijk in Mollie na of de klant betaald heeft voor je een nieuwe online betaling toelaat."
+
+msgid "Send a reminder"
+msgstr "Herinnering sturen"
+
+msgid "Send to the customer"
+msgstr "Naar de klant sturen"
+
+msgid "Link for the customer"
+msgstr "Link voor de klant"
+
+msgid "Register a bank transfer…"
+msgstr "Overboeking registreren…"
+
+msgid "Amount received"
+msgstr "Ontvangen bedrag"
+
+msgid "Reference of the bank transaction"
+msgstr "Referentie van de banktransactie"
+
+msgid "Date received"
+msgstr "Ontvangen op"
+
+msgid "Did you check in Mollie that the customer did not pay? Then the customer can start a new online payment."
+msgstr "Heb je in Mollie nagekeken dat de klant niet betaald heeft? Dan kan de klant een nieuwe online betaling starten."
+
+msgid "Allow online payment again"
+msgstr "Online betalen opnieuw toelaten"
+
+msgid "Cancel payment request %s? The customer can no longer pay it."
+msgstr "Betaalverzoek %s annuleren? De klant kan het dan niet meer betalen."
+
+msgid "Cancel request"
+msgstr "Verzoek annuleren"
+
+msgid "Enter your bank account (IBAN) in %s to ask for payments."
+msgstr "Vul je rekeningnummer (IBAN) in bij %s om betalingen te vragen."
+
+msgid "Ask the owner to enter the bank account (IBAN) in the settings to ask for payments."
+msgstr "Vraag de eigenaar om het rekeningnummer (IBAN) in te vullen bij de instellingen om betalingen te vragen."
+
+msgid "New payment request"
+msgstr "Nieuw betaalverzoek"
+
+msgid "Pay by"
+msgstr "Te betalen voor"
+
+msgid "Message for the customer (optional)"
+msgstr "Bericht voor de klant (optioneel)"
+
+msgid "Send to the customer by email right away"
+msgstr "Meteen per e-mail naar de klant sturen"
+
+msgid "Create payment request"
+msgstr "Betaalverzoek maken"
+
+msgid "Payments received"
+msgstr "Ontvangen betalingen"
+
+msgid "Customers can pay a payment request by bank transfer to this account, with a structured reference. Online payment uses Mollie (Pro)."
+msgstr "Klanten kunnen een betaalverzoek betalen met een overboeking naar deze rekening, met een gestructureerde mededeling. Online betalen gebeurt via Mollie (Pro)."
+
+msgid "Bank account (IBAN)"
+msgstr "Rekeningnummer (IBAN)"
+
+msgid "Account holder"
+msgstr "Rekeninghouder"
+
+msgid "The bank account (IBAN) is not valid and was not saved. The other settings were saved."
+msgstr "Het rekeningnummer (IBAN) is niet geldig en werd niet opgeslagen. De andere instellingen zijn opgeslagen."
+
+msgid "Payment request created."
+msgstr "Betaalverzoek gemaakt."
+
+msgid "Payment request sent to the customer."
+msgstr "Betaalverzoek naar de klant gestuurd."
+
+msgid "Reminder sent to the customer."
+msgstr "Herinnering naar de klant gestuurd."
+
+msgid "Payment request cancelled."
+msgstr "Betaalverzoek geannuleerd."
+
+msgid "Payment registered."
+msgstr "Betaling geregistreerd."
+
+msgid "The customer can pay online again."
+msgstr "De klant kan opnieuw online betalen."
+
+msgid "Open payment request"
+msgstr "Betaalverzoek openen"
+
+msgid "This payment request has been paid. Thank you."
+msgstr "Dit betaalverzoek is betaald. Bedankt."
+
+msgid "This payment request has been cancelled. Do not pay it. If you already paid, please contact us."
+msgstr "Dit betaalverzoek is geannuleerd. Betaal het niet. Heb je al betaald, neem dan contact met ons op."
+
+msgid "Thank you. Your payment is being processed. You will receive a confirmation by email."
+msgstr "Bedankt. Je betaling wordt verwerkt. Je krijgt een bevestiging per e-mail."
+
+msgid "The online payment was not completed. You can try again or pay by bank transfer."
+msgstr "De online betaling is niet afgerond. Je kunt het opnieuw proberen of betalen met een overboeking."
+
+msgid "Still to pay"
+msgstr "Nog te betalen"
+
+msgid "Already received"
+msgstr "Al ontvangen"
+
+msgid "Due date"
+msgstr "Vervaldatum"
+
+msgid "Pay %s online"
+msgstr "%s online betalen"
+
+msgid "Bancontact, payment app or card, via Mollie."
+msgstr "Bancontact, betaalapp of kaart, via Mollie."
+
+msgid "The online payment needs a check by the business. Please contact them before paying again."
+msgstr "De online betaling moet eerst nagekeken worden. Neem contact met ons op voor je opnieuw betaalt."
+
+msgid "Pay by bank transfer"
+msgstr "Betalen met een overboeking"
+
+msgid "Account (IBAN)"
+msgstr "Rekeningnummer (IBAN)"
+
+msgid "In the name of"
+msgstr "Op naam van"
+
+msgid "Structured reference"
+msgstr "Gestructureerde mededeling"
+
+msgid "Use exactly this structured reference, so we can link your payment. A bank transfer can take one or two working days to arrive."
+msgstr "Gebruik precies deze gestructureerde mededeling, zodat we je betaling kunnen koppelen. Een overboeking kan een of twee werkdagen onderweg zijn."
+
+msgid "This is a payment request, not an invoice."
+msgstr "Dit is een betaalverzoek, geen factuur."
+
+msgid "Advance payment"
+msgstr "Aanbetaling"
+
+msgid "Partial payment"
+msgstr "Deelbetaling"
+
+msgid "Balance payment"
+msgstr "Saldo"
+
+msgid "Paid"
+msgstr "Betaald"
+
+msgid "There is no completed work or registered invoice in this file yet. Ask for an advance payment instead."
+msgstr "Er is in dit dossier nog geen afgerond werk of geregistreerde factuur. Vraag in plaats daarvan een aanbetaling."
+
+msgid "You are not allowed to do this."
+msgstr "Je mag dit niet doen."
+
+msgid "This customer has no valid email address. Add one to the file first."
+msgstr "Deze klant heeft geen geldig e-mailadres. Vul het eerst aan in het dossier."
+
+msgid "Enter your bank account (IBAN) in Settings, or set up Mollie, before you ask for a payment."
+msgstr "Vul je rekeningnummer (IBAN) in bij Instellingen, of stel Mollie in, voor je een betaling vraagt."
+
+msgid "Choose what the payment is for."
+msgstr "Kies waarvoor de betaling is."
+
+msgid "Choose a due date from today up to one year ahead."
+msgstr "Kies een vervaldatum vanaf vandaag tot een jaar vooruit."
+
+msgid "Someone else is changing this file. Please try again."
+msgstr "Iemand anders wijzigt dit dossier. Probeer het opnieuw."
+
+msgid "This is more than can still be asked: at most %s, counting what was already received or asked in open requests."
+msgstr "Dit is meer dan er nog gevraagd kan worden: hoogstens %s, rekening houdend met wat al ontvangen is of in open verzoeken gevraagd wordt."
+
+msgid "Payment request not found."
+msgstr "Betaalverzoek niet gevonden."
+
+msgid "This payment request is no longer open."
+msgstr "Dit betaalverzoek staat niet meer open."
+
+msgid "This message is being sent right now."
+msgstr "Dit bericht wordt op dit moment verstuurd."
+
+msgid "This payment request was sent less than a day ago. Send a reminder later."
+msgstr "Dit betaalverzoek is minder dan een dag geleden verstuurd. Stuur later een herinnering."
+
+msgid "The email could not be sent. Check the email address and your mail settings, then send it again."
+msgstr "De e-mail kon niet verstuurd worden. Kijk het e-mailadres en je mailinstellingen na en verstuur hem opnieuw."
+
+msgid "Reminder: payment request %1$s from %2$s"
+msgstr "Herinnering: betaalverzoek %1$s van %2$s"
+
+msgid "Payment request %1$s from %2$s"
+msgstr "Betaalverzoek %1$s van %2$s"
+
+msgid "We kindly ask you for a payment: %1$s of %2$s, by %3$s."
+msgstr "We vragen je vriendelijk om een betaling: %1$s van %2$s, uiterlijk op %3$s."
+
+msgid "View payment request"
+msgstr "Betaalverzoek bekijken"
+
+msgid "Or pay by bank transfer:"
+msgstr "Of betaal met een overboeking:"
+
+msgid "Enter the amount that was received."
+msgstr "Vul het ontvangen bedrag in."
+
+msgid "Enter the reference of the bank transaction (from your bank statement)."
+msgstr "Vul de referentie van de banktransactie in (van je rekeninguittreksel)."
+
+msgid "Enter the date of the payment (not in the future)."
+msgstr "Vul de datum van de betaling in (niet in de toekomst)."
+
+msgid "This bank transaction is already registered. Check the reference."
+msgstr "Deze banktransactie is al geregistreerd. Kijk de referentie na."
+
+msgid "We received your payment of %1$s for %2$s. Thank you."
+msgstr "We hebben je betaling van %1$s voor %2$s ontvangen. Bedankt."
+
+msgid "Payment received: %s"
+msgstr "Betaling ontvangen: %s"
+
+msgid "Online payment is not available. Please pay by bank transfer."
+msgstr "Online betalen is niet mogelijk. Betaal met een overboeking."
+
+msgid "Your payment is being processed. Please do not pay again."
+msgstr "Je betaling wordt verwerkt. Betaal niet opnieuw."
+
+msgid "Your payment is being prepared. Please wait a moment and reload this page."
+msgstr "Je betaling wordt klaargezet. Wacht even en laad deze pagina opnieuw."
+
+msgid "The online payment could not be started. Please try again in a moment."
+msgstr "De online betaling kon niet starten. Probeer het zo meteen opnieuw."
+
+msgid "Online payment is already possible for this request."
+msgstr "Online betalen is voor dit verzoek al mogelijk."
+
+msgid "The payment requests could not be checked."
+msgstr "De betaalverzoeken konden niet gecontroleerd worden."
+
+msgid "%d payment request is still open. Wait for the payment or cancel the request."
+msgid_plural "%d payment requests are still open. Wait for the payment or cancel the requests."
+msgstr[0] "%d betaalverzoek staat nog open. Wacht op de betaling of annuleer het verzoek."
+msgstr[1] "%d betaalverzoeken staan nog open. Wacht op de betaling of annuleer de verzoeken."
+
+msgid "Mollie reports this payment as paid, but not for the expected %s. Flow did not mark the payment request as paid. Check the payment in Mollie and refund or contact the customer."
+msgstr "Mollie meldt deze betaling als betaald, maar niet voor het verwachte bedrag van %s. Flow heeft het betaalverzoek niet als betaald aangeduid. Kijk de betaling na in Mollie en betaal terug of neem contact op met de klant."
+
+msgid "Payment request %s is overdue"
+msgstr "Betaalverzoek %s is vervallen"
+
+msgid "%1$s is still unpaid; the due date was %2$s. Send a reminder or contact the customer. A bank transfer can take one or two working days."
+msgstr "%1$s is nog niet betaald; de vervaldatum was %2$s. Stuur een herinnering of neem contact op met de klant. Een overboeking kan een of twee werkdagen onderweg zijn."
+
+msgid "Money received on cancelled payment request %s"
+msgstr "Geld ontvangen op geannuleerd betaalverzoek %s"
+
+msgid "%s was received after the request was cancelled. Refund the customer or agree what happens with the money."
+msgstr "%s werd ontvangen nadat het verzoek geannuleerd was. Betaal de klant terug of spreek af wat er met het geld gebeurt."
+
+msgid "Too much received on payment request %s"
+msgstr "Te veel ontvangen op betaalverzoek %s"
+
+msgid "%1$s was received, %2$s was asked (for example paid twice). Refund the difference or deduct it on the invoice."
+msgstr "%1$s ontvangen, %2$s gevraagd (bijvoorbeeld twee keer betaald). Betaal het verschil terug of breng het in mindering op de factuur."
+
+msgid "Online payment for %s needs checking"
+msgstr "Online betaling voor %s nakijken"
+
+msgid "Starting the online payment gave an unclear answer. Check in Mollie whether the customer paid. If not, allow online payment again in the file."
+msgstr "Het starten van de online betaling gaf een onduidelijk antwoord. Kijk in Mollie na of de klant betaald heeft. Zo niet, laat online betalen opnieuw toe in het dossier."
+
+msgid "Payment request %s was not sent"
+msgstr "Betaalverzoek %s is niet verstuurd"
+
+msgid "Sending was interrupted. Check whether the customer received the email before you send it again."
+msgstr "Het versturen werd onderbroken. Kijk na of de klant de e-mail kreeg voor je hem opnieuw verstuurt."
+
+msgid "Received"
+msgstr "Ontvangen"
+
+msgid "A reminder can be sent from tomorrow."
+msgstr "Een herinnering sturen kan vanaf morgen."
+
+msgid "Customer page and maintenance"
+msgstr "Klantomgeving en onderhoud"
+
+msgid "Customer page"
+msgstr "Klantomgeving"
+
+msgid "One secret link where the customer finds the quotes, work orders with PDF, payment requests, appointments and the next maintenance of this file. No personal details, internal notes or costs."
+msgstr "Eén geheime link voor de offertes, werkbonnen met pdf, betaalverzoeken, afspraken en het volgende onderhoud van dit dossier. Zonder persoonsgegevens, interne notities of kostprijzen."
+
+msgid "Make a new link? The old link stops working right away."
+msgstr "Een nieuwe link maken? De oude link werkt dan meteen niet meer."
+
+msgid "Switch off the customer page? The link stops working until you make a new one."
+msgstr "De klantomgeving uitzetten? De link werkt niet meer tot je een nieuwe maakt."
+
+msgid "Switch off"
+msgstr "Uitzetten"
+
+msgid "Send the link to the customer by email right away"
+msgstr "De link meteen naar de klant mailen"
+
+msgid "Make a link for the customer"
+msgstr "Link voor de klant maken"
+
+msgid "QR service cards"
+msgstr "QR-servicekaarten"
+
+msgid "A card or sticker for this address or a device. A scan opens the service page. There, anyone who scans can ask for maintenance or a repair with the address filled in, or have the link to the customer page emailed. It only goes to the email address in the file. The service page shows no personal details, documents or prices."
+msgstr "Een kaart of sticker voor dit adres of een toestel. Een scan opent de servicepagina. Wie scant, kan daar onderhoud of een reparatie aanvragen met het adres al ingevuld, of de link naar de klantomgeving laten mailen. Die gaat alleen naar het e-mailadres in het dossier. De servicepagina toont geen persoonsgegevens, documenten of prijzen."
+
+msgid "This file has no address. A service card belongs to an address."
+msgstr "Dit dossier heeft geen adres. Een servicekaart hoort bij een adres."
+
+msgid "Service card"
+msgstr "Servicekaart"
+
+msgid "Print cards (PDF)"
+msgstr "Kaarten afdrukken (pdf)"
+
+msgid "Open the service page"
+msgstr "Servicepagina openen"
+
+msgid "Switch off this card? Its QR code stops working (for example when the device was replaced)."
+msgstr "Deze kaart uitzetten? De QR-code werkt dan niet meer, bijvoorbeeld als het toestel vervangen is."
+
+msgid "New service card"
+msgstr "Nieuwe servicekaart"
+
+msgid "Device or place (optional, shown on the card)"
+msgstr "Toestel of plaats (niet verplicht, staat op de kaart)"
+
+msgid "Boiler in the attic"
+msgstr "Ketel op zolder"
+
+msgid "Make service card"
+msgstr "Servicekaart maken"
+
+msgid "Maintenance"
+msgstr "Onderhoud"
+
+msgid "The maintenance plans could not be checked. Please try again."
+msgstr "De onderhoudsreeksen konden niet nagekeken worden. Probeer het opnieuw."
+
+msgid "No maintenance plans yet. Set \"Maintenance every … months\" on a service. As soon as you complete a work order with that service, Flow starts a plan by itself."
+msgstr "Nog geen onderhoudsreeksen. Stel bij een dienst \"Onderhoud om de … maanden\" in. Zodra je een werkbon met die dienst afrondt, start Flow vanzelf een reeks."
+
+msgid "every %d month"
+msgid_plural "every %d months"
+msgstr[0] "elke %d maand"
+msgstr[1] "om de %d maanden"
+
+msgid "last done %s"
+msgstr "laatst uitgevoerd op %s"
+
+msgid "next by %s"
+msgstr "volgend onderhoud uiterlijk %s"
+
+msgid "appointment made"
+msgstr "afspraak gemaakt"
+
+msgid "Planning link for the customer"
+msgstr "Link om onderhoud te plannen"
+
+msgid "Change the date…"
+msgstr "Datum wijzigen…"
+
+msgid "Next maintenance by"
+msgstr "Volgend onderhoud uiterlijk"
+
+msgid "Stop this maintenance plan? Flow no longer reminds you or the customer."
+msgstr "Deze onderhoudsreeks stoppen? Flow herinnert jou en de klant er dan niet meer aan."
+
+msgid "Stop"
+msgstr "Stoppen"
+
+msgid "Start again"
+msgstr "Opnieuw starten"
+
+msgid "Payment request created"
+msgstr "Betaalverzoek gemaakt"
+
+msgid "Payment request sent to the customer"
+msgstr "Betaalverzoek naar de klant gestuurd"
+
+msgid "Reminder for the payment request sent"
+msgstr "Herinnering voor het betaalverzoek gestuurd"
+
+msgid "Payment request could not be sent"
+msgstr "Betaalverzoek kon niet verstuurd worden"
+
+msgid "Payment request cancelled"
+msgstr "Betaalverzoek geannuleerd"
+
+msgid "Bank transfer registered"
+msgstr "Overboeking geregistreerd"
+
+msgid "Payment request paid"
+msgstr "Betaalverzoek betaald"
+
+msgid "Start of an online payment was unclear: check Mollie"
+msgstr "Niet duidelijk of de online betaling gestart is. Controleer Mollie."
+
+msgid "Online payment allowed again"
+msgstr "Online betalen opnieuw toegelaten"
+
+msgid "Link for the customer page made"
+msgstr "Link voor de klantomgeving gemaakt"
+
+msgid "New link for the customer page (the old one no longer works)"
+msgstr "Nieuwe link voor de klantomgeving (de oude werkt niet meer)"
+
+msgid "Customer page switched off"
+msgstr "Klantomgeving uitgezet"
+
+msgid "Link to the customer page emailed"
+msgstr "Link naar de klantomgeving gemaild"
+
+msgid "QR service card made"
+msgstr "QR-servicekaart gemaakt"
+
+msgid "QR service card switched off"
+msgstr "QR-servicekaart uitgezet"
+
+msgid "Customer page asked via a service card"
+msgstr "Klantomgeving aangevraagd via een servicekaart"
+
+msgid "Maintenance plan updated after a completed work order"
+msgstr "Onderhoudsreeks bijgewerkt na een afgeronde werkbon"
+
+msgid "Date of the next maintenance changed"
+msgstr "Datum van het volgende onderhoud gewijzigd"
+
+msgid "Maintenance plan stopped"
+msgstr "Onderhoudsreeks gestopt"
+
+msgid "Maintenance plan started again"
+msgstr "Onderhoudsreeks opnieuw gestart"
+
+msgid "Flag maintenance that is due, this many days before the due date"
+msgstr "Onderhoud vooraf melden (dagen)"
+
+msgid "Link for the customer page made."
+msgstr "Link voor de klantomgeving gemaakt."
+
+msgid "Link to the customer page sent to the customer."
+msgstr "Link naar de klantomgeving verstuurd."
+
+msgid "The link was already sent today. It was not sent again."
+msgstr "De link is vandaag al gestuurd. Hij is niet opnieuw verstuurd."
+
+msgid "New link made. The old link no longer works."
+msgstr "Nieuwe link gemaakt. De oude link werkt niet meer."
+
+msgid "Customer page switched off."
+msgstr "Klantomgeving uitgezet."
+
+msgid "Service card made. Print it with the PDF button."
+msgstr "Servicekaart gemaakt. Druk ze af met de pdf-knop."
+
+msgid "Service card switched off. Its QR code no longer works."
+msgstr "Servicekaart uitgezet. De QR-code werkt niet meer."
+
+msgid "Date of the next maintenance changed."
+msgstr "Datum van het volgende onderhoud gewijzigd."
+
+msgid "Maintenance plan stopped."
+msgstr "Onderhoudsreeks gestopt."
+
+msgid "Maintenance plan started again."
+msgstr "Onderhoudsreeks opnieuw gestart."
+
+msgid "Plan maintenance"
+msgstr "Onderhoud plannen"
+
+msgid "Maintenance every … months (empty = no regular maintenance)"
+msgstr "Onderhoud om de … maanden (laat leeg als er geen vast onderhoud is)"
+
+msgid "After a completed work order with this service, Flow keeps track of the next maintenance and shows it in Today before it is due."
+msgstr "Rond je een werkbon met deze dienst af? Dan houdt Flow het volgende onderhoud bij. Je krijgt vooraf een melding in Vandaag."
+
+msgid "Choose a time for your maintenance: %s."
+msgstr "Kies een moment voor je onderhoud: %s."
+
+msgid "This planning link is no longer valid. You can still choose a free time below."
+msgstr "Deze planlink is niet meer geldig. Je kunt hieronder gewoon een vrij moment kiezen."
+
+msgid "This service card is no longer valid. Please contact us."
+msgstr "Deze servicekaart is niet meer geldig. Neem contact met ons op."
+
+msgid "Thank you. We received your request and will contact you soon."
+msgstr "Bedankt. We hebben je aanvraag ontvangen en nemen snel contact met je op."
+
+msgid "If this address is known to us, the customer will receive an email with the link to their customer page in a few minutes. It only goes to the email address in our file. Check the spam folder too."
+msgstr "Als dit adres bij ons bekend is, krijgt de klant binnen enkele minuten een mail met de link naar de klantomgeving. Die gaat alleen naar het e-mailadres in ons dossier. De mail kan ook bij de ongewenste mail staan."
+
+msgid "Last work"
+msgstr "Laatste werk"
+
+msgid "Next maintenance"
+msgstr "Volgend onderhoud"
+
+msgid "Ask for maintenance or a repair"
+msgstr "Vraag onderhoud of een reparatie aan"
+
+msgid "The address of this card is filled in for you."
+msgstr "Het adres van deze kaart is al voor je ingevuld."
+
+msgid "I agree that my details are used to handle my request."
+msgstr "Ik ga ermee akkoord dat mijn gegevens gebruikt worden om mijn aanvraag te behandelen."
+
+msgid "Are you the customer?"
+msgstr "Ben je de klant?"
+
+msgid "Your customer page shows your quotes, work orders, payment requests and appointments. We only email the link to the email address in our file."
+msgstr "In je klantomgeving vind je je offertes, werkbonnen, betaalverzoeken en afspraken. We mailen de link alleen naar het e-mailadres in ons dossier."
+
+msgid "Email me my customer page"
+msgstr "Mail mijn klantomgeving"
+
+msgid "This link is no longer valid. Please contact us for a new link."
+msgstr "Deze link is niet meer geldig. Vraag ons een nieuwe link."
+
+msgid "Your customer page"
+msgstr "Je klantomgeving"
+
+msgid "Please choose a new time."
+msgstr "Kies een nieuw moment."
+
+msgid "Waiting for payment"
+msgstr "Nog te betalen"
+
+msgid "Change or cancel"
+msgstr "Verzetten of annuleren"
+
+msgid "%1$s to pay by %2$s"
+msgstr "%1$s te betalen uiterlijk %2$s"
+
+msgid "Pay"
+msgstr "Betalen"
+
+msgid "%s, paid. Thank you."
+msgstr "%s betaald. Bedankt."
+
+msgid "A payment request is not an invoice."
+msgstr "Een betaalverzoek is geen factuur."
+
+msgid "View and approve"
+msgstr "Bekijken en goedkeuren"
+
+msgid "PDF"
+msgstr "Pdf"
+
+msgid "Extra work: decide"
+msgstr "Meerwerk beoordelen"
+
+msgid "Extra work is waiting for your approval."
+msgstr "Er wacht meerwerk op je akkoord."
+
+msgid "An appointment has been made."
+msgstr "Er is een afspraak gemaakt."
+
+msgid "Next maintenance around %s"
+msgstr "Volgend onderhoud rond %s"
+
+msgid "Earlier appointments"
+msgstr "Eerdere afspraken"
+
+msgid "There is nothing here yet. As soon as we send you a quote, an appointment or a document, you will find it here."
+msgstr "Hier staat nog niets. Zodra we je een offerte, afspraak of document sturen, vind je het hier."
+
+msgid "Do not share this link: anyone with the link can see these documents."
+msgstr "Deel deze link niet: wie de link heeft, ziet deze documenten."
+
+msgid "Invite to plan maintenance"
+msgstr "Uitnodigen om onderhoud te plannen"
+
+msgid "Sends the customer a link to plan maintenance, the set number of days before the due date. Once per round, only when no appointment has been made yet. Needs the booking page and a service that can be booked online. Off by default: you approve each email first."
+msgstr "Stuurt de klant vooraf een link om onderhoud te plannen. Flow gebruikt het ingestelde aantal dagen vóór de onderhoudsdatum. Eén keer per onderhoudsronde, alleen als er nog geen afspraak is. Je hebt een boekingspagina en een online boekbare dienst nodig. Standaard staat ze uit en keur je elke mail eerst goed."
+
+msgid "Days before the due date"
+msgstr "Dagen vóór de onderhoudsdatum"
+
+msgid "An appointment has already been made, or the maintenance plan changed."
+msgstr "Er is al een afspraak gemaakt, of de onderhoudsreeks is gewijzigd."
+
+msgid "There is no booking page, or this service cannot be booked online."
+msgstr "Er is geen boekingspagina, of deze dienst is niet online te boeken."
+
+msgid "Choose a time that suits you. It only takes a minute."
+msgstr "Kies een moment dat je past."
+
+msgid "Would you rather plan by phone, or is the maintenance no longer needed? Just reply to this email."
+msgstr "Plan je liever telefonisch, of is het onderhoud niet meer nodig? Antwoord gewoon op deze mail."
+
+msgid "Time for maintenance: %s"
+msgstr "Tijd voor onderhoud: %s"
+
+msgid "Active"
+msgstr "Actief"
+
+msgid "Stopped"
+msgstr "Gestopt"
+
+msgid "Maintenance plan not found."
+msgstr "Onderhoudsreeks niet gevonden."
+
+msgid "Choose a date from today up to five years ahead."
+msgstr "Kies een datum van vandaag tot vijf jaar vooruit."
+
+msgid "The link could not be made. Nothing was changed. Please try again."
+msgstr "De link kon niet gemaakt worden. Er is niets gewijzigd. Probeer het opnieuw."
+
+msgid "With this link you find your quotes, work orders, payment requests and appointments with us in one place, at any time."
+msgstr "Via deze link bekijk je op elk moment je offertes, werkbonnen, betaalverzoeken en afspraken bij ons."
+
+msgid "Open my customer page"
+msgstr "Mijn klantomgeving openen"
+
+msgid "Keep this email. Do not share the link: anyone with the link can see these documents. Lost it? Just ask us for a new link."
+msgstr "Bewaar deze mail. Deel de link niet: wie de link heeft, ziet deze documenten. Link kwijt? Vraag ons een nieuwe."
+
+msgid "Your customer page at %s"
+msgstr "Je klantomgeving bij %s"
+
+msgid "This document cannot be shown. Please contact us."
+msgstr "Dit document kan niet getoond worden. Neem contact met ons op."
+
+msgid "The customer got a link to plan maintenance on %s. Call the customer if no appointment follows."
+msgstr "De klant kreeg op %s een link om onderhoud te plannen. Bel de klant als er geen afspraak volgt."
+
+msgid "Send the customer the link from the file to plan maintenance, or plan an appointment yourself."
+msgstr "Stuur de klant de link uit het dossier om onderhoud te plannen, of plan zelf een afspraak."
+
+msgid "Maintenance due: %1$s (%2$s)"
+msgstr "Onderhoud nodig: %1$s (%2$s)"
+
+msgid "Last done on %1$s, next maintenance by %2$s."
+msgstr "Laatst uitgevoerd op %1$s. Volgend onderhoud uiterlijk %2$s."
+
+msgid "Next maintenance by %s."
+msgstr "Volgend onderhoud uiterlijk %s."
+
+msgid "The card could not be made. Nothing was changed. Please try again."
+msgstr "De kaart kon niet gemaakt worden. Er is niets gewijzigd. Probeer het opnieuw."
+
+msgid "Service card not found."
+msgstr "Servicekaart niet gevonden."
+
+msgid "Service card: %s"
+msgstr "Servicekaart: %s"
+
+msgid "The QR code could not be made. Please try again."
+msgstr "De QR-code kon niet gemaakt worden. Probeer het opnieuw."
+
+msgid "Scan for maintenance or a repair"
+msgstr "Scan voor onderhoud of een reparatie"
+
+msgid "Device or place"
+msgstr "Toestel of plaats"
+
+msgid "Switched off"
+msgstr "Uitgezet"
+
+msgid "Every (months)"
+msgstr "Om de (maanden)"
+
+msgid "Last done"
+msgstr "Laatst uitgevoerd"
+
+msgid "Link made on"
+msgstr "Link gemaakt op"
+
+msgid "On %2$s we did this for you: %1$s. The next maintenance is due around %3$s."
+msgstr "Op %2$s deden we dit voor je: %1$s. Het volgende onderhoud is rond %3$s voorzien."
+
+msgid "The next maintenance (%1$s) is due around %2$s."
+msgstr "Het volgende onderhoud (%1$s) is rond %2$s voorzien."
+
+msgid "Workspace on your website"
+msgstr "Werkplek op je website"
+
+msgid "Turn on the workspace: you and your team log in on your own website and work on the phone, without WordPress."
+msgstr "Werkplek aanzetten: jij en je team loggen in op je eigen website en werken op de smartphone, zonder WordPress."
+
+msgid "Show a \"Log in\" button in the header of the website"
+msgstr "Een knop \"Inloggen\" tonen in de header van de website"
+
+msgid "The button goes into your menu by itself. Without a WordPress menu it floats small at the top right. You can also place it yourself with [zeplanix_flow_werkplek_knop]. If Zeplanix One Pro already shows its button, Flow adds no second one."
+msgstr "De knop komt vanzelf in je menu. Zonder WordPress-menu staat hij klein rechtsboven. Je kunt hem ook zelf plaatsen met [zeplanix_flow_werkplek_knop]. Toont Zeplanix One Pro al zijn knop, dan zet Flow er geen tweede bij."
+
+msgid "Who sees the button"
+msgstr "Wie ziet de knop"
+
+msgid "Everyone"
+msgstr "Iedereen"
+
+msgid "Only logged-in team members"
+msgstr "Alleen ingelogde medewerkers"
+
+msgid "Place"
+msgstr "Plaats"
+
+msgid "Header"
+msgstr "Header"
+
+msgid "Footer"
+msgstr "Footer"
+
+msgid "Both"
+msgstr "Allebei"
+
+msgid "Address after your website (letters, digits and dashes)"
+msgstr "Adres na je website (letters, cijfers en streepjes)"
+
+msgid "Block logging in after this many failed attempts (per IP address and per user)"
+msgstr "Inloggen blokkeren na zoveel foute pogingen (per IP-adres en per gebruiker)"
+
+msgid "Block for (minutes)"
+msgstr "Blokkeren gedurende (minuten)"
+
+msgid "Available in Flow Pro: your team logs in on your own website and handles today, the schedule and work orders on the phone, without WordPress."
+msgstr "Beschikbaar in Flow Pro: je team logt in op je eigen website en werkt Vandaag, de agenda en de werkbonnen af op de smartphone, zonder WordPress."
+
+msgid "My workspace"
+msgstr "Mijn werkplek"
+
+msgid "Log in"
+msgstr "Inloggen"
+
+msgid "Your appointments, work orders and tasks are in the workspace of Zeplanix Flow."
+msgstr "Je afspraken, werkbonnen en taken staan in de werkplek van Zeplanix Flow."
+
+msgid "Open the workspace"
+msgstr "Werkplek openen"
+
+msgid "Workspace"
+msgstr "Werkplek"
+
+msgid "The user name or password is not correct."
+msgstr "De gebruikersnaam of het wachtwoord klopt niet."
+
+msgid "This form has expired. Please try again."
+msgstr "Dit formulier is verlopen. Probeer het opnieuw."
+
+msgid "You are logged out."
+msgstr "Je bent uitgelogd."
+
+msgid "Handled."
+msgstr "Afgehandeld."
+
+msgid "Too many failed attempts. Please try again in %d minute."
+msgid_plural "Too many failed attempts. Please try again in %d minutes."
+msgstr[0] "Te veel foute pogingen. Probeer het over %d minuut opnieuw."
+msgstr[1] "Te veel foute pogingen. Probeer het over %d minuten opnieuw."
+
+msgid "Your work of today, in one place."
+msgstr "Je werk van vandaag, op één plek."
+
+msgid "Only for staff of %s"
+msgstr "Alleen voor medewerkers van %s"
+
+msgid "Email address or user name"
+msgstr "E-mailadres of gebruikersnaam"
+
+msgid "Password"
+msgstr "Wachtwoord"
+
+msgid "Stay logged in on this device"
+msgstr "Aangemeld blijven op dit toestel"
+
+msgid "Forgot your password?"
+msgstr "Wachtwoord vergeten?"
+
+msgid "Back to the website"
+msgstr "Terug naar de website"
+
+msgid "No access"
+msgstr "Geen toegang"
+
+msgid "Your account has no access to the workspace. Ask the owner to add you to the team."
+msgstr "Je account heeft geen toegang tot de werkplek. Vraag de eigenaar om je aan het team toe te voegen."
+
+msgid "Log out"
+msgstr "Uitloggen"
+
+msgid "Main menu"
+msgstr "Hoofdmenu"
+
+msgid "Good morning, %s"
+msgstr "Goedemorgen, %s"
+
+msgid "Good afternoon, %s"
+msgstr "Goedemiddag, %s"
+
+msgid "Good evening, %s"
+msgstr "Goedenavond, %s"
+
+msgid "Summary"
+msgstr "Samenvatting"
+
+msgid "overdue"
+msgstr "te laat"
+
+msgid "today"
+msgstr "vandaag"
+
+msgid "appointment"
+msgid_plural "appointments"
+msgstr[0] "afspraak"
+msgstr[1] "afspraken"
+
+msgid "Working now · clock running"
+msgstr "Nu bezig · klok loopt"
+
+msgid "Call the customer"
+msgstr "Klant bellen"
+
+msgid "%1$d min travel · leave around %2$s"
+msgstr "%1$d min reistijd · vertrek rond %2$s"
+
+msgid "Next: %s"
+msgstr "Daarna: %s"
+
+msgid "Nothing left to do today."
+msgstr "Niets meer te doen vandaag."
+
+msgid "%d more task later this week or after."
+msgid_plural "%d more tasks later this week or after."
+msgstr[0] "Nog %d taak later deze week of erna."
+msgstr[1] "Nog %d taken later deze week of erna."
+
+msgid "Owner"
+msgstr "Eigenaar"
+
+msgid "Vehicles (Zeplanix One)"
+msgstr "Voertuigen (Zeplanix One)"
+
+msgid "Management (WordPress)"
+msgstr "Beheer (WordPress)"
+
+msgid "Put it on your home screen"
+msgstr "Zet het op je beginscherm"
+
+msgid "iPhone: Share › Add to Home Screen. Android: menu ⋮ › Install app. The workspace then opens like an app."
+msgstr "iPhone: Deel › Zet op beginscherm. Android: menu ⋮ › App installeren. De werkplek opent dan als een app."
+
+msgid "Work order completed, but the email to the customer could not be sent. The PDF is in the file; send it to the customer yourself."
+msgstr "Werkbon afgerond, maar de e-mail aan de klant kon niet verstuurd worden. De pdf staat in het dossier; stuur hem zelf naar de klant."
+
+msgctxt "schedule"
+msgid "Now"
+msgstr "Nu"
+
+msgid "%1$s · week %2$d"
+msgstr "%1$s · week %2$d"
+
+msgid "Whose appointments"
+msgstr "Wiens afspraken"
+
+msgid "Only me"
+msgstr "Alleen ik"
+
+msgid "Days of the week"
+msgstr "Dagen van de week"
+
+msgid "Previous week"
+msgstr "Vorige week"
+
+msgid "%d appointment"
+msgid_plural "%d appointments"
+msgstr[0] "%d afspraak"
+msgstr[1] "%d afspraken"
+
+msgid "%1$d appointment · first at %2$s"
+msgid_plural "%1$d appointments · first at %2$s"
+msgstr[0] "%1$d afspraak · om %2$s"
+msgstr[1] "%1$d afspraken · eerste om %2$s"
+
+msgid "%d min travel"
+msgstr "%d min reistijd"
+
+msgid "Route"
+msgstr "Route"
+
+msgid "Call"
+msgstr "Bellen"
+
+msgid "Open a work order from an appointment in the schedule."
+msgstr "Open een werkbon vanuit een afspraak in de agenda."
+
+msgid "Navigate"
+msgstr "Navigeren"
+
+msgid "Clock running since %s"
+msgstr "Klok loopt sinds %s"
+
+msgid "Clock stopped · %s recorded"
+msgstr "Klok staat stil · %s genoteerd"
+
+msgid "Clock stopped"
+msgstr "Klok staat stil"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "%1$d of %2$d done"
+msgstr "%1$d van %2$d gedaan"
+
+msgid "Less"
+msgstr "Minder"
+
+msgid "Material"
+msgstr "Materiaal"
+
+msgid "Customer signs for the extra work"
+msgstr "Klant laten tekenen voor het meerwerk"
+
+msgid "Not here: send link"
+msgstr "Niet hier: link sturen"
+
+msgid "The customer approves it first, on your phone or by email."
+msgstr "De klant keurt het eerst goed, op je telefoon of via e-mail."
+
+msgid "%1$d · %2$d in the PDF for the customer"
+msgstr "%1$d · %2$d in de pdf voor de klant"
+
+msgid "Take a photo"
+msgstr "Foto nemen"
+
+msgid "First let the customer decide on the extra work"
+msgstr "Laat de klant eerst beslissen over het meerwerk"
+
+msgid "Customer signs and complete"
+msgstr "Klant laten tekenen en afronden"
+
+msgid "Everything ticked off. Ready for the signature."
+msgstr "Alles afgevinkt. Klaar om te laten tekenen."
+
+msgid "%d line not ticked off yet: it appears as \"not carried out\" on the work order."
+msgid_plural "%d lines not ticked off yet: they appear as \"not carried out\" on the work order."
+msgstr[0] "Nog %d niet afgevinkt: die komt als \"niet uitgevoerd\" op de werkbon."
+msgstr[1] "Nog %d niet afgevinkt: die komen als \"niet uitgevoerd\" op de werkbon."
+
+msgid "Close"
+msgstr "Sluiten"
+
+msgid "Customer signs"
+msgstr "Klant tekent"
+
+msgid "work"
+msgstr "werk"
+
+msgid "hours"
+msgstr "uren"
+
+msgid "materials"
+msgstr "materiaal"
+
+msgid "photos"
+msgstr "foto's"
+
+msgid "extra work"
+msgstr "meerwerk"
+
+msgid "Carried out, for approval"
+msgstr "Voor akkoord uitgevoerd"
+
+msgid "Complete and email the PDF"
+msgstr "Afronden en pdf mailen"
+
+msgid "The customer receives the work order as a PDF. After that you can no longer change it; a planner can reopen it."
+msgstr "De klant krijgt de werkbon als pdf. Daarna kun je hem niet meer wijzigen; een planner kan hem heropenen."
+
+msgid "Extra work: approval"
+msgstr "Meerwerk: akkoord van de klant"
+
+msgid "signed by %s"
+msgstr "ondertekend door %s"
+
+msgid "No email sent: the customer has no valid email address. The PDF is in the file."
+msgstr "Geen e-mail verstuurd: de klant heeft geen geldig e-mailadres. De pdf staat in het dossier."
+
+msgid "The email to the customer could not be sent. The PDF is in the file; let the office send it."
+msgstr "De e-mail aan de klant kon niet verstuurd worden. De pdf staat in het dossier; laat het kantoor hem versturen."
+
+msgid "PDF emailed to the customer · %s"
+msgstr "Pdf gemaild naar de klant · %s"
+
+msgid "PDF emailed to the customer"
+msgstr "Pdf gemaild naar de klant"
+
+msgid "%1$d h %2$02d min recorded"
+msgstr "%1$d u %2$02d min geregistreerd"
+
+msgid "Appointment set to done"
+msgstr "Afspraak op afgerond gezet"
+
+msgid "Maintenance followed up · next one by %s"
+msgstr "Onderhoud opgevolgd · volgende uiterlijk %s"
+
+msgid "Next appointment"
+msgstr "Volgende afspraak"
+
+msgid "To Today"
+msgstr "Naar Vandaag"
+
+msgid "View the work order"
+msgstr "Werkbon bekijken"
+
+msgid "Note saved."
+msgstr "Notitie opgeslagen."
+
+msgid "Follow-up planned. You will find it in Today on that day."
+msgstr "Opvolging gepland. Je vindt ze die dag in Vandaag."
+
+msgid "Labels saved."
+msgstr "Labels opgeslagen."
+
+msgid "The customer received the link to their customer page by email."
+msgstr "De klant kreeg de link naar zijn klantomgeving per e-mail."
+
+msgid "The customer already received this link."
+msgstr "De klant kreeg deze link al."
+
+msgid "QR service card made. Print it from the file in the management screen."
+msgstr "QR-servicekaart gemaakt. Druk ze af vanuit het dossier in het beheer."
+
+msgid "Customers"
+msgstr "Klanten"
+
+msgid "Name, phone, email or street"
+msgstr "Naam, telefoon, e-mail of straat"
+
+msgid "Label"
+msgstr "Label"
+
+msgid "All labels"
+msgstr "Alle labels"
+
+msgid "Municipality"
+msgstr "Gemeente"
+
+msgid "All municipalities"
+msgstr "Alle gemeenten"
+
+msgid "No customers found."
+msgstr "Geen klanten gevonden."
+
+msgid "No customers yet."
+msgstr "Nog geen klanten."
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d dossier"
+msgstr[1] "%d dossiers"
+
+msgid "You are not allowed to view this customer."
+msgstr "Je hebt geen toegang tot deze klant."
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "Note about this customer"
+msgstr "Notitie over deze klant"
+
+msgid "Value"
+msgstr "Waarde"
+
+msgid "Only you see this"
+msgstr "Alleen jij ziet dit"
+
+msgid "invoiced"
+msgstr "gefactureerd"
+
+msgid "paid via payment requests"
+msgstr "betaald via betaalverzoeken"
+
+msgid "still open"
+msgstr "nog open"
+
+msgid "last contact"
+msgstr "laatste contact"
+
+msgid "About file (optional)"
+msgstr "Over dossier (optioneel)"
+
+msgid "Save note"
+msgstr "Notitie opslaan"
+
+msgid "What (optional)"
+msgstr "Wat (optioneel)"
+
+msgid "Call back %s"
+msgstr "%s terugbellen"
+
+msgid "Plan follow-up"
+msgstr "Opvolging plannen"
+
+msgid "Follow up"
+msgstr "Opvolgen"
+
+msgid "Labels, separated by commas"
+msgstr "Labels, gescheiden door komma's"
+
+msgid "for example VIP, business"
+msgstr "bijvoorbeeld VIP, zakelijk"
+
+msgid "Save labels"
+msgstr "Labels opslaan"
+
+msgid "Labels"
+msgstr "Labels"
+
+msgid "Email the customer the link to their customer page?"
+msgstr "De klant de link naar zijn klantomgeving mailen?"
+
+msgid "Send link"
+msgstr "Link sturen"
+
+msgid "QR card"
+msgstr "QR-kaart"
+
+msgid "Timeline"
+msgstr "Tijdlijn"
+
+msgid "Nothing yet."
+msgstr "Nog niets."
+
+msgid "Open the customer"
+msgstr "Open de klant"
+
+msgid "You are not allowed to change labels."
+msgstr "Je mag geen labels wijzigen."
+
+msgid "Customer not found."
+msgstr "Klant niet gevonden."
+
+msgid "At most %d labels per customer."
+msgstr "Hoogstens %d labels per klant."
+
+msgid "Write a note first."
+msgstr "Schrijf eerst een notitie."
+
+msgid "This customer has no file yet."
+msgstr "Deze klant heeft nog geen dossier."
+
+msgid "Choose a date from today, at most one year ahead."
+msgstr "Kies een datum vanaf vandaag, hoogstens een jaar vooruit."
+
+msgid "Payment request"
+msgstr "Betaalverzoek"
+
+msgid "Notes and labels"
+msgstr "Notities en labels"
+
+msgctxt "crm"
+msgid "Note"
+msgstr "Notitie"
+
+msgid "Requests"
+msgstr "Aanvragen"
+
+msgid "This list could not be loaded. Please try again."
+msgstr "Deze lijst kon niet geladen worden. Probeer het opnieuw."
+
+msgid "All recent"
+msgstr "Alle recente"
+
+msgid "No new requests."
+msgstr "Geen nieuwe aanvragen."
+
+msgid "A request stays here until the file gets a quote, an appointment or another stage."
+msgstr "Een aanvraag blijft hier staan tot het dossier een offerte, een afspraak of een andere fase krijgt."
+
+msgid "%s ago"
+msgstr "%s geleden"
+
+msgid "Followed up"
+msgstr "Opgevolgd"
+
+msgid "Not followed up yet"
+msgstr "Nog niet opgevolgd"
+
+msgid "Paid or cancelled"
+msgstr "Betaald of geannuleerd"
+
+msgid "No open payment requests."
+msgstr "Geen openstaande betaalverzoeken."
+
+msgid "Nothing paid or cancelled in the last 90 days."
+msgstr "Niets betaald of geannuleerd in de laatste 90 dagen."
+
+msgid "Ask for a payment from a file on the customer card."
+msgstr "Vraag een betaling via een dossier op de klantenkaart."
+
+msgid "%d new request not followed up yet"
+msgid_plural "%d new requests not followed up yet"
+msgstr[0] "%d nieuwe aanvraag nog niet opgevolgd"
+msgstr[1] "%d nieuwe aanvragen nog niet opgevolgd"
+
+msgid "%d new request"
+msgid_plural "%d new requests"
+msgstr[0] "%d nieuwe aanvraag"
+msgstr[1] "%d nieuwe aanvragen"
+
+msgid "Open the payment request"
+msgstr "Open het betaalverzoek"
+
+msgid "Scan with your banking app"
+msgstr "Scan met je bankapp"
+
+msgid "Account, amount and structured reference are filled in for you. Check them before you confirm."
+msgstr "Rekening, bedrag en gestructureerde mededeling worden voor je ingevuld. Kijk ze na voor je bevestigt."
+
+msgid "appointment on %s"
+msgstr "afspraak op %s"
+
+msgid "Link an appointment…"
+msgstr "Afspraak koppelen…"
+
+msgid "Did you plan the maintenance yourself? Link that appointment, so Flow no longer reminds you or sends the customer a planning link."
+msgstr "Plande je het onderhoud zelf? Koppel die afspraak, dan herinnert Flow je er niet meer aan en krijgt de klant geen planlink."
+
+msgid "Link"
+msgstr "Koppelen"
+
+msgid "Unlink this appointment from the maintenance plan? The appointment itself stays."
+msgstr "Deze afspraak loskoppelen van de onderhoudsreeks? De afspraak zelf blijft staan."
+
+msgid "Unlink appointment"
+msgstr "Afspraak loskoppelen"
+
+msgid "Appointment linked to the maintenance plan"
+msgstr "Afspraak gekoppeld aan de onderhoudsreeks"
+
+msgid "Appointment unlinked from the maintenance plan"
+msgstr "Afspraak losgekoppeld van de onderhoudsreeks"
+
+msgid "Appointment linked. Flow no longer reminds you about this maintenance."
+msgstr "Afspraak gekoppeld. Flow herinnert je niet meer aan dit onderhoud."
+
+msgid "Appointment unlinked from the maintenance plan."
+msgstr "Afspraak losgekoppeld van de onderhoudsreeks."
+
+msgid "Choose an appointment of this customer."
+msgstr "Kies een afspraak van deze klant."
+
+msgid "This maintenance plan is stopped. Start it again first."
+msgstr "Deze onderhoudsreeks is gestopt. Start ze eerst opnieuw."
+
+msgid "This appointment is already linked to another maintenance plan."
+msgstr "Deze afspraak is al aan een andere onderhoudsreeks gekoppeld."
+
+msgid "Only an appointment that still goes ahead can be linked."
+msgstr "Je kunt alleen een afspraak koppelen die nog doorgaat."
+
+msgid "This maintenance plan already has an appointment. Unlink that one first."
+msgstr "Deze onderhoudsreeks heeft al een afspraak. Koppel die eerst los."
+
+msgid "Remind the customer after (days)"
+msgstr "Klant herinneren na (dagen)"
+
+msgid "Empty = the default of the automatic reminder. Only when the customer has not answered."
+msgstr "Leeg = de standaard van de automatische herinnering. Alleen als de klant nog niet antwoordde."
+
+msgid "Only used when \"Reminder for quotes without an answer\" is switched on in the settings."
+msgstr "Werkt alleen als \"Herinnering bij offertes zonder antwoord\" aanstaat in de instellingen."
+
+msgid "Reminder before a quote expires"
+msgstr "Herinnering vóór een offerte vervalt"
+
+msgid "Reminds the customer the set number of days before an unanswered quote expires. Once per version and validity date, at least two days after the previous email about this quote."
+msgstr "Herinnert de klant het ingestelde aantal dagen voordat een offerte zonder antwoord vervalt. Eén keer per versie en vervaldatum, minstens twee dagen na de vorige e-mail over deze offerte."
+
+msgid "Days before the quote expires"
+msgstr "Dagen vóór de offerte vervalt"
+
+msgid "The customer received an email about this quote less than two days ago."
+msgstr "De klant kreeg minder dan twee dagen geleden al een e-mail over deze offerte."
+
+msgid "A short reminder: your quote is valid until %s. After that date we cannot guarantee the prices and planning. Would you like to go ahead? You can approve it online."
+msgstr "Een korte herinnering: je offerte is geldig tot %s. Na die datum kunnen we de prijzen en de planning niet meer garanderen. Wil je verder? Je kunt de offerte online goedkeuren."
+
+msgid "Your quote %1$s is valid until %2$s"
+msgstr "Je offerte %1$s is geldig tot %2$s"
+
+msgid "Received another bank transfer anyway?"
+msgstr "Toch nog een overboeking ontvangen?"
+
+msgid "This request is already paid. Only register money that really came in on top of it: Flow then creates a task to refund the difference or deduct it."
+msgstr "Dit verzoek is al betaald. Registreer alleen geld dat er echt nog bovenop binnenkwam: Flow maakt dan een taak om het verschil terug te betalen of te verrekenen."
+
+msgid "This request is cancelled. Only register money that really came in: Flow then creates a task to refund it or agree what happens with it."
+msgstr "Dit verzoek is geannuleerd. Registreer alleen geld dat echt binnenkwam: Flow maakt dan een taak om het terug te betalen of af te spreken wat ermee gebeurt."
+
+msgid "Notifications are on for this device."
+msgstr "Meldingen staan aan op dit toestel."
+
+msgid "Notifications are off for this device."
+msgstr "Meldingen staan uit op dit toestel."
+
+msgid "Device removed. It no longer gets notifications."
+msgstr "Toestel verwijderd. Het krijgt geen meldingen meer."
+
+msgid "Test notification sent. It should appear within a few seconds."
+msgstr "Testmelding verstuurd. Ze verschijnt binnen enkele seconden."
+
+msgid "No device gets notifications yet. Turn them on first."
+msgstr "Nog geen enkel toestel krijgt meldingen. Zet ze eerst aan."
+
+msgid "The test notification could not be delivered. Turn notifications off and on again on this device."
+msgstr "De testmelding kwam niet aan. Zet de meldingen op dit toestel uit en weer aan."
+
+msgid "Notifications"
+msgstr "Meldingen"
+
+msgid "Notifications are not available on this website. Ask the owner to contact Zeplanix."
+msgstr "Meldingen zijn op deze website niet beschikbaar. Vraag de eigenaar contact op te nemen met Zeplanix."
+
+msgid "You get a notification for a new booking, a new request and a received payment, and for new or moved appointments of your own."
+msgstr "Je krijgt een melding bij een nieuwe boeking, een nieuwe aanvraag en een ontvangen betaling, en bij nieuwe of verplaatste afspraken van jezelf."
+
+msgid "You get a notification when you get a new appointment or when one of your appointments is moved."
+msgstr "Je krijgt een melding als je een nieuwe afspraak krijgt of als een van je afspraken verplaatst wordt."
+
+msgid "Notifications are blocked for this website. Allow them in the settings of your browser, then come back here."
+msgstr "Meldingen zijn voor deze website geblokkeerd. Sta ze toe in de instellingen van je browser en kom dan hier terug."
+
+msgid "This device or browser does not support notifications."
+msgstr "Dit toestel of deze browser ondersteunt geen meldingen."
+
+msgid "On an iPhone, notifications only work once the workspace is on your home screen (iOS 16.4 or newer). Add it first, then open it from the home screen and turn notifications on there."
+msgstr "Op een iPhone werken meldingen pas als de werkplek op je beginscherm staat (iOS 16.4 of nieuwer). Zet ze er eerst op, open ze vanaf het beginscherm en zet de meldingen daar aan."
+
+msgid "Turning notifications on did not work. Please try again."
+msgstr "Meldingen aanzetten lukte niet. Probeer het opnieuw."
+
+msgid "Notifications on this device"
+msgstr "Meldingen op dit toestel"
+
+msgid "Turning notifications on needs JavaScript in your browser."
+msgstr "Om meldingen aan te zetten, moet JavaScript in je browser aanstaan."
+
+msgid "Turn on notifications"
+msgstr "Meldingen aanzetten"
+
+msgid "Turn off on this device"
+msgstr "Uitzetten op dit toestel"
+
+msgid "The lock screen never shows customer names or phone numbers: only day, time, service and town."
+msgstr "Op het vergrendelscherm staan nooit namen of telefoonnummers van klanten: alleen dag, uur, dienst en gemeente."
+
+msgid "Devices with notifications"
+msgstr "Toestellen met meldingen"
+
+msgid "Unknown device"
+msgstr "Onbekend toestel"
+
+msgid "since %s"
+msgstr "sinds %s"
+
+msgid "Remove %s"
+msgstr "%s verwijderen"
+
+msgid "Send a test notification"
+msgstr "Testmelding sturen"
+
+msgid "Notifications are not available."
+msgstr "Meldingen zijn niet beschikbaar."
+
+msgid "This browser sent an unusable subscription. Try again or use another browser."
+msgstr "Deze browser gaf een onbruikbaar abonnement door. Probeer het opnieuw of gebruik een andere browser."
+
+msgid "This could not be saved. Please try again."
+msgstr "Dit kon niet opgeslagen worden. Probeer het opnieuw."
+
+msgid "Test notification"
+msgstr "Testmelding"
+
+msgid "Notifications work on this device."
+msgstr "Meldingen werken op dit toestel."
+
+msgid "New appointment"
+msgstr "Nieuwe afspraak"
+
+msgid "New booking"
+msgstr "Nieuwe boeking"
+
+msgid "Appointment taken over by a colleague"
+msgstr "Afspraak overgenomen door een collega"
+
+msgid "New request"
+msgstr "Nieuwe aanvraag"
+
+msgid "Turned on"
+msgstr "Aangezet"
+
+msgid "Last delivered"
+msgstr "Laatst afgeleverd"
+
+msgid "Your customers open their customer page with the link from your emails and can put it on their home screen like an app: what is open, paying, documents, contact and your answers to frequent questions."
+msgstr "Je klanten openen hun klantomgeving met de link uit je mails en kunnen ze als app op hun beginscherm zetten: wat er openstaat, betalen, documenten, contact en jouw antwoorden op veelgestelde vragen."
+
+msgid "Phone number for customers (Call button)"
+msgstr "Telefoonnummer voor klanten (knop Bellen)"
+
+msgid "Email address for customers (Email button)"
+msgstr "E-mailadres voor klanten (knop E-mail)"
+
+msgid "Frequently asked questions"
+msgstr "Veelgestelde vragen"
+
+msgid "How long does a maintenance take?"
+msgstr "Hoe lang duurt een onderhoud?"
+
+msgid "About an hour. We call you when we are on our way."
+msgstr "Ongeveer een uur. We bellen je als we onderweg zijn."
+
+msgid "Question on the first line, the answer below it, an empty line between two questions. At most 20."
+msgstr "Vraag op de eerste regel, het antwoord eronder, een lege regel tussen twee vragen. Hoogstens 20."
+
+msgid "Icon on the home screen: your site icon."
+msgstr "Icoon op het beginscherm: je site-icoon."
+
+msgid "Icon on the home screen: the Zeplanix Flow icon. Set a site icon in Appearance › Customize › Site Identity to show your own logo."
+msgstr "Icoon op het beginscherm: het icoon van Zeplanix Flow. Stel een site-icoon in via Weergave › Customizer › Site-identiteit om je eigen logo te tonen."
+
+msgid "What is open"
+msgstr "Wat staat er open"
+
+msgid "Nothing to do for you right now."
+msgstr "Niets te doen voor jou op dit moment."
+
+msgid "Put this page on your home screen"
+msgstr "Zet deze pagina op je beginscherm"
+
+msgid "iPhone: Share › Add to Home Screen. Android: menu ⋮ › Install app or Add to Home screen. You then open your customer page with one tap, like an app."
+msgstr "iPhone: Deel › Zet op beginscherm. Android: menu ⋮ › App installeren of Toevoegen aan startscherm. Dan open je je klantomgeving met één tik, zoals een app."
+
+msgid "Pay %s"
+msgstr "Betaal %s"
+
+msgid "%1$s · by %2$s"
+msgstr "%1$s · vóór %2$s"
+
+msgid "Complete the payment for your appointment"
+msgstr "Rond de betaling van je afspraak af"
+
+msgid "A quote is waiting for your approval"
+msgstr "Er wacht een offerte op je akkoord"
+
+msgid "View"
+msgstr "Bekijken"
+
+msgid "Decide"
+msgstr "Beslissen"
+
+msgid "Get started"
+msgstr "Aan de slag"
+
+msgctxt "import column"
+msgid "Mobile"
+msgstr "Mobiel"
+
+msgctxt "import column"
+msgid "Street"
+msgstr "Straat"
+
+msgid "House number"
+msgstr "Huisnummer"
+
+msgid "Box"
+msgstr "Bus"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Language"
+msgstr "Taal"
+
+msgid "Boiler in the basement"
+msgstr "Ketel in de kelder"
+
+msgid "maintenance"
+msgstr "onderhoud"
+
+msgid "Your business name and the address for new requests"
+msgstr "Je bedrijfsnaam en het adres voor nieuwe aanvragen"
+
+msgid "Your services, with price and duration"
+msgstr "Je diensten, met prijs en duur"
+
+msgid "Your team and their working hours"
+msgstr "Je team en hun werkuren"
+
+msgid "Your existing customers (import a file)"
+msgstr "Je bestaande klanten (importeer een bestand)"
+
+msgid "Your bank account for payment requests (IBAN)"
+msgstr "Je rekeningnummer voor betaalverzoeken (IBAN)"
+
+msgid "Phone or email for the Call and Email buttons on the customer page"
+msgstr "Telefoon of e-mail voor de knoppen Bellen en E-mail op de klantpagina"
+
+msgid "The workspace on the phone for your team"
+msgstr "De werkplek op de smartphone voor je team"
+
+msgid "Import customers"
+msgstr "Klanten importeren"
+
+msgid "This import is no longer available."
+msgstr "Deze import bestaat niet meer."
+
+msgid "File read. Check which column holds what, then look at the preview."
+msgstr "Bestand gelezen. Kijk na welke kolom wat bevat en bekijk dan het voorbeeld."
+
+msgid "Preview ready. Nothing has been saved yet."
+msgstr "Voorbeeld klaar. Er is nog niets opgeslagen."
+
+msgid "Import finished."
+msgstr "Import klaar."
+
+msgid "Import cancelled. The contents of the file have been deleted."
+msgstr "Import geannuleerd. De inhoud van het bestand is gewist."
+
+msgid "Import undone."
+msgstr "Import ongedaan gemaakt."
+
+msgid "What is ready"
+msgstr "Wat staat er klaar"
+
+msgid "Everything is ready. You can change each part later."
+msgstr "Alles staat klaar. Je kunt elk onderdeel later nog aanpassen."
+
+msgid "%1$d of %2$d ready. Do the rest in any order."
+msgstr "%1$d van %2$d klaar. Doe de rest in de volgorde die je wilt."
+
+msgid "ready"
+msgstr "klaar"
+
+msgid "still to do"
+msgstr "nog te doen"
+
+msgid "From a CSV or Excel file (.xlsx), for example an export from your old program or your own list. The first row holds the column names. You link the columns yourself and see a preview before anything is saved."
+msgstr "Uit een CSV- of Excel-bestand (.xlsx), bijvoorbeeld een export uit je oude programma of je eigen lijst. De eerste rij bevat de kolomnamen. Je koppelt de kolommen zelf en ziet een voorbeeld voor er iets opgeslagen wordt."
+
+msgid "Nothing is overwritten: a customer who is already in Flow (same email or phone, or same name and postcode) stays as it is. You can undo an import as long as the new customers have not been used."
+msgstr "Er wordt niets overschreven: een klant die al in Flow staat (zelfde e-mail of telefoon, of zelfde naam en postcode) blijft zoals hij is. Je kunt een import ongedaan maken zolang de nieuwe klanten niet gebruikt zijn."
+
+msgid "File (CSV or .xlsx, at most 5 MB and 5000 customers)"
+msgstr "Bestand (CSV of .xlsx, hoogstens 5 MB en 5000 klanten)"
+
+msgid "Read the file"
+msgstr "Bestand lezen"
+
+msgid "Download an example file (CSV)"
+msgstr "Voorbeeldbestand downloaden (CSV)"
+
+msgid "Earlier imports"
+msgstr "Vorige imports"
+
+msgid "New customers"
+msgstr "Nieuwe klanten"
+
+msgid "Link columns"
+msgstr "Kolommen koppelen"
+
+msgid "Preview"
+msgstr "Voorbeeld"
+
+msgid "Busy"
+msgstr "Bezig"
+
+msgid "Imported"
+msgstr "Geïmporteerd"
+
+msgid "Undone"
+msgstr "Ongedaan gemaakt"
+
+msgid "Back to Get started"
+msgstr "Terug naar Aan de slag"
+
+msgid "This import was stopped. The contents of the file have been deleted. Choose the file again to start over."
+msgstr "Deze import is gestopt. De inhoud van het bestand is gewist. Kies het bestand opnieuw om te herbeginnen."
+
+msgid "Import %s"
+msgstr "Import %s"
+
+msgid "1. Which column holds what?"
+msgstr "1. Welke kolom bevat wat?"
+
+msgid "%d customer row found. Flow guessed the columns from their names; check them and change what is wrong."
+msgid_plural "%d customer rows found. Flow guessed the columns from their names; check them and change what is wrong."
+msgstr[0] "%d klantrij gevonden. Flow raadde de kolommen uit hun naam; kijk ze na en pas aan wat niet klopt."
+msgstr[1] "%d klantrijen gevonden. Flow raadde de kolommen uit hun naam; kijk ze na en pas aan wat niet klopt."
+
+msgid "Column in your file"
+msgstr "Kolom in je bestand"
+
+msgid "Examples"
+msgstr "Voorbeelden"
+
+msgid "Put in Flow as"
+msgstr "In Flow als"
+
+msgid "Column %d"
+msgstr "Kolom %d"
+
+msgid "Field for column %s"
+msgstr "Veld voor kolom %s"
+
+msgid "– do not import –"
+msgstr "– niet importeren –"
+
+msgid "Label for all new customers (optional; handy to find them later)"
+msgstr "Label voor alle nieuwe klanten (niet verplicht; handig om ze later terug te vinden)"
+
+msgid "Also add possible duplicates (same name and postcode as an existing customer, but a different or no email and phone)"
+msgstr "Ook mogelijke dubbels toevoegen (zelfde naam en postcode als een bestaande klant, maar een ander of geen e-mailadres en telefoonnummer)"
+
+msgid "Update the preview"
+msgstr "Voorbeeld bijwerken"
+
+msgid "Show the preview"
+msgstr "Voorbeeld tonen"
+
+msgid "Cancel this import"
+msgstr "Deze import annuleren"
+
+msgid "same email"
+msgstr "zelfde e-mail"
+
+msgid "same phone"
+msgstr "zelfde telefoon"
+
+msgid "2. Preview"
+msgstr "2. Voorbeeld"
+
+msgid "Showing %1$d of %2$d rows: all rows that will not be added and the first new customers."
+msgstr "%1$d van %2$d rijen getoond: alle rijen die niet toegevoegd worden en de eerste nieuwe klanten."
+
+msgid "Row"
+msgstr "Rij"
+
+msgid "What happens"
+msgstr "Wat gebeurt er"
+
+msgid "Possible duplicate: added anyway"
+msgstr "Mogelijk dubbel: toch toegevoegd"
+
+msgid "see row %d"
+msgstr "zie rij %d"
+
+msgid "Email not valid: kept in the note"
+msgstr "E-mailadres ongeldig: bewaard in de notitie"
+
+msgid "Phone too short: kept in the note"
+msgstr "Telefoonnummer te kort: bewaard in de notitie"
+
+msgid "Existing customers are not changed. No emails are sent."
+msgstr "Bestaande klanten worden niet gewijzigd. Er worden geen e-mails verstuurd."
+
+msgid "Import %d customer"
+msgid_plural "Import %d customers"
+msgstr[0] "%d klant importeren"
+msgstr[1] "%d klanten importeren"
+
+msgid "There is nothing new to import in this file."
+msgstr "Er staat niets nieuws in dit bestand om te importeren."
+
+msgid "Importing…"
+msgstr "Bezig met importeren…"
+
+msgid "%1$d of %2$d rows done."
+msgstr "%1$d van %2$d rijen klaar."
+
+msgid "Continue importing"
+msgstr "Verder importeren"
+
+msgid "New customer added"
+msgstr "Nieuwe klant toegevoegd"
+
+msgid "Already a customer: not changed"
+msgstr "Bestaat al: niet gewijzigd"
+
+msgid "Possible duplicate: not added"
+msgstr "Mogelijk dubbel: niet toegevoegd"
+
+msgid "Twice in the file: only the first row counts"
+msgstr "Twee keer in het bestand: alleen de eerste rij telt"
+
+msgid "No name or company: skipped"
+msgstr "Geen naam of bedrijf: overgeslagen"
+
+msgid "Added, then removed again (undone)"
+msgstr "Toegevoegd en weer verwijderd (ongedaan gemaakt)"
+
+msgid "Result"
+msgstr "Resultaat"
+
+msgid "Undone on %s."
+msgstr "Ongedaan gemaakt op %s."
+
+msgid "Imported on %s."
+msgstr "Geïmporteerd op %s."
+
+msgid "%d new customer was kept because it is already in use (file, maintenance, service card, note) or was changed."
+msgid_plural "%d new customers were kept because they are already in use (file, maintenance, service card, note) or were changed."
+msgstr[0] "%d nieuwe klant is bewaard omdat hij al gebruikt wordt (dossier, onderhoud, servicekaart, notitie) of gewijzigd werd."
+msgstr[1] "%d nieuwe klanten zijn bewaard omdat ze al gebruikt worden (dossier, onderhoud, servicekaart, notitie) of gewijzigd werden."
+
+msgid "You find the new customers in the workspace under Customers, and Flow recognises them when they ask for a quote or book online."
+msgstr "Je vindt de nieuwe klanten in de werkplek onder Klanten, en Flow herkent ze wanneer ze een offerte vragen of online boeken."
+
+msgid "Flow recognises the new customers when they ask for a quote or book online, so they do not have to fill in their details again."
+msgstr "Flow herkent de nieuwe klanten wanneer ze een offerte vragen of online boeken, zodat ze hun gegevens niet opnieuw hoeven in te vullen."
+
+msgid "What happened"
+msgstr "Wat is er gebeurd"
+
+msgid "Remove the customers this import added? Customers that are already in use are kept. Existing customers were never changed."
+msgstr "De klanten verwijderen die deze import toevoegde? Klanten die al gebruikt worden, blijven. Bestaande klanten werden nooit gewijzigd."
+
+msgid "Try to remove the kept customers again"
+msgstr "De bewaarde klanten opnieuw proberen te verwijderen"
+
+msgid "Undo this import"
+msgstr "Deze import ongedaan maken"
+
+msgid "The columns were changed in the meantime. Check the preview again."
+msgstr "De kolommen werden intussen gewijzigd. Bekijk het voorbeeld opnieuw."
+
+msgid "Full name (first name first)"
+msgstr "Volledige naam (voornaam eerst)"
+
+msgid "Second phone (mobile)"
+msgstr "Tweede telefoon (mobiel)"
+
+msgid "Street (or street and number)"
+msgstr "Straat (of straat en nummer)"
+
+msgid "Postcode and city in one column"
+msgstr "Postcode en gemeente in één kolom"
+
+msgid "New customer"
+msgstr "Nieuwe klant"
+
+msgid "Possible duplicate: same name and postcode"
+msgstr "Mogelijk dubbel: zelfde naam en postcode"
+
+msgid "The file is empty."
+msgstr "Het bestand is leeg."
+
+msgid "The file can be at most %d MB. Split it into smaller files."
+msgstr "Het bestand mag hoogstens %d MB zijn. Verdeel het over kleinere bestanden."
+
+msgid "Old Excel files (.xls) cannot be read. In Excel, choose Save as › Excel workbook (.xlsx) or CSV."
+msgstr "Oude Excel-bestanden (.xls) kunnen niet gelezen worden. Kies in Excel Opslaan als › Excel-werkmap (.xlsx) of CSV."
+
+msgid "Only CSV and Excel files (.csv, .xlsx) can be imported."
+msgstr "Alleen CSV- en Excel-bestanden (.csv, .xlsx) kunnen geïmporteerd worden."
+
+msgid "This server cannot read Excel files. In Excel, choose Save as › CSV and import that file."
+msgstr "Deze server kan geen Excel-bestanden lezen. Kies in Excel Opslaan als › CSV en importeer dat bestand."
+
+msgid "This Excel file could not be read. In Excel, choose Save as › CSV and import that file."
+msgstr "Dit Excel-bestand kon niet gelezen worden. Kies in Excel Opslaan als › CSV en importeer dat bestand."
+
+msgid "The file has more than %d rows. Split it into smaller files."
+msgstr "Het bestand heeft meer dan %d rijen. Verdeel het over kleinere bestanden."
+
+msgid "No rows found. The first row must contain the column names, the customers start on the second row."
+msgstr "Geen rijen gevonden. De eerste rij bevat de kolomnamen, de klanten beginnen op de tweede rij."
+
+msgid "Email from the import (not valid): %s"
+msgstr "E-mail uit de import (ongeldig): %s"
+
+msgid "Second phone: %s"
+msgstr "Tweede telefoon: %s"
+
+msgid "Phone from the import (too short): %s"
+msgstr "Telefoon uit de import (te kort): %s"
+
+msgid "box %s"
+msgstr "bus %s"
+
+msgid "Only the owner can import customers."
+msgstr "Alleen de eigenaar kan klanten importeren."
+
+msgid "This form has expired. Reload the page and try again."
+msgstr "Dit formulier is verlopen. Laad de pagina opnieuw en probeer het nog eens."
+
+msgid "The file could not be uploaded."
+msgstr "Het bestand kon niet geüpload worden."
+
+msgid "This file was already imported (%s). Nothing was changed. Undo that import first if you want to import it again."
+msgstr "Dit bestand werd al geïmporteerd (%s). Er is niets gewijzigd. Maak die import eerst ongedaan als je het opnieuw wilt importeren."
+
+msgid "still busy"
+msgstr "nog bezig"
+
+msgid "The file has too much data. Split it into smaller files."
+msgstr "Het bestand bevat te veel gegevens. Verdeel het over kleinere bestanden."
+
+msgid "The import could not be saved. Please try again."
+msgstr "De import kon niet opgeslagen worden. Probeer het opnieuw."
+
+msgid "This import can no longer be changed."
+msgstr "Deze import kan niet meer gewijzigd worden."
+
+msgid "Link at least one column to a name or a company."
+msgstr "Koppel minstens één kolom aan een naam of een bedrijf."
+
+msgid "This import can no longer be started."
+msgstr "Deze import kan niet meer gestart worden."
+
+msgid "This import can no longer be cancelled."
+msgstr "Deze import kan niet meer geannuleerd worden."
+
+msgid "Only a finished import can be undone."
+msgstr "Alleen een afgeronde import kan ongedaan gemaakt worden."
+
+msgid "Imported on"
+msgstr "Geïmporteerd op"
+
+msgctxt "uploaded import file"
+msgid "File"
+msgstr "Bestand"
+
+msgid "existing customer"
+msgstr "bestaande klant"
+
+msgid "Statistics"
+msgstr "Statistieken"
+
+msgid "previous period: %s"
+msgstr "vorige periode: %s"
+
+msgid "Month"
+msgstr "Maand"
+
+msgid "Quarter"
+msgstr "Kwartaal"
+
+msgid "Year"
+msgstr "Jaar"
+
+msgid "Figures from your requests, quotes, work orders and schedule. Amounts excluding VAT."
+msgstr "Cijfers uit je aanvragen, offertes, werkbonnen en agenda. Bedragen zonder btw."
+
+msgid "Period"
+msgstr "Periode"
+
+msgid "Now"
+msgstr "Nu"
+
+msgid "New requests"
+msgstr "Nieuwe aanvragen"
+
+msgid "Of which received a quote"
+msgstr "Waarvan met offerte"
+
+msgid "Of which accepted a quote"
+msgstr "Waarvan met akkoord"
+
+msgid "Sent"
+msgstr "Verstuurd"
+
+msgid "Success rate"
+msgstr "Slaagkans"
+
+msgid "Revenue from work orders"
+msgstr "Omzet uit werkbonnen"
+
+msgid "Completed work"
+msgstr "Afgerond werk"
+
+msgid "Including VAT"
+msgstr "Inclusief btw"
+
+msgid "Work orders completed"
+msgstr "Afgeronde werkbonnen"
+
+msgid "Average per work order"
+msgstr "Gemiddeld per werkbon"
+
+msgid "Hours worked"
+msgstr "Gewerkte uren"
+
+msgid "Occupancy"
+msgstr "Invulgraad"
+
+msgid "%1$s booked of %2$s working time"
+msgstr "%1$s geboekt van %2$s werktijd"
+
+msgid "Booked working time"
+msgstr "Geboekte werktijd"
+
+msgid "No-shows"
+msgstr "Niet gekomen"
+
+msgid "Set working hours for your team to see the occupancy."
+msgstr "Stel werkuren in voor je team om de invulgraad te zien."
+
+msgid "Maintenance visits done"
+msgstr "Uitgevoerde onderhoudsbeurten"
+
+msgid "Due in this period"
+msgstr "Vervalt in deze periode"
+
+msgid "Overdue today"
+msgstr "Vandaag te laat"
+
+msgid "Active maintenance plans"
+msgstr "Actieve onderhoudsreeksen"
+
+msgid "Last 12 months"
+msgstr "Laatste 12 maanden"
+
+msgid "Quotes accepted"
+msgstr "Offertes akkoord"
+
+msgid "Revenue"
+msgstr "Omzet"
+
+msgid "Q%1$d %2$s"
+msgstr "%1$de kwartaal %2$s"
+
+msgid "Value accepted"
+msgstr "Waarde akkoord"
+
+msgid "You find the new customers under Customers, and Flow recognises them when they ask for a quote or book online."
+msgstr "Je vindt de nieuwe klanten onder Klanten, en Flow herkent ze wanneer ze een offerte vragen of online boeken."
+
+msgid "Show the customers"
+msgstr "Toon de klanten"
+
+msgid "Open the customer card"
+msgstr "Klantenkaart openen"
+
+msgid "Everyone who asked for something, booked or was imported. Search, filter and open a customer."
+msgstr "Iedereen die iets vroeg, boekte of geïmporteerd werd. Zoek, filter en open een klant."
+
+msgid "The customers of your own appointments and work orders."
+msgstr "De klanten van je eigen afspraken en werkbonnen."
+
+msgid "Search customers"
+msgstr "Klanten zoeken"
+
+msgid "Show all customers"
+msgstr "Toon alle klanten"
+
+msgid "A customer is added when someone sends a request or books online."
+msgstr "Een klant komt erbij wanneer iemand een aanvraag stuurt of online boekt."
+
+msgid "Import your existing customers"
+msgstr "Importeer je bestaande klanten"
+
+msgid "Last activity"
+msgstr "Laatste activiteit"
+
+msgid "Pages"
+msgstr "Pagina's"
+
+msgid "All customers"
+msgstr "Alle klanten"
+
+msgid "Contact details"
+msgstr "Contactgegevens"
+
+msgctxt "discard a proposal"
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "%1$d card of %2$s × %3$s mm (cut lines)"
+msgid_plural "%1$d cards of %2$s × %3$s mm (cut lines)"
+msgstr[0] "%1$d kaart van %2$s × %3$s mm (met snijlijnen)"
+msgstr[1] "%1$d kaarten van %2$s × %3$s mm (met snijlijnen)"
+
+msgid "%1$d sticker of %2$s × %3$s mm"
+msgid_plural "%1$d stickers of %2$s × %3$s mm"
+msgstr[0] "%1$d sticker van %2$s × %3$s mm"
+msgstr[1] "%1$d stickers van %2$s × %3$s mm"
+
+msgid "Stickers (PDF):"
+msgstr "Stickers (pdf):"
+
+msgid "Margin per job"
+msgstr "Marge per opdracht"
+
+msgid "Budgeted"
+msgstr "Begroot"
+
+msgid "Actual"
+msgstr "Werkelijk"
+
+msgid "Difference"
+msgstr "Verschil"
+
+msgid "Revenue excl. VAT"
+msgstr "Omzet excl. btw"
+
+msgid "Cost price"
+msgstr "Kostprijs"
+
+msgid "Margin"
+msgstr "Marge"
+
+msgid "Margin (internal)"
+msgstr "Marge (intern)"
+
+msgid "Budgeted from the approved quote: %s"
+msgstr "Begroot op basis van de aanvaarde offerte: %s"
+
+msgid "Budgeted: %d quote line has no cost price and counts as 0. Add it in the quote."
+msgid_plural "Budgeted: %d quote lines have no cost price and count as 0. Add them in the quote."
+msgstr[0] "Begroot: %d offerteregel heeft geen kostprijs en telt als 0. Vul die aan in de offerte."
+msgstr[1] "Begroot: %d offerteregels hebben geen kostprijs en tellen als 0. Vul die aan in de offerte."
+
+msgid "Actual: %d line has no cost price and counts as 0."
+msgid_plural "Actual: %d lines have no cost price and count as 0."
+msgstr[0] "Werkelijk: %d regel heeft geen kostprijs en telt als 0."
+msgstr[1] "Werkelijk: %d regels hebben geen kostprijs en tellen als 0."
+
+msgid "%d work order is not completed yet: the actual figures can still change."
+msgid_plural "%d work orders are not completed yet: the actual figures can still change."
+msgstr[0] "%d werkbon is nog niet afgerond: de werkelijke cijfers kunnen nog veranderen."
+msgstr[1] "%d werkbonnen zijn nog niet afgerond: de werkelijke cijfers kunnen nog veranderen."
+
+msgid "No approved quote yet: nothing is budgeted."
+msgstr "Nog geen aanvaarde offerte: er is niets begroot."
+
+msgid "No work order yet: no actual figures yet."
+msgstr "Nog geen werkbon: er zijn nog geen werkelijke cijfers."
+
+msgid "Only visible to whoever may see cost prices. Cost prices never go to the customer."
+msgstr "Alleen zichtbaar voor wie kostprijzen mag zien. Kostprijzen gaan nooit naar de klant."
+
+msgid "* Lines without a cost price count as 0. Cost prices are internal: they never go to the customer."
+msgstr "* Regels zonder kostprijs tellen als 0. Kostprijzen zijn intern: ze gaan nooit naar de klant."
+
+msgid "All ticked rooms and equipment must be free at the same time."
+msgstr "Alle aangevinkte ruimtes en toestellen moeten tegelijk vrij zijn."
+
+msgid "%s (not in use)"
+msgstr "%s (niet in gebruik)"
+
+msgid "Choose at most %d room or piece of equipment."
+msgid_plural "Choose at most %d rooms or pieces of equipment."
+msgstr[0] "Kies hoogstens %d ruimte of toestel."
+msgstr[1] "Kies hoogstens %d ruimtes of toestellen."
+
+msgid "This room or equipment cannot be chosen."
+msgstr "Deze ruimte of dit toestel kan niet gekozen worden."
+
+msgid "Email to tasks"
+msgstr "Mail naar taken"
+
+msgid "Available in Flow Pro."
+msgstr "Beschikbaar in Flow Pro."
+
+msgid "Flow reads one folder of a mailbox and makes a task of every new email from a customer. Use a separate address or folder for Flow (for example a forwarding rule). Flow only reads: it marks nothing as read and moves or deletes nothing. Only emails that arrive after you switch this on count."
+msgstr "Flow leest één map van een postvak en maakt van elke nieuwe mail van een klant een taak. Gebruik een apart adres of een aparte map voor Flow (bijvoorbeeld met een doorstuurregel). Flow leest alleen: het markeert niets als gelezen en verplaatst of wist niets. Alleen mails die binnenkomen nadat je dit aanzet, tellen."
+
+msgid "Last checked on %s."
+msgstr "Laatst nagekeken op %s."
+
+msgid "Mail server (IMAP, port 993 with SSL)"
+msgstr "Mailserver (IMAP, poort 993 met SSL)"
+
+msgid "Port"
+msgstr "Poort"
+
+msgid "User name (often the email address)"
+msgstr "Gebruikersnaam (vaak het e-mailadres)"
+
+msgid "Password (leave empty to keep the saved one)"
+msgstr "Wachtwoord (leeg laten om het opgeslagen wachtwoord te houden)"
+
+msgid "Folder"
+msgstr "Map"
+
+msgid "Make tasks from new emails in this folder"
+msgstr "Taken maken van nieuwe mails in deze map"
+
+msgid "Test connection"
+msgstr "Verbinding testen"
+
+msgid "Add an email as a task…"
+msgstr "Mail als taak toevoegen…"
+
+msgid "Upload the email as an .eml file (in your mail program: save or drag the message), or paste the whole message including the header lines. Adding the same email twice makes only one task."
+msgstr "Sla het bericht in je mailprogramma op als .eml-bestand (of sleep het naar je bureaublad) en voeg het hier toe, of plak het hele bericht met de kopregels. Voeg je dezelfde mail twee keer toe, dan maakt Flow maar één taak."
+
+msgid "Email file (.eml)"
+msgstr "Mailbestand (.eml)"
+
+msgid "Or paste the message"
+msgstr "Of plak het bericht"
+
+msgid "Make a task"
+msgstr "Taak maken"
+
+msgid "View email"
+msgstr "Mail bekijken"
+
+msgid "From %1$s · %2$s"
+msgstr "Van %1$s · %2$s"
+
+msgid "The text of this email was erased (privacy or older than 90 days)."
+msgstr "De tekst van deze mail is gewist (privacy of ouder dan 90 dagen)."
+
+msgid "Shortened: the full email is in your mailbox."
+msgstr "Ingekort: de volledige mail staat in je postvak."
+
+msgid "Attachments (not stored in Flow): %s"
+msgstr "Bijlagen (niet opgeslagen in Flow): %s"
+
+msgid "Make a file of it"
+msgstr "Maak er een dossier van"
+
+msgid "Connection works: Flow can read this folder."
+msgstr "De verbinding werkt: Flow kan deze map lezen."
+
+msgid "The email is now a task."
+msgstr "De mail is nu een taak."
+
+msgid "This email was already added. Nothing new was made."
+msgstr "Deze mail was al toegevoegd. Er is niets nieuws gemaakt."
+
+msgid "No task: this is an automatic reply, a newsletter or an email from your own business."
+msgstr "Geen taak: dit is een automatisch antwoord, een nieuwsbrief of een mail van je eigen zaak."
+
+msgid "Check the mailbox settings"
+msgstr "Instellingen van het postvak nakijken"
+
+msgid "Only the owner can change this."
+msgstr "Alleen de eigenaar kan dit wijzigen."
+
+msgid "Enter the name of the mail server, for example imap.example.com."
+msgstr "Vul de naam van de mailserver in, bijvoorbeeld imap.example.com."
+
+msgid "The password could not be stored safely on this server. Ask your web host to turn on OpenSSL in PHP."
+msgstr "Het wachtwoord kon op deze server niet veilig opgeslagen worden. Vraag je webhost om OpenSSL in PHP aan te zetten."
+
+msgid "Fill in the server, the user name and the password before you switch this on."
+msgstr "Vul de server, de gebruikersnaam en het wachtwoord in voor je dit aanzet."
+
+msgid "This is not an email. Paste the whole message including the header lines, or upload an .eml file."
+msgstr "Dit is geen mail. Plak het hele bericht met de kopregels, of voeg een .eml-bestand toe."
+
+msgid "Email not found."
+msgstr "Mail niet gevonden."
+
+msgid "Someone else is changing this right now. Try again in a moment."
+msgstr "Iemand anders wijzigt dit op dit moment. Probeer het zo meteen opnieuw."
+
+msgid "Email from %1$s: %2$s"
+msgstr "Mail van %1$s: %2$s"
+
+msgid "Email from a new sender (%1$s): %2$s"
+msgstr "Mail van een nieuwe afzender (%1$s): %2$s"
+
+msgid "Received on %s. Read the email in the task and answer the customer, then mark the task as handled."
+msgstr "Ontvangen op %s. Lees de mail in de taak, geef de klant antwoord en markeer de taak daarna als afgehandeld."
+
+msgid "Flow does not know %s yet. Make a file of it if it is a customer, or ignore it."
+msgstr "Flow kent %s nog niet. Is het een klant? Maak er dan een dossier van. Anders kun je deze mail negeren."
+
+msgid "Email did not arrive at %s"
+msgstr "Mail kwam niet aan bij %s"
+
+msgid "The mail server returned an email as undeliverable. Check the email address of the customer and contact them in another way."
+msgstr "De mailserver stuurde een mail terug als onbestelbaar. Kijk het e-mailadres van de klant na en neem op een andere manier contact op."
+
+msgid "Flow cannot read the mailbox for tasks"
+msgstr "Flow kan het postvak voor taken niet lezen"
+
+msgid "Emails received"
+msgstr "Ontvangen mails"
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "The mail server did not answer as an IMAP server. Check the server name and the port (IMAP, usually 993)."
+msgstr "De mailserver antwoordde niet als een IMAP-server. Kijk de servernaam en de poort na (IMAP, meestal 993)."
+
+msgid "The connection to the mail server was interrupted or too slow. Flow tries again later."
+msgstr "De verbinding met de mailserver werd onderbroken of was te traag. Flow probeert het later opnieuw."
+
+msgid "The mail server refused the user name or password. Check both in the mailbox settings."
+msgstr "De mailserver weigerde de gebruikersnaam of het wachtwoord. Kijk beide na in de instellingen van het postvak."
+
+msgid "The folder \"%s\" does not exist in this mailbox. Check the folder name in your mail program and copy it into Flow."
+msgstr "De map \"%s\" bestaat niet in dit postvak. Kijk de mapnaam na in je mailprogramma en neem die over in Flow."
+
+msgid "The mail server did not answer the search. Flow tries again later."
+msgstr "De mailserver antwoordde niet op de zoekopdracht. Flow probeert het later opnieuw."
+
+msgid "Flow could not fetch the message from the mail server and tries again later."
+msgstr "Flow kon het bericht niet ophalen van de mailserver en probeert het later opnieuw."
+
+msgid "%1$d email in this conversation, the last one on %2$s."
+msgid_plural "%1$d emails in this conversation, the last one on %2$s."
+msgstr[0] "%1$d mail in dit gesprek, de laatste op %2$s."
+msgstr[1] "%1$d mails in dit gesprek, de laatste op %2$s."
+
+msgid "Flow cannot find the mail server %s. Check the server name."
+msgstr "Flow vindt de mailserver %s niet. Kijk de servernaam na."
+
+msgid "The mail server %s did not show a valid security certificate for this name. Use the IMAP server name (with SSL) that your mail provider gives."
+msgstr "De mailserver %s toonde geen geldig beveiligingscertificaat voor deze naam. Gebruik de IMAP-servernaam (met SSL) die je mailprovider opgeeft."
+
+msgid "Could not connect to %1$s on port %2$d. Check the server name and the port (usually 993)."
+msgstr "Geen verbinding met %1$s op poort %2$d. Kijk de servernaam en de poort na (meestal 993)."
+
+msgid "Hello %1$s,\n\nUnfortunately your appointment on %2$s cannot go ahead because equipment we need is out of order. We are sorry. Please choose a new time that suits you with the button below."
+msgstr "Hallo %1$s,\n\nHelaas kan je afspraak op %2$s niet doorgaan omdat een toestel dat we nodig hebben buiten gebruik is. Het spijt ons. Kies met de knop hieronder een nieuw moment dat voor je uitkomt."
+
+msgid "Out of order today. Appointments of today that need it are listed in Today."
+msgstr "Vandaag buiten gebruik. Onder Vandaag vind je de afspraken waarvoor deze ruimte of dit toestel nodig is."
+
+msgid "Back in use. Customers can book it again today."
+msgstr "Weer in gebruik. Klanten kunnen het vandaag weer boeken."
+
+msgid "Back in use"
+msgstr "Weer in gebruik"
+
+msgid "This room or equipment no longer exists."
+msgstr "Deze ruimte of dit toestel bestaat niet meer."
+
+msgid "%s is also out of order that day."
+msgid_plural "%s are also out of order that day."
+msgstr[0] "%s is die dag ook buiten gebruik."
+msgstr[1] "%s zijn die dag ook buiten gebruik."
+
+msgid "%s is out of order that day. Ask the customer to choose a new time, or ignore this with a reason if the work can go ahead (for example with a spare)."
+msgid_plural "%s are out of order that day. Ask the customer to choose a new time, or ignore this with a reason if the work can go ahead (for example with a spare)."
+msgstr[0] "%s is die dag buiten gebruik. Vraag de klant een nieuw moment te kiezen, of negeer dit met een reden als het werk toch kan doorgaan (bijvoorbeeld met een reservetoestel)."
+msgstr[1] "%s zijn die dag buiten gebruik. Vraag de klant een nieuw moment te kiezen, of negeer dit met een reden als het werk toch kan doorgaan (bijvoorbeeld met een reservetoestel)."
+
+msgid "%1$s out of order: %2$s on %3$s"
+msgstr "%1$s buiten gebruik: %2$s op %3$s"
+
+msgid "Hello %1$s,\n\nUnfortunately %2$s cannot be there for your appointment on %3$s, and equipment we need is out of order that day. We have planned you on %4$s with %5$s instead. Does this not suit you? Use the button below to choose another time.\n\nWe are sorry for the change."
+msgstr "Hallo %1$s,\n\nHelaas is %2$s niet beschikbaar voor je afspraak op %3$s. Ook is een toestel dat we nodig hebben die dag buiten gebruik. Je nieuwe afspraak is op %4$s bij %5$s. Komt dat niet uit? Kies dan met de knop hieronder een ander moment.\n\nHet spijt ons dat we je afspraak moeten wijzigen."
+
+msgid "Hello %1$s,\n\nUnfortunately your appointment on %2$s cannot go ahead because %3$s is absent and equipment we need is out of order. We are sorry. Please choose a new time that suits you with the button below."
+msgstr "Hallo %1$s,\n\nHelaas kan je afspraak op %2$s niet doorgaan omdat %3$s afwezig is en een toestel dat we nodig hebben buiten gebruik is. Het spijt ons. Kies met de knop hieronder een nieuw moment dat voor je uitkomt."
+
+msgid "The customer unsubscribed from review requests."
+msgstr "De klant heeft zich afgemeld voor reviewverzoeken."
+
+msgid "Rather not receive these emails?"
+msgstr "Liever geen zulke mails meer?"
+
+msgid "Stop review requests"
+msgstr "Geen reviewverzoeken meer"
+
+msgid "Do you no longer want to receive emails asking for a review?"
+msgstr "Wil je geen mails meer krijgen waarin we om een review vragen?"
+
+msgid "Other emails about your appointments, quotes and work orders keep coming."
+msgstr "Andere mails over je afspraken, offertes en werkbonnen blijf je krijgen."
+
+msgid "Review requests"
+msgstr "Reviewverzoeken"
+
+msgid "Done. We will not ask you for a review again."
+msgstr "Klaar. We vragen je niet meer om een review."
+
+msgid "No review requests"
+msgstr "Geen reviewverzoeken"
+
+msgid "Since %s. Applies to every customer with this email address."
+msgstr "Sinds %s. Geldt voor elke klant met dit e-mailadres."
+
+msgid "Review requests setting saved."
+msgstr "Instelling voor reviewverzoeken opgeslagen."

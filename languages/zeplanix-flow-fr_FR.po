@@ -1,0 +1,5628 @@
+msgid ""
+msgstr "Project-Id-Version: Zeplanix Flow\nLanguage: fr_FR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nPlural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Statistics"
+msgstr "Statistiques"
+
+msgid "previous period: %s"
+msgstr "période précédente : %s"
+
+msgid "You are not allowed to view this page."
+msgstr "Vous n'avez pas accès à cette page."
+
+msgid "Month"
+msgstr "Mois"
+
+msgid "Quarter"
+msgstr "Trimestre"
+
+msgid "Year"
+msgstr "Année"
+
+msgid "Figures from your requests, quotes, work orders and schedule. Amounts excluding VAT."
+msgstr "Chiffres issus de vos demandes, devis, bons d'intervention et de votre planning. Montants hors TVA."
+
+msgid "Period"
+msgstr "Période"
+
+msgid "Previous"
+msgstr "Précédent"
+
+msgid "Now"
+msgstr "Maintenant"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "Requests"
+msgstr "Demandes"
+
+msgid "New requests"
+msgstr "Nouvelles demandes"
+
+msgid "Of which received a quote"
+msgstr "Dont avec devis"
+
+msgid "Of which accepted a quote"
+msgstr "Dont avec accord"
+
+msgid "Quotes"
+msgstr "Devis"
+
+msgid "Value accepted"
+msgstr "Valeur acceptée"
+
+msgid "Sent"
+msgstr "Envoyé"
+
+msgid "Accepted"
+msgstr "Accepté"
+
+msgid "Declined"
+msgstr "Refusé"
+
+msgid "Expired"
+msgstr "Expiré"
+
+msgid "Success rate"
+msgstr "Taux de réussite"
+
+msgid "Revenue from work orders"
+msgstr "Chiffre d'affaires des bons d'intervention"
+
+msgid "Completed work"
+msgstr "Travaux terminés"
+
+msgid "Including VAT"
+msgstr "TVA comprise"
+
+msgid "Work orders completed"
+msgstr "Bons d'intervention terminés"
+
+msgid "Average per work order"
+msgstr "Moyenne par bon d'intervention"
+
+msgid "Hours worked"
+msgstr "Heures travaillées"
+
+msgid "Occupancy"
+msgstr "Taux d'occupation"
+
+msgid "%1$s booked of %2$s working time"
+msgstr "%1$s réservé sur %2$s de temps de travail"
+
+msgid "Booked working time"
+msgstr "Temps de travail réservé"
+
+msgid "Appointments"
+msgstr "Rendez-vous"
+
+msgid "No-shows"
+msgstr "Absences"
+
+msgid "Set working hours for your team to see the occupancy."
+msgstr "Définissez les heures de travail de votre équipe pour voir le taux d'occupation."
+
+msgid "Maintenance"
+msgstr "Entretien"
+
+msgid "Maintenance visits done"
+msgstr "Entretiens effectués"
+
+msgid "Due in this period"
+msgstr "À échéance dans cette période"
+
+msgid "Overdue today"
+msgstr "En retard aujourd'hui"
+
+msgid "Active maintenance plans"
+msgstr "Plans d'entretien actifs"
+
+msgid "Last 12 months"
+msgstr "12 derniers mois"
+
+msgid "Quotes accepted"
+msgstr "Devis acceptés"
+
+msgid "Revenue"
+msgstr "Chiffre d'affaires"
+
+msgid "Draft saved. The customer does not see changes until you send the quote."
+msgstr "Brouillon enregistré. Le client ne voit les modifications qu'une fois le devis envoyé."
+
+msgid "The quote has been sent to the customer."
+msgstr "Le devis a été envoyé au client."
+
+msgid "The quote is ready, but the customer has no valid email address. Copy the customer link below and send it yourself."
+msgstr "Le devis est prêt, mais le client n'a pas d'adresse e-mail valide. Copiez le lien client ci-dessous et envoyez-le vous-même."
+
+msgid "The quote is ready, but the email could not be sent. Copy the customer link below and send it yourself."
+msgstr "Le devis est prêt, mais l'e-mail n'a pas pu être envoyé. Copiez le lien client ci-dessous et envoyez-le vous-même."
+
+msgid "Nothing changed, so no new version was made. The customer has been reminded (at most once a day)."
+msgstr "Rien n'a changé, aucune nouvelle version n'a donc été créée. Le client a reçu un rappel (au maximum un par jour)."
+
+msgid "New customer link made. The old link no longer works."
+msgstr "Nouveau lien client créé. L'ancien lien ne fonctionne plus."
+
+msgid "Status"
+msgstr "Statut"
+
+msgid "All statuses"
+msgstr "Tous les statuts"
+
+msgid "Filter"
+msgstr "Filtrer"
+
+msgid "New quote for file"
+msgstr "Nouveau devis pour le dossier"
+
+msgid "New quote"
+msgstr "Nouveau devis"
+
+msgid "No quotes yet."
+msgstr "Pas encore de devis."
+
+msgid "Open a file and click \"New quote\", or choose a file above."
+msgstr "Ouvrez un dossier et cliquez sur « Nouveau devis », ou choisissez un dossier ci-dessus."
+
+msgid "Number"
+msgstr "Numéro"
+
+msgid "Customer"
+msgstr "Client"
+
+msgid "Subject"
+msgstr "Objet"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Valid until"
+msgstr "Valable jusqu'au"
+
+msgid "Updated"
+msgstr "Mis à jour"
+
+msgid "Quote not found."
+msgstr "Devis introuvable."
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Qty"
+msgstr "Qté"
+
+msgid "Unit"
+msgstr "Unité"
+
+msgid "Price excl. VAT"
+msgstr "Prix HT"
+
+msgid "VAT"
+msgstr "TVA"
+
+msgid "Total excl."
+msgstr "Total HT"
+
+msgid "Remove"
+msgstr "Supprimer"
+
+msgid "+ Line"
+msgstr "+ Ligne"
+
+msgid "+ From services…"
+msgstr "+ Depuis les services…"
+
+msgid "Package name"
+msgstr "Nom de la formule"
+
+msgid "Short description for the customer (optional)"
+msgstr "Brève description pour le client (facultatif)"
+
+msgid "Remove package"
+msgstr "Supprimer la formule"
+
+msgid "Option"
+msgstr "Formule"
+
+msgid "Quote"
+msgstr "Devis"
+
+msgid "Excl. VAT"
+msgstr "HT"
+
+msgid "Incl. VAT"
+msgstr "TTC"
+
+msgid "Optional extras (if all are ticked):"
+msgstr "Options au choix (si toutes sont cochées) :"
+
+msgid "excl. VAT"
+msgstr "HT"
+
+msgid "incl. VAT"
+msgstr "TTC"
+
+msgid "Remove this package and its lines?"
+msgstr "Supprimer cette formule et ses lignes ?"
+
+msgid "Send this quote to the customer? The content is then fixed as a version."
+msgstr "Envoyer ce devis au client ? Le contenu est alors figé en tant que version."
+
+msgid "No lines yet."
+msgstr "Pas encore de lignes."
+
+msgid "File %s"
+msgstr "Dossier %s"
+
+msgid "version %d"
+msgstr "version %d"
+
+msgid "Version %1$d approved by %2$s on %3$s"
+msgstr "Version %1$d approuvée par %2$s le %3$s"
+
+msgid "%d extra"
+msgid_plural "%d extras"
+msgstr[0] "%d option"
+msgstr[1] "%d options"
+
+msgid "%s incl. VAT"
+msgstr "%s TTC"
+
+msgid "Plan appointment"
+msgstr "Planifier un rendez-vous"
+
+msgid "Signed PDF"
+msgstr "PDF signé"
+
+msgid "The customer declined version %1$d on %2$s."
+msgstr "Le client a refusé la version %1$d le %2$s."
+
+msgid "Reason: %s"
+msgstr "Motif : %s"
+
+msgid "This quote has expired: the customer can no longer approve it. Change the valid-until date and send it again."
+msgstr "Ce devis a expiré : le client ne peut plus l'approuver. Modifiez la date de validité et renvoyez-le."
+
+msgid "You changed the quote after sending version %1$d. The customer still sees version %1$d. Send it again to create version %2$d; the customer then has to approve again."
+msgstr "Vous avez modifié le devis après l'envoi de la version %1$d. Le client voit toujours la version %1$d. Renvoyez-le pour créer la version %2$d ; le client devra alors l'approuver à nouveau."
+
+msgid "Title"
+msgstr "Titre"
+
+msgid "Remind the customer after (days)"
+msgstr "Relancer le client après (jours)"
+
+msgid "Empty = the default of the automatic reminder. Only when the customer has not answered."
+msgstr "Vide = la valeur par défaut du rappel automatique. Uniquement si le client n'a pas encore répondu."
+
+msgid "Only used when \"Reminder for quotes without an answer\" is switched on in the settings."
+msgstr "Utilisé uniquement si « Rappel pour les devis sans réponse » est activé dans les réglages."
+
+msgid "Introduction for the customer (optional)"
+msgstr "Introduction pour le client (facultatif)"
+
+msgid "Lines"
+msgstr "Lignes"
+
+msgid "Always part of the quote. With packages, these lines are included in every package."
+msgstr "Toujours inclus dans le devis. Avec des formules, ces lignes font partie de chaque formule."
+
+msgid "Packages (optional)"
+msgstr "Formules (facultatif)"
+
+msgid "Let the customer choose one package, for example Basic, Comfort or Complete."
+msgstr "Laissez le client choisir une formule, par exemple Essentiel, Confort ou Complet."
+
+msgid "+ Package"
+msgstr "+ Formule"
+
+msgid "Optional extras"
+msgstr "Options au choix"
+
+msgid "The customer can tick these on top of the chosen package."
+msgstr "Le client peut les cocher en plus de la formule choisie."
+
+msgid "Totals"
+msgstr "Totaux"
+
+msgid "Internal note"
+msgstr "Note interne"
+
+msgid "Only for your team. Never shown to the customer, never in the PDF or in emails."
+msgstr "Uniquement pour votre équipe. Jamais visible par le client, ni dans le PDF ni dans les e-mails."
+
+msgid "Enable JavaScript to edit the lines of a quote."
+msgstr "Activez JavaScript pour modifier les lignes d'un devis."
+
+msgid "Save draft"
+msgstr "Enregistrer le brouillon"
+
+msgid "Save and send as version %d"
+msgstr "Enregistrer et envoyer comme version %d"
+
+msgid "Send again"
+msgstr "Renvoyer"
+
+msgid "Save and send to customer"
+msgstr "Enregistrer et envoyer au client"
+
+msgid "Preview PDF (saved draft)"
+msgstr "Aperçu PDF (brouillon enregistré)"
+
+msgid "Customer link"
+msgstr "Lien client"
+
+msgid "Open"
+msgstr "Ouvrir"
+
+msgid "Make a new link? The old link stops working."
+msgstr "Créer un nouveau lien ? L'ancien lien cessera de fonctionner."
+
+msgid "New link"
+msgstr "Nouveau lien"
+
+msgid "Versions"
+msgstr "Versions"
+
+msgid "Not sent yet. Sending fixes the content as version 1."
+msgstr "Pas encore envoyé. L'envoi fige le contenu en tant que version 1."
+
+msgid "Version %d"
+msgstr "Version %d"
+
+msgid "Replaced"
+msgstr "Remplacée"
+
+msgid "from %s"
+msgstr "à partir de %s"
+
+msgid "Version not found."
+msgstr "Version introuvable."
+
+msgid "Sent %1$s · valid until %2$s"
+msgstr "Envoyé le %1$s · valable jusqu'au %2$s"
+
+msgid "This is an older version. The customer now sees version %d."
+msgstr "Ceci est une version antérieure. Le client voit maintenant la version %d."
+
+msgid "Warning: the stored content does not match its fingerprint."
+msgstr "Attention : le contenu enregistré ne correspond pas à son empreinte."
+
+msgid "Approved by the customer"
+msgstr "Approuvé par le client"
+
+msgid "Declined by the customer"
+msgstr "Refusé par le client"
+
+msgid "When"
+msgstr "Quand"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Total incl. VAT"
+msgstr "Total TTC"
+
+msgid "Reason"
+msgstr "Motif"
+
+msgid "Device"
+msgstr "Appareil"
+
+msgid "Signature"
+msgstr "Signature"
+
+msgid "No quote yet."
+msgstr "Pas encore de devis."
+
+msgid "The lines could not be read. Nothing was changed. Reload the page and try again."
+msgstr "Les lignes n'ont pas pu être lues. Rien n'a été modifié. Rechargez la page et réessayez."
+
+msgid "You are not allowed to view this file."
+msgstr "Vous n'avez pas accès à ce fichier."
+
+msgid "sent on %s"
+msgstr "envoyé le %s"
+
+msgid "email not sent"
+msgstr "e-mail non envoyé"
+
+msgid "email being sent"
+msgstr "e-mail en cours d'envoi"
+
+msgid "not sent yet"
+msgstr "pas encore envoyé"
+
+msgid "Payment requests"
+msgstr "Demandes de paiement"
+
+msgid "The payment requests could not be checked. Nothing was changed. Please try again."
+msgstr "Les demandes de paiement n'ont pas pu être vérifiées. Rien n'a été modifié. Veuillez réessayer."
+
+msgid "Ask for an advance, a partial payment or the balance. The customer pays by bank transfer or online. A payment request is not an invoice."
+msgstr "Demandez un acompte, un paiement partiel ou le solde. Le client paie par virement ou en ligne. Une demande de paiement n'est pas une facture."
+
+msgid "Received so far: %s."
+msgstr "Reçu jusqu'à présent : %s."
+
+msgid "due %s"
+msgstr "au plus tard le %s"
+
+msgid "received %s"
+msgstr "%s reçu"
+
+msgid "still %s"
+msgstr "reste %s"
+
+msgid "reference %s"
+msgstr "communication %s"
+
+msgid "The start of an online payment was unclear. Check in Mollie whether the customer paid before you allow a new online payment."
+msgstr "Le démarrage d'un paiement en ligne n'est pas clair. Vérifiez dans Mollie si le client a payé avant d'autoriser un nouveau paiement en ligne."
+
+msgid "A reminder can be sent from tomorrow."
+msgstr "Un rappel peut être envoyé à partir de demain."
+
+msgid "Send a reminder"
+msgstr "Envoyer un rappel"
+
+msgid "Send to the customer"
+msgstr "Envoyer au client"
+
+msgid "Link for the customer"
+msgstr "Lien pour le client"
+
+msgid "Received another bank transfer anyway?"
+msgstr "Un autre virement reçu malgré tout ?"
+
+msgid "Register a bank transfer…"
+msgstr "Enregistrer un virement…"
+
+msgid "This request is already paid. Only register money that really came in on top of it: Flow then creates a task to refund the difference or deduct it."
+msgstr "Cette demande est déjà payée. N'enregistrez que l'argent réellement reçu en plus : Flow crée alors une tâche pour rembourser ou déduire la différence."
+
+msgid "This request is cancelled. Only register money that really came in: Flow then creates a task to refund it or agree what happens with it."
+msgstr "Cette demande est annulée. N'enregistrez que l'argent réellement reçu : Flow crée alors une tâche pour le rembourser ou convenir de ce qu'il en advient."
+
+msgid "Amount received"
+msgstr "Montant reçu"
+
+msgid "Reference of the bank transaction"
+msgstr "Référence de la transaction bancaire"
+
+msgid "Date received"
+msgstr "Date de réception"
+
+msgid "Register"
+msgstr "Enregistrer"
+
+msgid "Did you check in Mollie that the customer did not pay? Then the customer can start a new online payment."
+msgstr "Avez-vous vérifié dans Mollie que le client n'a pas payé ? Le client peut alors lancer un nouveau paiement en ligne."
+
+msgid "Allow online payment again"
+msgstr "Autoriser à nouveau le paiement en ligne"
+
+msgid "Cancel payment request %s? The customer can no longer pay it."
+msgstr "Annuler la demande de paiement %s ? Le client ne pourra plus la payer."
+
+msgid "Cancel request"
+msgstr "Annuler la demande"
+
+msgid "Enter your bank account (IBAN) in %s to ask for payments."
+msgstr "Saisissez votre compte bancaire (IBAN) dans %s pour demander des paiements."
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "Ask the owner to enter the bank account (IBAN) in the settings to ask for payments."
+msgstr "Demandez au propriétaire de saisir le compte bancaire (IBAN) dans les réglages pour demander des paiements."
+
+msgid "New payment request"
+msgstr "Nouvelle demande de paiement"
+
+msgid "For"
+msgstr "Pour"
+
+msgid "Amount incl. VAT"
+msgstr "Montant TTC"
+
+msgid "Pay by"
+msgstr "À payer avant le"
+
+msgid "Message for the customer (optional)"
+msgstr "Message pour le client (facultatif)"
+
+msgid "Send to the customer by email right away"
+msgstr "Envoyer immédiatement au client par e-mail"
+
+msgid "Create payment request"
+msgstr "Créer la demande de paiement"
+
+msgid "Get started"
+msgstr "Bien démarrer"
+
+msgid "First name"
+msgstr "Prénom"
+
+msgid "Last name"
+msgstr "Nom"
+
+msgid "Company"
+msgstr "Entreprise"
+
+msgid "VAT number"
+msgstr "Numéro de TVA"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Phone"
+msgstr "Téléphone"
+
+msgctxt "import column"
+msgid "Mobile"
+msgstr "Mobile"
+
+msgctxt "import column"
+msgid "Street"
+msgstr "Rue"
+
+msgid "House number"
+msgstr "Numéro"
+
+msgid "Box"
+msgstr "Boîte"
+
+msgid "Postcode"
+msgstr "Code postal"
+
+msgid "City"
+msgstr "Commune"
+
+msgid "Country"
+msgstr "Pays"
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Note"
+msgstr "Remarque"
+
+msgid "Labels"
+msgstr "Étiquettes"
+
+msgid "Boiler in the basement"
+msgstr "Chaudière à la cave"
+
+msgid "maintenance"
+msgstr "entretien"
+
+msgid "Your business name and the address for new requests"
+msgstr "Le nom de votre entreprise et l'adresse pour les nouvelles demandes"
+
+msgid "Your services, with price and duration"
+msgstr "Vos services, avec prix et durée"
+
+msgid "Your team and their working hours"
+msgstr "Votre équipe et ses heures de travail"
+
+msgid "Your existing customers (import a file)"
+msgstr "Vos clients existants (importer un fichier)"
+
+msgid "Your bank account for payment requests (IBAN)"
+msgstr "Votre compte bancaire pour les demandes de paiement (IBAN)"
+
+msgid "Phone or email for the Call and Email buttons on the customer page"
+msgstr "Téléphone ou e-mail pour les boutons Appeler et E-mail de la page client"
+
+msgid "The workspace on the phone for your team"
+msgstr "L'espace de travail sur le téléphone pour votre équipe"
+
+msgid "Import customers"
+msgstr "Importer des clients"
+
+msgid "This import is no longer available."
+msgstr "Cette importation n'existe plus."
+
+msgid "Back"
+msgstr "Retour"
+
+msgid "File read. Check which column holds what, then look at the preview."
+msgstr "Fichier lu. Vérifiez quelle colonne contient quoi, puis regardez l'aperçu."
+
+msgid "Preview ready. Nothing has been saved yet."
+msgstr "Aperçu prêt. Rien n'a encore été enregistré."
+
+msgid "Import finished."
+msgstr "Importation terminée."
+
+msgid "Import cancelled. The contents of the file have been deleted."
+msgstr "Importation annulée. Le contenu du fichier a été supprimé."
+
+msgid "Import undone."
+msgstr "Importation retirée : les clients ajoutés ont été supprimés."
+
+msgid "What is ready"
+msgstr "Ce qui est prêt"
+
+msgid "Everything is ready. You can change each part later."
+msgstr "Tout est prêt. Vous pourrez modifier chaque partie plus tard."
+
+msgid "%1$d of %2$d ready. Do the rest in any order."
+msgstr "%1$d sur %2$d prêts. Faites le reste dans l'ordre que vous voulez."
+
+msgid "ready"
+msgstr "prêt"
+
+msgid "still to do"
+msgstr "reste à faire"
+
+msgid "From a CSV or Excel file (.xlsx), for example an export from your old program or your own list. The first row holds the column names. You link the columns yourself and see a preview before anything is saved."
+msgstr "À partir d'un fichier CSV ou Excel (.xlsx), par exemple un export de votre ancien logiciel ou votre propre liste. La première ligne contient les noms des colonnes. Vous associez vous-même les colonnes et voyez un aperçu avant tout enregistrement."
+
+msgid "Nothing is overwritten: a customer who is already in Flow (same email or phone, or same name and postcode) stays as it is. You can undo an import as long as the new customers have not been used."
+msgstr "Rien n'est écrasé : un client déjà présent dans Flow (même e-mail ou téléphone, ou même nom et code postal) reste tel quel. Vous pouvez annuler une importation tant que les nouveaux clients n'ont pas été utilisés."
+
+msgid "File (CSV or .xlsx, at most 5 MB and 5000 customers)"
+msgstr "Fichier (CSV ou .xlsx, 5 Mo et 5000 clients au maximum)"
+
+msgid "Read the file"
+msgstr "Lire le fichier"
+
+msgid "Download an example file (CSV)"
+msgstr "Télécharger un fichier d'exemple (CSV)"
+
+msgid "Earlier imports"
+msgstr "Importations précédentes"
+
+msgctxt "uploaded import file"
+msgid "File"
+msgstr "Fichier"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "New customers"
+msgstr "Nouveaux clients"
+
+msgid "Link columns"
+msgstr "Associer les colonnes"
+
+msgid "Preview"
+msgstr "Aperçu"
+
+msgid "Busy"
+msgstr "En cours"
+
+msgid "Imported"
+msgstr "Importée"
+
+msgid "Undone"
+msgstr "Retirée"
+
+msgid "Cancelled"
+msgstr "Abandonnée"
+
+msgid "Back to Get started"
+msgstr "Retour à Bien démarrer"
+
+msgid "This import was stopped. The contents of the file have been deleted. Choose the file again to start over."
+msgstr "Cette importation a été arrêtée. Le contenu du fichier a été supprimé. Choisissez à nouveau le fichier pour recommencer."
+
+msgid "Import %s"
+msgstr "Importation %s"
+
+msgid "1. Which column holds what?"
+msgstr "1. Quelle colonne contient quoi ?"
+
+msgid "%d customer row found. Flow guessed the columns from their names; check them and change what is wrong."
+msgid_plural "%d customer rows found. Flow guessed the columns from their names; check them and change what is wrong."
+msgstr[0] "%d ligne client trouvée. Flow a deviné les colonnes d'après leur nom ; vérifiez-les et corrigez ce qui ne va pas."
+msgstr[1] "%d lignes client trouvées. Flow a deviné les colonnes d'après leur nom ; vérifiez-les et corrigez ce qui ne va pas."
+
+msgid "Column in your file"
+msgstr "Colonne de votre fichier"
+
+msgid "Examples"
+msgstr "Exemples"
+
+msgid "Put in Flow as"
+msgstr "Dans Flow comme"
+
+msgid "Column %d"
+msgstr "Colonne %d"
+
+msgid "Field for column %s"
+msgstr "Champ pour la colonne %s"
+
+msgid "– do not import –"
+msgstr "– ne pas importer –"
+
+msgid "Label for all new customers (optional; handy to find them later)"
+msgstr "Étiquette pour tous les nouveaux clients (facultatif ; pratique pour les retrouver plus tard)"
+
+msgid "Also add possible duplicates (same name and postcode as an existing customer, but a different or no email and phone)"
+msgstr "Ajouter aussi les doublons possibles (même nom et code postal qu'un client existant, mais un autre e-mail et téléphone ou aucun)"
+
+msgid "Update the preview"
+msgstr "Mettre à jour l'aperçu"
+
+msgid "Show the preview"
+msgstr "Afficher l'aperçu"
+
+msgid "Cancel this import"
+msgstr "Annuler cette importation"
+
+msgid "same email"
+msgstr "même e-mail"
+
+msgid "same phone"
+msgstr "même téléphone"
+
+msgid "2. Preview"
+msgstr "2. Aperçu"
+
+msgid "Showing %1$d of %2$d rows: all rows that will not be added and the first new customers."
+msgstr "%1$d lignes affichées sur %2$d : toutes les lignes qui ne seront pas ajoutées et les premiers nouveaux clients."
+
+msgid "Row"
+msgstr "Ligne"
+
+msgid "What happens"
+msgstr "Ce qui se passe"
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Possible duplicate: added anyway"
+msgstr "Doublon possible : ajouté quand même"
+
+msgid "existing customer"
+msgstr "client existant"
+
+msgid "see row %d"
+msgstr "voir ligne %d"
+
+msgid "Email not valid: kept in the note"
+msgstr "E-mail non valide : conservé dans la remarque"
+
+msgid "Phone too short: kept in the note"
+msgstr "Téléphone trop court : conservé dans la remarque"
+
+msgid "Existing customers are not changed. No emails are sent."
+msgstr "Les clients existants ne sont pas modifiés. Aucun e-mail n'est envoyé."
+
+msgid "Import %d customer"
+msgid_plural "Import %d customers"
+msgstr[0] "Importer %d client"
+msgstr[1] "Importer %d clients"
+
+msgid "There is nothing new to import in this file."
+msgstr "Ce fichier ne contient rien de nouveau à importer."
+
+msgid "Importing…"
+msgstr "Importation en cours…"
+
+msgid "%1$d of %2$d rows done."
+msgstr "%1$d lignes sur %2$d traitées."
+
+msgid "Continue importing"
+msgstr "Poursuivre l'importation"
+
+msgid "New customer added"
+msgstr "Nouveau client ajouté"
+
+msgid "Already a customer: not changed"
+msgstr "Déjà client : non modifié"
+
+msgid "Possible duplicate: not added"
+msgstr "Doublon possible : non ajouté"
+
+msgid "Twice in the file: only the first row counts"
+msgstr "Deux fois dans le fichier : seule la première ligne compte"
+
+msgid "No name or company: skipped"
+msgstr "Pas de nom ni d'entreprise : ignoré"
+
+msgid "Added, then removed again (undone)"
+msgstr "Ajouté, puis supprimé (importation retirée)"
+
+msgid "Result"
+msgstr "Résultat"
+
+msgid "Undone on %s."
+msgstr "Retirée le %s."
+
+msgid "Imported on %s."
+msgstr "Importée le %s."
+
+msgid "%d new customer was kept because it is already in use (file, maintenance, service card, note) or was changed."
+msgid_plural "%d new customers were kept because they are already in use (file, maintenance, service card, note) or were changed."
+msgstr[0] "%d nouveau client a été conservé parce qu'il est déjà utilisé (dossier, entretien, carte de service, remarque) ou a été modifié."
+msgstr[1] "%d nouveaux clients ont été conservés parce qu'ils sont déjà utilisés (dossier, entretien, carte de service, remarque) ou ont été modifiés."
+
+msgid "You find the new customers under Customers, and Flow recognises them when they ask for a quote or book online."
+msgstr "Vous trouverez les nouveaux clients sous Clients, et Flow les reconnaît lorsqu'ils demandent un devis ou réservent en ligne."
+
+msgid "Show the customers"
+msgstr "Afficher les clients"
+
+msgid "What happened"
+msgstr "Ce qui s'est passé"
+
+msgid "Remove the customers this import added? Customers that are already in use are kept. Existing customers were never changed."
+msgstr "Supprimer les clients ajoutés par cette importation ? Les clients déjà utilisés sont conservés. Les clients existants n'ont jamais été modifiés."
+
+msgid "Try to remove the kept customers again"
+msgstr "Réessayer de supprimer les clients conservés"
+
+msgid "Undo this import"
+msgstr "Retirer cette importation"
+
+msgid "The columns were changed in the meantime. Check the preview again."
+msgstr "Les colonnes ont été modifiées entre-temps. Vérifiez à nouveau l'aperçu."
+
+msgid "Customer page and maintenance"
+msgstr "Espace client et entretien"
+
+msgid "Customer page"
+msgstr "Espace client"
+
+msgid "One secret link where the customer finds the quotes, work orders with PDF, payment requests, appointments and the next maintenance of this file. No personal details, internal notes or costs."
+msgstr "Un lien secret où le client trouve les devis, les bons d'intervention avec PDF, les demandes de paiement, les rendez-vous et le prochain entretien de ce dossier. Sans données personnelles, notes internes ni prix de revient."
+
+msgid "Make a new link? The old link stops working right away."
+msgstr "Créer un nouveau lien ? L'ancien lien cesse aussitôt de fonctionner."
+
+msgid "Switch off the customer page? The link stops working until you make a new one."
+msgstr "Désactiver l'espace client ? Le lien ne fonctionne plus jusqu'à ce que vous en créiez un nouveau."
+
+msgid "Switch off"
+msgstr "Désactiver"
+
+msgid "Send the link to the customer by email right away"
+msgstr "Envoyer immédiatement le lien au client par e-mail"
+
+msgid "Make a link for the customer"
+msgstr "Créer un lien pour le client"
+
+msgid "QR service cards"
+msgstr "Cartes de service QR"
+
+msgid "A card or sticker for this address or a device. A scan opens the service page. There, anyone who scans can ask for maintenance or a repair with the address filled in, or have the link to the customer page emailed. It only goes to the email address in the file. The service page shows no personal details, documents or prices."
+msgstr "Une carte ou un autocollant pour cette adresse ou un appareil. Un scan ouvre la page de service : on peut y demander un entretien ou une réparation avec l'adresse déjà remplie, ou se faire envoyer le lien de l'espace client par e-mail. Il part uniquement à l'adresse e-mail du dossier. La page de service n'affiche ni données personnelles, ni documents, ni prix."
+
+msgid "This file has no address. A service card belongs to an address."
+msgstr "Ce dossier n'a pas d'adresse. Une carte de service est liée à une adresse."
+
+msgid "Service card"
+msgstr "Carte de service"
+
+msgid "Print cards (PDF)"
+msgstr "Imprimer les cartes (PDF)"
+
+msgid "Open the service page"
+msgstr "Ouvrir la page de service"
+
+msgid "Switch off this card? Its QR code stops working (for example when the device was replaced)."
+msgstr "Désactiver cette carte ? Son code QR ne fonctionnera plus (par exemple si l'appareil a été remplacé)."
+
+msgid "New service card"
+msgstr "Nouvelle carte de service"
+
+msgid "Device or place (optional, shown on the card)"
+msgstr "Appareil ou emplacement (facultatif, figure sur la carte)"
+
+msgid "Boiler in the attic"
+msgstr "Chaudière au grenier"
+
+msgid "Make service card"
+msgstr "Créer la carte de service"
+
+msgid "The maintenance plans could not be checked. Please try again."
+msgstr "Les plans d'entretien n'ont pas pu être vérifiés. Veuillez réessayer."
+
+msgid "No maintenance plans yet. Set \"Maintenance every … months\" on a service. As soon as you complete a work order with that service, Flow starts a plan by itself."
+msgstr "Pas encore de plan d'entretien. Indiquez « Entretien tous les … mois » sur un service. Dès que vous terminez un bon d'intervention avec ce service, Flow démarre automatiquement un plan."
+
+msgid "every %d month"
+msgid_plural "every %d months"
+msgstr[0] "tous les %d mois"
+msgstr[1] "tous les %d mois"
+
+msgid "last done %s"
+msgstr "dernier entretien le %s"
+
+msgid "next by %s"
+msgstr "prochain entretien au plus tard le %s"
+
+msgid "appointment on %s"
+msgstr "rendez-vous le %s"
+
+msgid "appointment made"
+msgstr "rendez-vous pris"
+
+msgid "Planning link for the customer"
+msgstr "Lien de planification pour le client"
+
+msgid "Link an appointment…"
+msgstr "Lier un rendez-vous…"
+
+msgid "Did you plan the maintenance yourself? Link that appointment, so Flow no longer reminds you or sends the customer a planning link."
+msgstr "Vous avez planifié l'entretien vous-même ? Liez ce rendez-vous : Flow ne vous le rappellera plus et le client ne recevra pas de lien de planification."
+
+msgid "Appointment"
+msgstr "Rendez-vous"
+
+msgid "Link"
+msgstr "Lier"
+
+msgid "Unlink this appointment from the maintenance plan? The appointment itself stays."
+msgstr "Délier ce rendez-vous du plan d'entretien ? Le rendez-vous lui-même est conservé."
+
+msgid "Unlink appointment"
+msgstr "Délier le rendez-vous"
+
+msgid "Change the date…"
+msgstr "Modifier la date…"
+
+msgid "Next maintenance by"
+msgstr "Prochain entretien au plus tard le"
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "Stop this maintenance plan? Flow no longer reminds you or the customer."
+msgstr "Arrêter ce plan d'entretien ? Flow ne vous le rappellera plus, ni au client."
+
+msgid "Stop"
+msgstr "Arrêter"
+
+msgid "Start again"
+msgstr "Redémarrer"
+
+msgid "Work orders"
+msgstr "Bons d'intervention"
+
+msgid "Please sign in the box."
+msgstr "Veuillez signer dans le cadre."
+
+msgid "Type your full name."
+msgstr "Saisissez votre nom complet."
+
+msgid "One moment…"
+msgstr "Un instant…"
+
+msgid "running for %s"
+msgstr "en cours depuis %s"
+
+msgid "Saved."
+msgstr "Enregistré."
+
+msgid "Added."
+msgstr "Ajouté."
+
+msgid "Removed."
+msgstr "Supprimé."
+
+msgid "The clock is running. Stop it when you finish; the time is added automatically."
+msgstr "Le chronomètre tourne. Arrêtez-le quand vous avez terminé ; le temps est ajouté automatiquement."
+
+msgid "Clock stopped. The time has been added under Hours."
+msgstr "Chronomètre arrêté. Le temps figure maintenant sous Heures."
+
+msgid "Photos added."
+msgstr "Photos ajoutées."
+
+msgid "The customer approved the extra work."
+msgstr "Le client a approuvé les travaux supplémentaires."
+
+msgid "The customer declined the extra work. Do not carry it out."
+msgstr "Le client a refusé les travaux supplémentaires. Ne les effectuez pas."
+
+msgid "The customer received an email to approve the extra work. You will see the decision here."
+msgstr "Le client a reçu un e-mail pour approuver les travaux supplémentaires. Vous verrez sa décision ici."
+
+msgid "The customer has no valid email address. Send the link below yourself (for example by text message)."
+msgstr "Le client n'a pas d'adresse e-mail valide. Envoyez vous-même le lien ci-dessous (par exemple par SMS)."
+
+msgid "Work order completed. The customer received the work order by email."
+msgstr "Bon d'intervention terminé. Le client a reçu le bon d'intervention par e-mail."
+
+msgid "Work order completed. The customer has no valid email address, so no email was sent."
+msgstr "Bon d'intervention terminé. Le client n'a pas d'adresse e-mail valide, aucun e-mail n'a donc été envoyé."
+
+msgid "Work order completed, but the email to the customer could not be sent. The PDF is in the file; send it to the customer yourself."
+msgstr "Bon d'intervention terminé, mais l'e-mail au client n'a pas pu être envoyé. Le PDF se trouve dans le dossier ; envoyez-le vous-même au client."
+
+msgid "Work order reopened. Completing it again makes a new version; the previous one is kept."
+msgstr "Bon d'intervention rouvert. Le terminer à nouveau crée une nouvelle version ; la précédente est conservée."
+
+msgid "Work order cancelled."
+msgstr "Bon d'intervention annulé."
+
+msgid "Line changed."
+msgstr "Ligne modifiée."
+
+msgid "The photo is shown in the PDF for the customer."
+msgstr "La photo figure dans le PDF pour le client."
+
+msgid "The photo is no longer shown in the PDF. It stays in the file."
+msgstr "La photo ne figure plus dans le PDF. Elle reste dans le dossier."
+
+msgid "You are not allowed to view this work order."
+msgstr "Vous n'avez pas accès à ce bon d'intervention."
+
+msgctxt "status"
+msgid "Open"
+msgstr "Ouvert"
+
+msgid "Completed"
+msgstr "Terminé"
+
+msgid "All"
+msgstr "Tous"
+
+msgid "My work orders"
+msgstr "Mes bons d'intervention"
+
+msgid "No work orders here."
+msgstr "Aucun bon d'intervention ici."
+
+msgid "Open a work order from an appointment in the schedule, or from a file with an approved quote."
+msgstr "Ouvrez un bon d'intervention depuis un rendez-vous du planning, ou depuis un dossier avec un devis approuvé."
+
+msgid "Clear"
+msgstr "Effacer"
+
+msgid "Let the customer sign with a finger in the box."
+msgstr "Faites signer le client du doigt dans le cadre."
+
+msgid "File"
+msgstr "Dossier"
+
+msgid "Carried out by"
+msgstr "Réalisé par"
+
+msgid "Work"
+msgstr "Travaux"
+
+msgid "No work lines from a quote or appointment."
+msgstr "Aucune ligne de travaux issue d'un devis ou d'un rendez-vous."
+
+msgid "Mark as not done"
+msgstr "Marquer comme non fait"
+
+msgid "Mark as done"
+msgstr "Marquer comme fait"
+
+msgid "done on work order %s"
+msgstr "fait sur le bon d'intervention %s"
+
+msgid "Add work"
+msgstr "Ajouter des travaux"
+
+msgid "Add"
+msgstr "Ajouter"
+
+msgid "Hours"
+msgstr "Heures"
+
+msgid "Clock running"
+msgstr "Chronomètre en cours"
+
+msgid "Stop clock"
+msgstr "Arrêter le chronomètre"
+
+msgid "Start clock"
+msgstr "Démarrer le chronomètre"
+
+msgid "Add hours by hand"
+msgstr "Ajouter des heures manuellement"
+
+msgid "Time worked (hours:minutes)"
+msgstr "Temps travaillé (heures:minutes)"
+
+msgid "Who"
+msgstr "Qui"
+
+msgid "Myself (%s)"
+msgstr "Moi-même (%s)"
+
+msgid "Materials"
+msgstr "Matériel"
+
+msgid "Add material"
+msgstr "Ajouter du matériel"
+
+msgid "From the list (optional)"
+msgstr "Depuis la liste (facultatif)"
+
+msgid "Extra work"
+msgstr "Travaux supplémentaires"
+
+msgid "Work that is not in the quote needs the customer's approval before you do it."
+msgstr "Les travaux qui ne figurent pas dans le devis nécessitent l'accord du client avant d'être effectués."
+
+msgid "Waiting for approval: %s incl. VAT"
+msgstr "En attente d'accord : %s TTC"
+
+msgid "Name of the customer"
+msgstr "Nom du client"
+
+msgid "Customer approves the extra work"
+msgstr "Le client approuve les travaux supplémentaires"
+
+msgid "Customer declines"
+msgstr "Le client refuse"
+
+msgid "Record that the customer declines this extra work?"
+msgstr "Enregistrer que le client refuse ces travaux supplémentaires ?"
+
+msgid "Customer not here: send link"
+msgstr "Client absent : envoyer le lien"
+
+msgid "Add extra work"
+msgstr "Ajouter des travaux supplémentaires"
+
+msgid "Photos"
+msgstr "Photos"
+
+msgid "In PDF ✓"
+msgstr "Dans le PDF ✓"
+
+msgid "Not in PDF"
+msgstr "Pas dans le PDF"
+
+msgid "Take or choose photos"
+msgstr "Prendre ou choisir des photos"
+
+msgid "Also show in the PDF for the customer"
+msgstr "Afficher aussi dans le PDF pour le client"
+
+msgid "Upload"
+msgstr "Téléverser"
+
+msgid "Findings"
+msgstr "Constatations"
+
+msgid "Description of the job"
+msgstr "Description de l'intervention"
+
+msgid "What did you find and do?"
+msgstr "Qu'avez-vous constaté et fait ?"
+
+msgid "Follow-up advice for the customer"
+msgstr "Conseils de suivi pour le client"
+
+msgid "Tip: tap the microphone on your keyboard to dictate instead of typing."
+msgstr "Astuce : touchez le micro de votre clavier pour dicter au lieu de taper."
+
+msgid "Total"
+msgstr "Total"
+
+msgid "Total excl. VAT"
+msgstr "Total HT"
+
+msgid "VAT %1$s%% on %2$s"
+msgstr "TVA %1$s%% sur %2$s"
+
+msgid "Cost price (internal)"
+msgstr "Prix de revient (interne)"
+
+msgid "Counts: work that is ticked off, hours, materials and approved extra work."
+msgstr "Sont comptés : les travaux cochés, les heures, le matériel et les travaux supplémentaires approuvés."
+
+msgid "Preview the work order (PDF)"
+msgstr "Aperçu du bon d'intervention (PDF)"
+
+msgid "Finish"
+msgstr "Terminer"
+
+msgid "There is still extra work waiting for the customer. Let the customer decide first, or remove those lines."
+msgstr "Des travaux supplémentaires attendent encore la décision du client. Laissez d'abord le client décider, ou supprimez ces lignes."
+
+msgid "The customer signs for the work carried out. After completing, the work order can no longer be changed and the customer receives it by email."
+msgstr "Le client signe pour les travaux effectués. Une fois terminé, le bon d'intervention ne peut plus être modifié et le client le reçoit par e-mail."
+
+msgid "The customer is not present (complete without signature)"
+msgstr "Le client n'est pas présent (terminer sans signature)"
+
+msgid "Complete the work order? It can no longer be changed afterwards."
+msgstr "Terminer le bon d'intervention ? Il ne pourra plus être modifié ensuite."
+
+msgid "Complete work order"
+msgstr "Terminer le bon d'intervention"
+
+msgid "Cancel work order"
+msgstr "Annuler le bon d'intervention"
+
+msgid "Cancel this work order? Everything stays saved."
+msgstr "Annuler ce bon d'intervention ? Tout reste enregistré."
+
+msgid "Completed on %s"
+msgstr "Terminé le %s"
+
+msgid "Work order version %d (PDF)"
+msgstr "Bon d'intervention version %d (PDF)"
+
+msgid "signed by the customer"
+msgstr "signé par le client"
+
+msgid "without signature"
+msgstr "sans signature"
+
+msgid "Reopen"
+msgstr "Rouvrir"
+
+msgid "Reopen this work order? Completing it again makes a new version."
+msgstr "Rouvrir ce bon d'intervention ? Le terminer à nouveau crée une nouvelle version."
+
+msgid "Default"
+msgstr "Par défaut"
+
+msgid "Cost price per unit (internal)"
+msgstr "Prix de revient par unité (interne)"
+
+msgid "Change"
+msgstr "Modifier"
+
+msgid "Hourly rate excl. VAT"
+msgstr "Taux horaire HT"
+
+msgid "This line comes from the approved quote. A changed price counts for this work order and the invoice; the quote itself stays as the customer signed it."
+msgstr "Cette ligne provient du devis approuvé. Un prix modifié s'applique à ce bon d'intervention et à la facture ; le devis lui-même reste tel que le client l'a signé."
+
+msgid "The customer has not decided yet. After a change, the customer approves the new proposal."
+msgstr "Le client n'a pas encore décidé. Après une modification, le client approuve la nouvelle proposition."
+
+msgid "cost %s"
+msgstr "coût %s"
+
+msgid "Remove this line?"
+msgstr "Supprimer cette ligne ?"
+
+msgid "No work order yet. Open one from the appointment in the schedule."
+msgstr "Pas encore de bon d'intervention. Ouvrez-en un depuis le rendez-vous dans le planning."
+
+msgid "New work order"
+msgstr "Nouveau bon d'intervention"
+
+msgid "Work order"
+msgstr "Bon d'intervention"
+
+msgid "Open work order"
+msgstr "Ouvrir le bon d'intervention"
+
+msgid "Zeplanix Flow"
+msgstr "Zeplanix Flow"
+
+msgid "Files"
+msgstr "Dossiers"
+
+msgid "Name, phone, address or number"
+msgstr "Nom, téléphone, adresse ou numéro"
+
+msgid "Search files"
+msgstr "Rechercher des dossiers"
+
+msgid "Stage"
+msgstr "Étape"
+
+msgid "All stages"
+msgstr "Toutes les étapes"
+
+msgid "Search"
+msgstr "Rechercher"
+
+msgid "No files found."
+msgstr "Aucun dossier trouvé."
+
+msgid "No requests yet."
+msgstr "Pas encore de demandes."
+
+msgid "Place the request form on a page with the shortcode %s. Every request becomes a file here."
+msgstr "Placez le formulaire de demande sur une page avec le shortcode %s. Chaque demande devient ici un dossier."
+
+msgid "Possible duplicate"
+msgstr "Doublon possible"
+
+msgid "File not found."
+msgstr "Dossier introuvable."
+
+msgid "All files"
+msgstr "Tous les dossiers"
+
+msgid "This customer sent another request recently. Check whether it is the same question:"
+msgstr "Ce client a récemment envoyé une autre demande. Vérifiez s'il s'agit de la même question :"
+
+msgid "Open the customer card"
+msgstr "Ouvrir la fiche client"
+
+msgid "Request"
+msgstr "Demande"
+
+msgid "Messages"
+msgstr "Messages"
+
+msgid "No messages yet."
+msgstr "Pas encore de messages."
+
+msgid "History"
+msgstr "Historique"
+
+msgid "File created from the website form"
+msgstr "Dossier créé via le formulaire du site"
+
+msgid "Customer entered details that differ from the known details"
+msgstr "Le client a saisi des coordonnées différentes de celles connues"
+
+msgid "Appointment booked online"
+msgstr "Rendez-vous réservé en ligne"
+
+msgid "Appointment moved"
+msgstr "Rendez-vous déplacé"
+
+msgid "Appointment cancelled"
+msgstr "Rendez-vous annulé"
+
+msgid "Customer arrived"
+msgstr "Client arrivé"
+
+msgid "Customer asked to choose a new time"
+msgstr "Client invité à choisir un nouveau créneau"
+
+msgid "Appointment done"
+msgstr "Rendez-vous terminé"
+
+msgid "Customer did not show up"
+msgstr "Client absent"
+
+msgid "Payment arrived after the time was released"
+msgstr "Paiement reçu après la libération du créneau"
+
+msgid "Payment started"
+msgstr "Paiement lancé"
+
+msgid "Payment received"
+msgstr "Paiement reçu"
+
+msgid "Payment failed"
+msgstr "Paiement échoué"
+
+msgid "Payment stopped by the customer"
+msgstr "Paiement interrompu par le client"
+
+msgid "Payment expired"
+msgstr "Paiement expiré"
+
+msgid "Payment refunded"
+msgstr "Paiement remboursé"
+
+msgid "Refund failed: check Mollie"
+msgstr "Échec du remboursement : vérifiez Mollie"
+
+msgid "Payment with a different amount: check Mollie"
+msgstr "Paiement d'un montant différent : vérifiez Mollie"
+
+msgid "Quote created"
+msgstr "Devis créé"
+
+msgid "Quote changed"
+msgstr "Devis modifié"
+
+msgid "Quote sent to the customer"
+msgstr "Devis envoyé au client"
+
+msgid "Quote approved and signed by the customer"
+msgstr "Devis approuvé et signé par le client"
+
+msgid "Quote declined by the customer"
+msgstr "Devis refusé par le client"
+
+msgid "New customer link for the quote"
+msgstr "Nouveau lien client pour le devis"
+
+msgid "Appointment planned from the quote"
+msgstr "Rendez-vous planifié depuis le devis"
+
+msgid "PDF could not be made"
+msgstr "Le PDF n'a pas pu être créé"
+
+msgid "Work order created"
+msgstr "Bon d'intervention créé"
+
+msgid "Work started"
+msgstr "Travaux commencés"
+
+msgid "Line added to the work order"
+msgstr "Ligne ajoutée au bon d'intervention"
+
+msgid "Line removed from the work order"
+msgstr "Ligne supprimée du bon d'intervention"
+
+msgid "Line on the work order changed"
+msgstr "Ligne du bon d'intervention modifiée"
+
+msgid "Photo shown in the work order PDF"
+msgstr "Photo ajoutée au PDF du bon d'intervention"
+
+msgid "Photo removed from the work order PDF"
+msgstr "Photo retirée du PDF du bon d'intervention"
+
+msgid "Time recorded with the clock"
+msgstr "Temps enregistré avec le chronomètre"
+
+msgid "Photos added to the work order"
+msgstr "Photos ajoutées au bon d'intervention"
+
+msgid "Work order assigned"
+msgstr "Bon d'intervention attribué"
+
+msgid "Extra work sent to the customer for approval"
+msgstr "Travaux supplémentaires envoyés au client pour approbation"
+
+msgid "Extra work approved by the customer"
+msgstr "Travaux supplémentaires approuvés par le client"
+
+msgid "Extra work declined by the customer"
+msgstr "Travaux supplémentaires refusés par le client"
+
+msgid "Work order completed"
+msgstr "Bon d'intervention terminé"
+
+msgid "Work order reopened"
+msgstr "Bon d'intervention rouvert"
+
+msgid "Work order cancelled"
+msgstr "Bon d'intervention annulé"
+
+msgid "File closed"
+msgstr "Dossier clôturé"
+
+msgid "File reopened"
+msgstr "Dossier rouvert"
+
+msgid "Task added"
+msgstr "Tâche ajoutée"
+
+msgid "Task handled"
+msgstr "Tâche traitée"
+
+msgid "Task ignored, with a reason"
+msgstr "Tâche ignorée, avec un motif"
+
+msgid "Task postponed"
+msgstr "Tâche reportée"
+
+msgid "Task put back"
+msgstr "Tâche remise"
+
+msgid "Automatic message sent"
+msgstr "Message automatique envoyé"
+
+msgid "Automatic message could not be sent"
+msgstr "Le message automatique n'a pas pu être envoyé"
+
+msgid "Invoice or credit note registered"
+msgstr "Facture ou note de crédit enregistrée"
+
+msgid "Invoice registration removed"
+msgstr "Enregistrement de facture supprimé"
+
+msgid "Invoicing postponed"
+msgstr "Facturation reportée"
+
+msgid "Marked as not invoiced, on purpose"
+msgstr "Volontairement non facturé"
+
+msgid "Invoicing resumed"
+msgstr "Facturation reprise"
+
+msgid "Payment request created"
+msgstr "Demande de paiement créée"
+
+msgid "Payment request sent to the customer"
+msgstr "Demande de paiement envoyée au client"
+
+msgid "Reminder for the payment request sent"
+msgstr "Rappel de la demande de paiement envoyé"
+
+msgid "Payment request could not be sent"
+msgstr "La demande de paiement n'a pas pu être envoyée"
+
+msgid "Payment request cancelled"
+msgstr "Demande de paiement annulée"
+
+msgid "Bank transfer registered"
+msgstr "Virement enregistré"
+
+msgid "Payment request paid"
+msgstr "Demande de paiement payée"
+
+msgid "Start of an online payment was unclear: check Mollie"
+msgstr "Démarrage d'un paiement en ligne incertain : vérifiez Mollie"
+
+msgid "Online payment allowed again"
+msgstr "Paiement en ligne autorisé à nouveau"
+
+msgid "Link for the customer page made"
+msgstr "Lien de l'espace client créé"
+
+msgid "New link for the customer page (the old one no longer works)"
+msgstr "Nouveau lien pour l'espace client (l'ancien ne fonctionne plus)"
+
+msgid "Customer page switched off"
+msgstr "Espace client désactivé"
+
+msgid "Link to the customer page emailed"
+msgstr "Lien vers l'espace client envoyé par e-mail"
+
+msgid "QR service card made"
+msgstr "Carte de service QR créée"
+
+msgid "QR service card switched off"
+msgstr "Carte de service QR désactivée"
+
+msgid "Customer page asked via a service card"
+msgstr "Espace client demandé via une carte de service"
+
+msgid "Maintenance plan updated after a completed work order"
+msgstr "Plan d'entretien mis à jour après un bon d'intervention terminé"
+
+msgid "Date of the next maintenance changed"
+msgstr "Date du prochain entretien modifiée"
+
+msgid "Maintenance plan stopped"
+msgstr "Plan d'entretien arrêté"
+
+msgid "Maintenance plan started again"
+msgstr "Plan d'entretien redémarré"
+
+msgid "Appointment linked to the maintenance plan"
+msgstr "Rendez-vous lié au plan d'entretien"
+
+msgid "Appointment unlinked from the maintenance plan"
+msgstr "Rendez-vous délié du plan d'entretien"
+
+msgid "User"
+msgstr "Utilisateur"
+
+msgid "System"
+msgstr "Système"
+
+msgid "sent"
+msgstr "envoyé"
+
+msgid "not sent"
+msgstr "non envoyé"
+
+msgid "sending"
+msgstr "en cours d'envoi"
+
+msgid "scheduled"
+msgstr "planifié"
+
+msgid "Invoicing"
+msgstr "Facturation"
+
+msgid "your accounting software"
+msgstr "votre logiciel de comptabilité"
+
+msgid "Flow does not number invoices itself. Make the invoice in %s, then register its number here. Flow then knows what is invoiced and warns you about forgotten invoices."
+msgstr "Flow ne numérote pas lui-même les factures. Établissez la facture dans %s, puis enregistrez son numéro ici. Flow sait ainsi ce qui est facturé et vous avertit des factures oubliées."
+
+msgid "To invoice"
+msgstr "À facturer"
+
+msgid "Postponed or not invoiced"
+msgstr "Reporté ou non facturé"
+
+msgid "Invoiced"
+msgstr "Facturé"
+
+msgid "Nothing here."
+msgstr "Rien ici."
+
+msgid "Select all"
+msgstr "Tout sélectionner"
+
+msgid "Work done"
+msgstr "Réalisé"
+
+msgid "Still to invoice"
+msgstr "Reste à facturer"
+
+msgid "until %s"
+msgstr "jusqu'au %s"
+
+msgid "Download invoice proposal (CSV)"
+msgstr "Télécharger la proposition de facture (CSV)"
+
+msgid "One line per completed item, with quantity, unit price and VAT rate, to copy into your accounting software."
+msgstr "Une ligne par élément réalisé, avec quantité, prix unitaire et taux de TVA, à reprendre dans votre logiciel de comptabilité."
+
+msgid "Work done (incl. VAT)"
+msgstr "Réalisé (TTC)"
+
+msgid "Payments received"
+msgstr "Paiements reçus"
+
+msgid "deduct on the invoice"
+msgstr "à déduire sur la facture"
+
+msgid "Registered"
+msgstr "Enregistré"
+
+msgid "Credit note"
+msgstr "Note de crédit"
+
+msgid "Invoice"
+msgstr "Facture"
+
+msgid "Remove this registration? The invoice itself stays in your accounting software."
+msgstr "Supprimer cet enregistrement ? La facture elle-même reste dans votre logiciel de comptabilité."
+
+msgid "Not invoiced, on purpose:"
+msgstr "Volontairement non facturé :"
+
+msgid "Postponed until %s:"
+msgstr "Reporté jusqu'au %s :"
+
+msgid "Invoice after all"
+msgstr "Facturer quand même"
+
+msgid "Register an invoice from %s"
+msgstr "Enregistrer une facture de %s"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Note (optional)"
+msgstr "Remarque (facultatif)"
+
+msgid "Not now"
+msgstr "Pas maintenant"
+
+msgid "Postpone invoicing until"
+msgstr "Reporter la facturation jusqu'au"
+
+msgid "Why (optional)"
+msgstr "Pourquoi (facultatif)"
+
+msgid "Postpone"
+msgstr "Reporter"
+
+msgid "Do not invoice…"
+msgstr "Ne pas facturer…"
+
+msgid "Why is this file not invoiced? (required)"
+msgstr "Pourquoi ce dossier n'est-il pas facturé ? (obligatoire)"
+
+msgid "Do not invoice"
+msgstr "Ne pas facturer"
+
+msgid "Select at least one file."
+msgstr "Sélectionnez au moins un dossier."
+
+msgid "Free"
+msgstr "Gratuit"
+
+msgid "Settings saved."
+msgstr "Réglages enregistrés."
+
+msgid "Your business"
+msgstr "Votre entreprise"
+
+msgid "Business name in emails"
+msgstr "Nom de l'entreprise dans les e-mails"
+
+msgid "Send new requests to"
+msgstr "Envoyer les nouvelles demandes à"
+
+msgid "Country (for phone numbers)"
+msgstr "Pays (pour les numéros de téléphone)"
+
+msgid "Your customers open their customer page with the link from your emails and can put it on their home screen like an app: what is open, paying, documents, contact and your answers to frequent questions."
+msgstr "Vos clients ouvrent leur espace client avec le lien de vos e-mails et peuvent l'ajouter à leur écran d'accueil comme une application : ce qui est en cours, les paiements, les documents, le contact et vos réponses aux questions fréquentes."
+
+msgid "Phone number for customers (Call button)"
+msgstr "Numéro de téléphone pour les clients (bouton Appeler)"
+
+msgid "Email address for customers (Email button)"
+msgstr "Adresse e-mail pour les clients (bouton E-mail)"
+
+msgid "Frequently asked questions"
+msgstr "Questions fréquentes"
+
+msgid "How long does a maintenance take?"
+msgstr "Combien de temps dure un entretien ?"
+
+msgid "About an hour. We call you when we are on our way."
+msgstr "Environ une heure. Nous vous appelons quand nous sommes en route."
+
+msgid "Question on the first line, the answer below it, an empty line between two questions. At most 20."
+msgstr "La question sur la première ligne, la réponse en dessous, une ligne vide entre deux questions. 20 au maximum."
+
+msgid "Icon on the home screen: your site icon."
+msgstr "Icône sur l'écran d'accueil : l'icône de votre site."
+
+msgid "Icon on the home screen: the Zeplanix Flow icon. Set a site icon in Appearance › Customize › Site Identity to show your own logo."
+msgstr "Icône sur l'écran d'accueil : l'icône de Zeplanix Flow. Définissez une icône de site dans Apparence › Personnaliser › Identité du site pour afficher votre propre logo."
+
+msgid "Online booking"
+msgstr "Réservation en ligne"
+
+msgid "Minimum notice before an appointment (minutes)"
+msgstr "Délai minimum avant un rendez-vous (minutes)"
+
+msgid "Customers can book up to (days ahead)"
+msgstr "Les clients peuvent réserver jusqu'à (jours à l'avance)"
+
+msgid "Customers can change or cancel up to (hours before)"
+msgstr "Les clients peuvent modifier ou annuler jusqu'à (heures avant)"
+
+msgid "Reminders (hours before, separated by commas)"
+msgstr "Rappels (heures avant, séparées par des virgules)"
+
+msgid "Service area for appointments on location (postcodes, ranges like 9000-9999 or prefixes like 90*; empty = everywhere)"
+msgstr "Zone d'intervention pour les rendez-vous sur place (codes postaux, plages comme 9000-9999 ou débuts comme 90* ; vide = partout)"
+
+msgid "Travel time between two appointments on location (minutes, 0 = off)"
+msgstr "Temps de trajet entre deux rendez-vous sur place (minutes, 0 = désactivé)"
+
+msgid "Flow keeps this time free between two appointments at customers of the same team member. It is a fixed margin: real distances need a map service. You can set a different travel time per service."
+msgstr "Flow garde ce temps libre entre deux rendez-vous chez des clients du même membre de l'équipe. C'est une marge fixe : les distances réelles nécessitent un service de cartographie. Vous pouvez définir un autre temps de trajet par service."
+
+msgid "Customers can tell you they have arrived (button in their link and QR page)"
+msgstr "Les clients peuvent signaler leur arrivée (bouton dans leur lien et sur la page QR)"
+
+msgid "Waitlist: customers can join when a day is fully booked and get an offer as soon as a place becomes free"
+msgstr "Liste d'attente : les clients s'inscrivent quand une journée est complète et reçoivent une offre dès qu'une place se libère"
+
+msgid "Minutes a waitlist offer is reserved for one person before it goes to the next"
+msgstr "Minutes pendant lesquelles une offre de la liste d'attente reste réservée à une personne avant de passer à la suivante"
+
+msgid "Waitlist, last 30 days"
+msgstr "Liste d'attente, 30 derniers jours"
+
+msgid "Booking page"
+msgstr "Page de réservation"
+
+msgid "My appointment page"
+msgstr "Page Mon rendez-vous"
+
+msgid "Check-in page (for the QR code at your desk)"
+msgstr "Page d'accueil des arrivées (pour le code QR à votre comptoir)"
+
+msgid "not found"
+msgstr "introuvable"
+
+msgid "Pay when booking (Mollie)"
+msgstr "Payer lors de la réservation (Mollie)"
+
+msgid "Mollie API key (starts with live_ or test_)"
+msgstr "Clé API Mollie (commence par live_ ou test_)"
+
+msgid "Saved. Leave empty to keep it."
+msgstr "Enregistrée. Laissez vide pour la conserver."
+
+msgid "Remove the saved key"
+msgstr "Supprimer la clé enregistrée"
+
+msgid "Test mode: no real money is charged."
+msgstr "Mode test : aucun argent réel n'est débité."
+
+msgid "Live: customers pay for real. Money goes straight to your Mollie account."
+msgstr "Live : les clients paient réellement. L'argent va directement sur votre compte Mollie."
+
+msgid "Without a key customers can still book; they pay on site."
+msgstr "Sans clé, les clients peuvent toujours réserver ; ils paient sur place."
+
+msgid "The key is stored encrypted. Per service you choose: no payment, a deposit or the full amount."
+msgstr "La clé est stockée chiffrée. Pour chaque service, vous choisissez : pas de paiement, un acompte ou le montant total."
+
+msgid "Available in Flow Pro: customers pay a deposit or the full amount when booking, with Bancontact, iDEAL or card."
+msgstr "Disponible dans Flow Pro : les clients paient un acompte ou le montant total lors de la réservation, par Bancontact, iDEAL ou carte."
+
+msgid "Hourly rate for recorded hours, excl. VAT (empty = only record the time)"
+msgstr "Taux horaire pour les heures enregistrées, HT (vide = enregistrer uniquement le temps)"
+
+msgid "Leave empty for jobs with a fixed price from the quote, so hours are not charged twice. The planner can still set a rate per line."
+msgstr "Laissez vide pour les interventions à prix fixe issues du devis, afin que les heures ne soient pas facturées deux fois. Le planificateur peut toujours indiquer un taux par ligne."
+
+msgid "Internal cost per hour (only visible to the owner)"
+msgstr "Coût interne par heure (visible uniquement par le propriétaire)"
+
+msgid "Workspace on your website"
+msgstr "Espace de travail sur votre site"
+
+msgid "Turn on the workspace: you and your team log in on your own website and work on the phone, without WordPress."
+msgstr "Activer l'espace de travail : vous et votre équipe vous connectez sur votre propre site et travaillez sur le téléphone, sans WordPress."
+
+msgid "Show a \"Log in\" button in the header of the website"
+msgstr "Afficher un bouton « Se connecter » dans l'en-tête du site"
+
+msgid "The button goes into your menu by itself. Without a WordPress menu it floats small at the top right. You can also place it yourself with [zeplanix_flow_werkplek_knop]. If Zeplanix One Pro already shows its button, Flow adds no second one."
+msgstr "Le bouton s'ajoute automatiquement à votre menu. Sans menu WordPress, il s'affiche en petit en haut à droite. Vous pouvez aussi le placer vous-même avec [zeplanix_flow_werkplek_knop]. Si Zeplanix One Pro affiche déjà son bouton, Flow n'en ajoute pas un second."
+
+msgid "Who sees the button"
+msgstr "Qui voit le bouton"
+
+msgid "Everyone"
+msgstr "Tout le monde"
+
+msgid "Only logged-in team members"
+msgstr "Uniquement les membres de l'équipe connectés"
+
+msgid "Place"
+msgstr "Emplacement"
+
+msgid "Header"
+msgstr "En-tête"
+
+msgid "Footer"
+msgstr "Pied de page"
+
+msgid "Both"
+msgstr "Les deux"
+
+msgid "Address after your website (letters, digits and dashes)"
+msgstr "Adresse après votre site (lettres, chiffres et tirets)"
+
+msgid "Block logging in after this many failed attempts (per IP address and per user)"
+msgstr "Bloquer la connexion après ce nombre d'échecs (par adresse IP et par utilisateur)"
+
+msgid "Block for (minutes)"
+msgstr "Bloquer pendant (minutes)"
+
+msgid "Available in Flow Pro: your team logs in on your own website and handles today, the schedule and work orders on the phone, without WordPress."
+msgstr "Disponible dans Flow Pro : votre équipe se connecte sur votre propre site et gère Aujourd'hui, le planning et les bons d'intervention sur le téléphone, sans WordPress."
+
+msgid "Customers can pay a payment request by bank transfer to this account, with a structured reference. Online payment uses Mollie (Pro)."
+msgstr "Les clients peuvent régler une demande de paiement par virement sur ce compte, avec une communication structurée. Le paiement en ligne passe par Mollie (Pro)."
+
+msgid "Bank account (IBAN)"
+msgstr "Compte bancaire (IBAN)"
+
+msgid "Account holder"
+msgstr "Titulaire du compte"
+
+msgid "Today and automations"
+msgstr "Aujourd'hui et automatisations"
+
+msgid "Flag a quote without an answer after (days)"
+msgstr "Signaler un devis sans réponse après (jours)"
+
+msgid "Flag an approved quote without an appointment after (days)"
+msgstr "Signaler un devis approuvé sans rendez-vous après (jours)"
+
+msgid "Your accounting software (name, optional)"
+msgstr "Votre logiciel de comptabilité (nom, facultatif)"
+
+msgid "Flag a completed file that is not invoiced after (days)"
+msgstr "Signaler un dossier terminé non facturé après (jours)"
+
+msgid "Flag maintenance that is due, this many days before the due date"
+msgstr "Signaler un entretien à faire, ce nombre de jours avant l'échéance"
+
+msgid "Link to your review page (Google, Trustpilot …, starts with https://)"
+msgstr "Lien vers votre page d'avis (Google, Trustpilot…, commence par https://)"
+
+msgid "Automations only react to what happens after you switch them on. By default every message first appears in Today for approval; nothing is sent without your check unless you choose to send automatically."
+msgstr "Les automatisations ne réagissent qu'à ce qui se passe après leur activation. Par défaut, chaque message apparaît d'abord dans Aujourd'hui pour approbation ; rien n'est envoyé sans votre contrôle, sauf si vous choisissez l'envoi automatique."
+
+msgid "After (days)"
+msgstr "Après (jours)"
+
+msgid "Sending"
+msgstr "Envoi"
+
+msgid "First approve in Today"
+msgstr "Approuver d'abord dans Aujourd'hui"
+
+msgid "Send automatically"
+msgstr "Envoyer automatiquement"
+
+msgid "Uploads"
+msgstr "Fichiers"
+
+msgid "Maximum number of files per request"
+msgstr "Nombre maximal de fichiers par demande"
+
+msgid "Maximum size per file (MB)"
+msgstr "Taille maximale par fichier (Mo)"
+
+msgid "Customer files are stored in a protected folder and can only be opened by signed-in staff."
+msgstr "Les fichiers des clients sont stockés dans un dossier protégé et ne peuvent être ouverts que par le personnel connecté."
+
+msgid "Privacy"
+msgstr "Confidentialité"
+
+msgid "Delete all Flow data (files, customers, documents and uploads) when Flow is deleted. Off by default: a reinstall keeps everything."
+msgstr "Supprimer toutes les données de Flow (dossiers, clients, documents et fichiers envoyés) lors de la suppression de Flow. Désactivé par défaut : une réinstallation conserve tout."
+
+msgid "Customers can ask for their data via Tools › Export Personal Data and Tools › Erase Personal Data; Flow takes part in both."
+msgstr "Les clients peuvent demander leurs données via Outils › Exporter les données personnelles et Outils › Effacer les données personnelles ; Flow participe aux deux."
+
+msgid "Save settings"
+msgstr "Enregistrer les réglages"
+
+msgid "The bank account (IBAN) is not valid and was not saved. The other settings were saved."
+msgstr "Le compte bancaire (IBAN) n'est pas valide et n'a pas été enregistré. Les autres réglages ont été enregistrés."
+
+msgid "Today"
+msgstr "Aujourd'hui"
+
+msgid "%d thing needs your attention."
+msgid_plural "%d things need your attention."
+msgstr[0] "%d élément demande votre attention."
+msgstr[1] "%d éléments demandent votre attention."
+
+msgid "Nothing needs your attention right now."
+msgstr "Rien ne demande votre attention pour le moment."
+
+msgid "Everything"
+msgstr "Tout"
+
+msgid "Only mine"
+msgstr "Seulement les miens"
+
+msgid "Overdue"
+msgstr "En retard"
+
+msgid "Coming up"
+msgstr "À venir"
+
+msgid "All clear."
+msgstr "Tout est en ordre."
+
+msgid "Flow checks quotes, work orders, absences, payments and calendar links every few minutes and lists here what needs a decision."
+msgstr "Toutes les quelques minutes, Flow vérifie les devis, bons d'intervention, absences, paiements et liaisons de calendrier, et liste ici ce qui demande une décision."
+
+msgid "Postponed"
+msgstr "Reporté"
+
+msgid "Handled in the last 7 days"
+msgstr "Traité ces 7 derniers jours"
+
+msgid "Put back"
+msgstr "Remettre"
+
+msgid "Marked as handled."
+msgstr "Marqué comme traité."
+
+msgid "Ignored. This will not come back."
+msgstr "Ignoré. Cela ne reviendra pas."
+
+msgid "Postponed."
+msgstr "Reporté."
+
+msgid "Put back on the list."
+msgstr "Remis sur la liste."
+
+msgid "Task added."
+msgstr "Tâche ajoutée."
+
+msgid "Message sent."
+msgstr "Message envoyé."
+
+msgid "Not sent: the situation changed in the meantime."
+msgstr "Non envoyé : la situation a changé entre-temps."
+
+msgid "The message could not be sent. A task was added."
+msgstr "Le message n'a pas pu être envoyé. Une tâche a été ajoutée."
+
+msgid "File closed."
+msgstr "Dossier clôturé."
+
+msgid "File reopened."
+msgstr "Dossier rouvert."
+
+msgid "Invoice registered."
+msgstr "Facture enregistrée."
+
+msgid "Registration removed."
+msgstr "Enregistrement supprimé."
+
+msgid "Invoicing postponed."
+msgstr "Facturation reportée."
+
+msgid "Marked as not invoiced, on purpose."
+msgstr "Marqué comme volontairement non facturé."
+
+msgid "This file will be invoiced after all."
+msgstr "Ce dossier sera facturé quand même."
+
+msgid "Payment request created."
+msgstr "Demande de paiement créée."
+
+msgid "Payment request sent to the customer."
+msgstr "Demande de paiement envoyée au client."
+
+msgid "Reminder sent to the customer."
+msgstr "Rappel envoyé au client."
+
+msgid "Payment request cancelled."
+msgstr "Demande de paiement annulée."
+
+msgid "Payment registered."
+msgstr "Paiement enregistré."
+
+msgid "The customer can pay online again."
+msgstr "Le client peut à nouveau payer en ligne."
+
+msgid "Link for the customer page made."
+msgstr "Lien de l'espace client créé."
+
+msgid "Link to the customer page sent to the customer."
+msgstr "Lien vers l'espace client envoyé au client."
+
+msgid "The link was already sent today. It was not sent again."
+msgstr "Le lien a déjà été envoyé aujourd'hui. Il n'a pas été renvoyé."
+
+msgid "New link made. The old link no longer works."
+msgstr "Nouveau lien créé. L'ancien lien ne fonctionne plus."
+
+msgid "Customer page switched off."
+msgstr "Espace client désactivé."
+
+msgid "Service card made. Print it with the PDF button."
+msgstr "Carte de service créée. Imprimez-la avec le bouton PDF."
+
+msgid "Service card switched off. Its QR code no longer works."
+msgstr "Carte de service désactivée. Son code QR ne fonctionne plus."
+
+msgid "Date of the next maintenance changed."
+msgstr "Date du prochain entretien modifiée."
+
+msgid "Maintenance plan stopped."
+msgstr "Plan d'entretien arrêté."
+
+msgid "Maintenance plan started again."
+msgstr "Plan d'entretien redémarré."
+
+msgid "Appointment linked. Flow no longer reminds you about this maintenance."
+msgstr "Rendez-vous lié. Flow ne vous rappellera plus cet entretien."
+
+msgid "Appointment unlinked from the maintenance plan."
+msgstr "Rendez-vous délié du plan d'entretien."
+
+msgid "Note saved."
+msgstr "Note enregistrée."
+
+msgid "Labels saved."
+msgstr "Étiquettes enregistrées."
+
+msgid "Planner"
+msgstr "Planificateur"
+
+msgid "postponed until %s"
+msgstr "reporté jusqu'au %s"
+
+msgid "View message"
+msgstr "Voir le message"
+
+msgid "To %1$s · %2$s"
+msgstr "À %1$s · %2$s"
+
+msgid "Handled"
+msgstr "Traité"
+
+msgid "Postpone until"
+msgstr "Reporter jusqu'au"
+
+msgid "Tomorrow"
+msgstr "Demain"
+
+msgid "In 3 days"
+msgstr "Dans 3 jours"
+
+msgid "Next week"
+msgstr "La semaine prochaine"
+
+msgid "Until a date…"
+msgstr "Jusqu'à une date…"
+
+msgid "Show again on"
+msgstr "Afficher à nouveau le"
+
+msgid "Ignore…"
+msgstr "Ignorer…"
+
+msgid "Why can this be ignored? (required)"
+msgstr "Pourquoi peut-on ignorer ceci ? (obligatoire)"
+
+msgid "Ignore for good"
+msgstr "Ignorer définitivement"
+
+msgid "Send"
+msgstr "Envoyer"
+
+msgid "Choose a solution"
+msgstr "Choisir une solution"
+
+msgid "Open quote"
+msgstr "Ouvrir le devis"
+
+msgid "Register invoice"
+msgstr "Enregistrer la facture"
+
+msgid "Open payment request"
+msgstr "Ouvrir la demande de paiement"
+
+msgid "Plan maintenance"
+msgstr "Planifier l'entretien"
+
+msgid "Check the calendar link"
+msgstr "Vérifier la liaison du calendrier"
+
+msgid "Close file"
+msgstr "Clôturer le dossier"
+
+msgid "Open file"
+msgstr "Ouvrir le dossier"
+
+msgid "Add a task"
+msgstr "Ajouter une tâche"
+
+msgid "What needs to be done?"
+msgstr "Que faut-il faire ?"
+
+msgid "File number (optional)"
+msgstr "Numéro de dossier (facultatif)"
+
+msgid "Responsible"
+msgstr "Responsable"
+
+msgid "Due date (optional)"
+msgstr "Échéance (facultatif)"
+
+msgid "Add task"
+msgstr "Ajouter la tâche"
+
+msgid "To do"
+msgstr "À faire"
+
+msgid "Nothing to do for this file."
+msgstr "Rien à faire pour ce dossier."
+
+msgid "Closed on %s."
+msgstr "Clôturé le %s."
+
+msgid "Reopen file"
+msgstr "Rouvrir le dossier"
+
+msgid "This file cannot be closed yet:"
+msgstr "Ce dossier ne peut pas encore être clôturé :"
+
+msgid "Note (optional, e.g. customer did not go ahead)"
+msgstr "Remarque (facultatif, p. ex. le client n'a pas donné suite)"
+
+msgid "Choose a date after today, at most one year ahead."
+msgstr "Choisissez une date après aujourd'hui, au maximum un an à l'avance."
+
+msgid "Task not found."
+msgstr "Tâche introuvable."
+
+msgid "Customers"
+msgstr "Clients"
+
+msgid "You are not allowed to view this customer."
+msgstr "Vous n'avez pas accès à ce client."
+
+msgid "Everyone who asked for something, booked or was imported. Search, filter and open a customer."
+msgstr "Toutes les personnes qui ont demandé quelque chose, réservé ou été importées. Recherchez, filtrez et ouvrez un client."
+
+msgid "The customers of your own appointments and work orders."
+msgstr "Les clients de vos propres rendez-vous et bons d'intervention."
+
+msgid "Name, phone, email or street"
+msgstr "Nom, téléphone, e-mail ou rue"
+
+msgid "Search customers"
+msgstr "Rechercher des clients"
+
+msgid "Label"
+msgstr "Étiquette"
+
+msgid "All labels"
+msgstr "Toutes les étiquettes"
+
+msgid "Municipality"
+msgstr "Commune"
+
+msgid "All municipalities"
+msgstr "Toutes les communes"
+
+msgid "No customers found."
+msgstr "Aucun client trouvé."
+
+msgid "Show all customers"
+msgstr "Afficher tous les clients"
+
+msgid "No customers yet."
+msgstr "Pas encore de clients."
+
+msgid "A customer is added when someone sends a request or books online."
+msgstr "Un client est ajouté lorsque quelqu'un envoie une demande ou réserve en ligne."
+
+msgid "Import your existing customers"
+msgstr "Importez vos clients existants"
+
+msgid "Last activity"
+msgstr "Dernière activité"
+
+msgid "Pages"
+msgstr "Pages"
+
+msgid "Customer not found."
+msgstr "Client introuvable."
+
+msgid "All customers"
+msgstr "Tous les clients"
+
+msgid "Contact details"
+msgstr "Coordonnées"
+
+msgid "Note about this customer"
+msgstr "Note sur ce client"
+
+msgid "Value"
+msgstr "Valeur"
+
+msgid "Only you see this"
+msgstr "Vous seul voyez ceci"
+
+msgid "invoiced"
+msgstr "facturé"
+
+msgid "paid via payment requests"
+msgstr "payé via des demandes de paiement"
+
+msgid "still open"
+msgstr "encore ouvert"
+
+msgid "last contact"
+msgstr "dernier contact"
+
+msgid "Labels, separated by commas"
+msgstr "Étiquettes, séparées par des virgules"
+
+msgid "for example VIP, business"
+msgstr "par exemple VIP, professionnel"
+
+msgid "Save labels"
+msgstr "Enregistrer les étiquettes"
+
+msgctxt "crm"
+msgid "Note"
+msgstr "Note"
+
+msgid "About file (optional)"
+msgstr "Concernant le dossier (facultatif)"
+
+msgid "Save note"
+msgstr "Enregistrer la note"
+
+msgid "This customer has no file yet."
+msgstr "Ce client n'a pas encore de dossier."
+
+msgid "Timeline"
+msgstr "Chronologie"
+
+msgid "Nothing yet."
+msgstr "Rien pour l'instant."
+
+msgid "Open the file"
+msgstr "Ouvrir le dossier"
+
+msgid "Schedule"
+msgstr "Planning"
+
+msgid "Services"
+msgstr "Services"
+
+msgid "Team"
+msgstr "Équipe"
+
+msgid "Done."
+msgstr "C'est fait."
+
+msgid "Absence saved. Check the appointments below."
+msgstr "Absence enregistrée. Vérifiez les rendez-vous ci-dessous."
+
+msgid "The customer has been asked to choose a new time."
+msgstr "Le client a été invité à choisir un nouveau créneau."
+
+msgid "The appointment has been moved. The customer has been informed."
+msgstr "Le rendez-vous a été déplacé. Le client a été informé."
+
+msgid "Done. The change is saved and your message has been sent to the customer."
+msgstr "C'est fait. La modification est enregistrée et votre message a été envoyé au client."
+
+msgid "This proposal was already handled or has expired. Nothing was changed."
+msgstr "Cette proposition a déjà été traitée ou a expiré. Rien n'a été modifié."
+
+msgid "Removed from the list. Existing appointments stay."
+msgstr "Retiré de la liste. Les rendez-vous existants sont conservés."
+
+msgid "Appointments: %1$d · arrived: %2$d"
+msgstr "Rendez-vous : %1$d · arrivés : %2$d"
+
+msgid "Time"
+msgstr "Heure"
+
+msgid "Service"
+msgstr "Service"
+
+msgid "With"
+msgstr "Avec"
+
+msgid "No appointments on this day."
+msgstr "Aucun rendez-vous ce jour-là."
+
+msgid "%d person"
+msgid_plural "%d persons"
+msgstr[0] "%d personne"
+msgstr[1] "%d personnes"
+
+msgid "Arrived"
+msgstr "Arrivé"
+
+msgid "Done"
+msgstr "Terminé"
+
+msgid "No-show"
+msgstr "Absent"
+
+msgid "Ask for a new time"
+msgstr "Demander un nouveau créneau"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Waitlist"
+msgstr "Liste d'attente"
+
+msgid "Waitlist on this day"
+msgstr "Liste d'attente ce jour-là"
+
+msgid "New service"
+msgstr "Nouveau service"
+
+msgid "Duration"
+msgstr "Durée"
+
+msgid "Price"
+msgstr "Prix"
+
+msgid "Online"
+msgstr "En ligne"
+
+msgid "No services yet. Add your first service."
+msgstr "Pas encore de services. Ajoutez votre premier service."
+
+msgid "Paid when booking"
+msgstr "Payé lors de la réservation"
+
+msgid "Deposit when booking"
+msgstr "Acompte lors de la réservation"
+
+msgid "Edit service"
+msgstr "Modifier le service"
+
+msgid "Description (shown to customers)"
+msgstr "Description (visible par les clients)"
+
+msgid "Category (optional)"
+msgstr "Catégorie (facultatif)"
+
+msgid "Duration (minutes)"
+msgstr "Durée (minutes)"
+
+msgid "Price (€)"
+msgstr "Prix (€)"
+
+msgid "Preparation time before (min)"
+msgstr "Temps de préparation avant (min)"
+
+msgid "Clean-up time after (min)"
+msgstr "Temps de rangement après (min)"
+
+msgid "Where"
+msgstr "Où"
+
+msgid "At your business"
+msgstr "Dans votre établissement"
+
+msgid "At the customer (on location)"
+msgstr "Chez le client (sur place)"
+
+msgid "Customer chooses"
+msgstr "Au choix du client"
+
+msgid "Travel time on location (min, empty = general setting)"
+msgstr "Temps de trajet sur place (min, vide = réglage général)"
+
+msgid "Group or table bookings"
+msgstr "Réservations de groupe ou de tables"
+
+msgid "Places per time slot"
+msgstr "Places par créneau"
+
+msgid "Max. persons per booking"
+msgstr "Personnes max. par réservation"
+
+msgid "Start every (min, empty = automatic)"
+msgstr "Début toutes les (min, vide = automatique)"
+
+msgid "Leave places at 1 for normal appointments. For a group class or tables, enter how many places there are: bookings then share them and the price is per person."
+msgstr "Laissez les places à 1 pour des rendez-vous normaux. Pour un cours collectif ou des tables, indiquez combien de places il y a : les réservations se les partagent et le prix s'entend par personne."
+
+msgid "Needs room or equipment"
+msgstr "Nécessite une salle ou un équipement"
+
+msgid "Maintenance every … months (empty = no regular maintenance)"
+msgstr "Entretien tous les … mois (vide = pas d'entretien régulier)"
+
+msgid "After a completed work order with this service, Flow keeps track of the next maintenance and shows it in Today before it is due."
+msgstr "Vous terminez un bon d'intervention avec ce service ? Flow suit alors le prochain entretien et vous le signale à l'avance dans Aujourd'hui."
+
+msgid "Good to know (in confirmation and reminder)"
+msgstr "Bon à savoir (dans la confirmation et le rappel)"
+
+msgid "Photo"
+msgstr "Photo"
+
+msgid "Choose photo"
+msgstr "Choisir une photo"
+
+msgid "Customers can book this service online"
+msgstr "Les clients peuvent réserver ce service en ligne"
+
+msgid "Payment when booking"
+msgstr "Paiement lors de la réservation"
+
+msgid "No payment online"
+msgstr "Pas de paiement en ligne"
+
+msgid "Deposit"
+msgstr "Acompte"
+
+msgid "Full amount"
+msgstr "Montant total"
+
+msgid "Monday"
+msgstr "Lundi"
+
+msgid "Tuesday"
+msgstr "Mardi"
+
+msgid "Wednesday"
+msgstr "Mercredi"
+
+msgid "Thursday"
+msgstr "Jeudi"
+
+msgid "Friday"
+msgstr "Vendredi"
+
+msgid "Saturday"
+msgstr "Samedi"
+
+msgid "Sunday"
+msgstr "Dimanche"
+
+msgid "New team member"
+msgstr "Nouveau membre de l'équipe"
+
+msgid "Add yourself or your first team member to start taking bookings."
+msgstr "Ajoutez-vous ou ajoutez votre premier membre de l'équipe pour recevoir des réservations."
+
+msgid "Sick or absent"
+msgstr "Malade ou absent"
+
+msgid "Flow closes the agenda for these days and shows which appointments are affected, with colleagues who are free at the same time."
+msgstr "Flow ferme le planning pour ces jours et montre quels rendez-vous sont concernés, avec les collègues libres au même moment."
+
+msgid "From"
+msgstr "Du"
+
+msgid "Until"
+msgstr "Au"
+
+msgid "Note (internal)"
+msgstr "Note (interne)"
+
+msgid "Mark absent and show affected appointments"
+msgstr "Déclarer l'absence et afficher les rendez-vous concernés"
+
+msgid "Locations"
+msgstr "Établissements"
+
+msgid "Street and number"
+msgstr "Rue et numéro"
+
+msgid "Add location"
+msgstr "Ajouter un établissement"
+
+msgid "Rooms and equipment"
+msgstr "Salles et équipements"
+
+msgid "%d at the same time"
+msgstr "%d en même temps"
+
+msgid "Out of order today"
+msgstr "Hors service aujourd'hui"
+
+msgid "Treatment room 1"
+msgstr "Salle de soins 1"
+
+msgid "How many at the same time"
+msgstr "Combien en même temps"
+
+msgid "Role (shown to customers)"
+msgstr "Fonction (visible par les clients)"
+
+msgid "Email (for arrival messages)"
+msgstr "E-mail (pour les avis d'arrivée)"
+
+msgid "Location"
+msgstr "Établissement"
+
+msgid "Working hours"
+msgstr "Heures de travail"
+
+msgid "from"
+msgstr "de"
+
+msgid "until"
+msgstr "à"
+
+msgid "Two blocks per day, for example 09:00–12:30 and 13:30–18:00. Leave empty for a day off."
+msgstr "Deux plages par jour, par exemple 09:00–12:30 et 13:30–18:00. Laissez vide pour un jour de repos."
+
+msgid "Services this person does"
+msgstr "Services réalisés par cette personne"
+
+msgid "Add services first."
+msgstr "Ajoutez d'abord des services."
+
+msgid "Login and rights"
+msgstr "Connexion et droits"
+
+msgid "This person logs in as"
+msgstr "Cette personne se connecte en tant que"
+
+msgid "No login (only in the schedule)"
+msgstr "Pas de connexion (uniquement dans le planning)"
+
+msgid "Create a login: team member (sees only own appointments)"
+msgstr "Créer une connexion : membre de l'équipe (ne voit que ses propres rendez-vous)"
+
+msgid "Create a login: planner (all files and the full schedule, no settings or costs)"
+msgstr "Créer une connexion : planificateur (tous les dossiers et le planning complet, sans réglages ni coûts)"
+
+msgid "A new login gets an email to choose a password. Team members see only their own appointments and files, and can only mark arrived, done or no-show."
+msgstr "Une nouvelle connexion reçoit un e-mail pour choisir un mot de passe. Les membres de l'équipe ne voient que leurs propres rendez-vous et dossiers, et peuvent seulement indiquer arrivé, terminé ou absent."
+
+msgid "Calendar (Google, Outlook, Apple)"
+msgstr "Calendrier (Google, Outlook, Apple)"
+
+msgid "Subscribe to this link in your calendar app to see your Flow appointments there"
+msgstr "Abonnez-vous à ce lien dans votre application de calendrier pour y voir vos rendez-vous Flow"
+
+msgid "Make a new link (the old one stops working)"
+msgstr "Créer un nouveau lien (l'ancien cesse de fonctionner)"
+
+msgid "Busy times from your own calendar: paste its secret address in iCal format"
+msgstr "Heures occupées de votre propre calendrier : collez son adresse secrète au format iCal"
+
+msgid "Set. Leave empty to keep it."
+msgstr "Défini. Laissez vide pour le conserver."
+
+msgid "Google: Settings › your calendar › Secret address in iCal format. Outlook: Settings › Calendar › Shared calendars › Publish a calendar › ICS. Only busy times are stored, never titles."
+msgstr "Google : Paramètres › votre agenda › Adresse secrète au format iCal. Outlook : Paramètres › Calendrier › Calendriers partagés › Publier un calendrier › ICS. Seules les heures occupées sont enregistrées, jamais les titres."
+
+msgid "Problem"
+msgstr "Problème"
+
+msgid "The last good copy is still used."
+msgstr "La dernière copie valide est toujours utilisée."
+
+msgid "Connected"
+msgstr "Connecté"
+
+msgid "Last checked %s"
+msgstr "Dernière vérification à %s"
+
+msgid "Check now"
+msgstr "Vérifier maintenant"
+
+msgid "Disconnect this calendar"
+msgstr "Déconnecter ce calendrier"
+
+msgid "Give to %s at the same time"
+msgstr "Confier à %s à la même heure"
+
+msgid "Change to your appointment"
+msgstr "Modification de votre rendez-vous"
+
+msgid "Hello %1$s,\n\nUnfortunately %2$s cannot be there for your appointment on %3$s. %4$s will take over at the same time, so you do not need to do anything.\n\nWe are sorry for the change."
+msgstr "Bonjour %1$s,\n\nMalheureusement, %2$s ne sera pas disponible pour votre rendez-vous du %3$s. %4$s prendra le relais à la même heure, vous n'avez donc rien à faire.\n\nNous sommes désolés pour ce changement."
+
+msgid "Move to %1$s with %2$s"
+msgstr "Déplacer au %1$s avec %2$s"
+
+msgid "Your appointment has been moved"
+msgstr "Votre rendez-vous a été déplacé"
+
+msgid "Hello %1$s,\n\nUnfortunately %2$s cannot be there for your appointment on %3$s. We have planned you on %4$s with %5$s instead. Does this not suit you? Use the button below to choose another time.\n\nWe are sorry for the change."
+msgstr "Bonjour %1$s,\n\nMalheureusement, %2$s ne sera pas disponible pour votre rendez-vous du %3$s. Nous vous avons planifié à la place le %4$s avec %5$s. Cela ne vous convient pas ? Choisissez un autre créneau avec le bouton ci-dessous.\n\nNous sommes désolés pour ce changement."
+
+msgid "Let the customer choose a new time"
+msgstr "Laisser le client choisir un nouveau créneau"
+
+msgid "Please choose a new time for your appointment"
+msgstr "Veuillez choisir un nouveau créneau pour votre rendez-vous"
+
+msgid "Hello %1$s,\n\nUnfortunately your appointment on %2$s cannot go ahead because %3$s is absent. We are sorry. Please choose a new time that suits you with the button below."
+msgstr "Bonjour %1$s,\n\nMalheureusement, votre rendez-vous du %2$s ne peut pas avoir lieu car %3$s n'est pas disponible. Nous en sommes désolés. Veuillez choisir un nouveau créneau qui vous convient avec le bouton ci-dessous."
+
+msgid "The appointment of %1$s on %2$s moves from %3$s to %4$s, at the same time."
+msgstr "Le rendez-vous de %1$s le %2$s passe de %3$s à %4$s, à la même heure."
+
+msgid "The appointment of %1$s moves from %2$s to %3$s with %4$s."
+msgstr "Le rendez-vous de %1$s passe de %2$s au %3$s avec %4$s."
+
+msgid "The appointment of %1$s on %2$s gets the status \"needs a new time\" and the customer is asked to choose a new time."
+msgstr "Le rendez-vous de %1$s le %2$s prend le statut « nouveau créneau nécessaire » et le client est invité à choisir un nouveau créneau."
+
+msgid "Affected appointments of %1$s: %2$d"
+msgstr "Rendez-vous concernés de %1$s : %2$d"
+
+msgid "No appointments are affected."
+msgstr "Aucun rendez-vous n'est concerné."
+
+msgid "Flow changes nothing on its own. Per appointment you see a proposal and a draft message. Check it, adjust it if needed and confirm: only then is the change saved and the message sent."
+msgstr "Flow ne modifie rien de lui-même. Pour chaque rendez-vous, vous voyez une proposition et un brouillon de message. Vérifiez-les, adaptez-les si nécessaire et confirmez : ce n'est qu'alors que la modification est enregistrée et le message envoyé."
+
+msgid "Still to decide: %1$d. Without a colleague free at the same time (no solution yet): %2$d."
+msgstr "Encore à décider : %1$d. Sans collègue libre au même moment (pas encore de solution) : %2$d."
+
+msgid "Check and confirm"
+msgstr "Vérifier et confirmer"
+
+msgid "Message to %1$s (%2$s)"
+msgstr "Message à %1$s (%2$s)"
+
+msgid "Flow adds the appointment details and a button for the customer below the message."
+msgstr "Flow ajoute les détails du rendez-vous et un bouton pour le client sous le message."
+
+msgid "Confirm and send"
+msgstr "Confirmer et envoyer"
+
+msgid "Edit"
+msgstr "Modifier"
+
+msgid "Proposal ready"
+msgstr "Proposition prête"
+
+msgid "No solution yet"
+msgstr "Pas encore de solution"
+
+msgid "This booking is still waiting for payment. Decide after the payment, or contact the customer."
+msgstr "Cette réservation attend encore le paiement. Décidez après le paiement, ou contactez le client."
+
+msgid "Proposal"
+msgstr "Proposition"
+
+msgid "No colleague is free at the same time."
+msgstr "Aucun collègue n'est libre au même moment."
+
+msgid "Solution"
+msgstr "Solution"
+
+msgid "No free alternative times with colleagues were found."
+msgstr "Aucun autre créneau libre n'a été trouvé chez les collègues."
+
+msgid "Message to the customer (you can change it)"
+msgstr "Message au client (vous pouvez le modifier)"
+
+msgid "Review before sending"
+msgstr "Vérifier avant l'envoi"
+
+msgid "Waiting for the customer to choose a new time"
+msgstr "En attente du choix d'un nouveau créneau par le client"
+
+msgid "Replace your edited message with the draft for this solution?"
+msgstr "Remplacer votre message modifié par le brouillon de cette solution ?"
+
+msgid "This solution is no longer available. Choose another one."
+msgstr "Cette solution n'est plus disponible. Choisissez-en une autre."
+
+msgid "The subject and the message to the customer cannot be empty."
+msgstr "L'objet et le message au client ne peuvent pas être vides."
+
+msgid "This solution is no longer possible (the time was taken or the appointment changed). Nothing was sent. Choose another solution."
+msgstr "Cette solution n'est plus possible (le créneau a été pris ou le rendez-vous a changé). Rien n'a été envoyé. Choisissez une autre solution."
+
+msgid "Why is this time not free?"
+msgstr "Pourquoi ce créneau n'est-il pas libre ?"
+
+msgid "Team member"
+msgstr "Membre de l'équipe"
+
+msgid "Check"
+msgstr "Vérifier"
+
+msgid "This time is free: customers can book it."
+msgstr "Ce créneau est libre : les clients peuvent le réserver."
+
+msgid "Enter an email address for this person first."
+msgstr "Saisissez d'abord une adresse e-mail pour cette personne."
+
+msgid "A login with this email address already exists. Choose it in the list."
+msgstr "Une connexion avec cette adresse e-mail existe déjà. Choisissez-la dans la liste."
+
+msgid "This login does not exist."
+msgstr "Cette connexion n'existe pas."
+
+msgid "This login is already linked to another team member."
+msgstr "Cette connexion est déjà liée à un autre membre de l'équipe."
+
+msgid "Check the dates (at most two months)."
+msgstr "Vérifiez les dates (deux mois au maximum)."
+
+msgid "This form has expired. Please try again."
+msgstr "Ce formulaire a expiré. Veuillez réessayer."
+
+msgid "Notifications are on for this device."
+msgstr "Les notifications sont activées sur cet appareil."
+
+msgid "Notifications are off for this device."
+msgstr "Les notifications sont désactivées sur cet appareil."
+
+msgid "Device removed. It no longer gets notifications."
+msgstr "Appareil supprimé. Il ne reçoit plus de notifications."
+
+msgid "Test notification sent. It should appear within a few seconds."
+msgstr "Notification de test envoyée. Elle devrait apparaître dans quelques secondes."
+
+msgid "No device gets notifications yet. Turn them on first."
+msgstr "Aucun appareil ne reçoit encore de notifications. Activez-les d'abord."
+
+msgid "The test notification could not be delivered. Turn notifications off and on again on this device."
+msgstr "La notification de test n'a pas pu être remise. Désactivez puis réactivez les notifications sur cet appareil."
+
+msgid "Notifications"
+msgstr "Notifications"
+
+msgid "Notifications are not available on this website. Ask the owner to contact Zeplanix."
+msgstr "Les notifications ne sont pas disponibles sur ce site. Demandez au propriétaire de contacter Zeplanix."
+
+msgid "You get a notification for a new booking, a new request and a received payment, and for new or moved appointments of your own."
+msgstr "Vous recevez une notification pour une nouvelle réservation, une nouvelle demande et un paiement reçu, ainsi que pour vos propres rendez-vous nouveaux ou déplacés."
+
+msgid "You get a notification when you get a new appointment or when one of your appointments is moved."
+msgstr "Vous recevez une notification quand vous avez un nouveau rendez-vous ou quand l'un de vos rendez-vous est déplacé."
+
+msgid "Notifications are blocked for this website. Allow them in the settings of your browser, then come back here."
+msgstr "Les notifications sont bloquées pour ce site. Autorisez-les dans les réglages de votre navigateur, puis revenez ici."
+
+msgid "This device or browser does not support notifications."
+msgstr "Cet appareil ou ce navigateur ne prend pas en charge les notifications."
+
+msgid "On an iPhone, notifications only work once the workspace is on your home screen (iOS 16.4 or newer). Add it first, then open it from the home screen and turn notifications on there."
+msgstr "Sur un iPhone, les notifications ne fonctionnent qu'une fois l'espace de travail ajouté à votre écran d'accueil (iOS 16.4 ou plus récent). Ajoutez-le d'abord, ouvrez-le depuis l'écran d'accueil et activez-y les notifications."
+
+msgid "Turning notifications on did not work. Please try again."
+msgstr "L'activation des notifications a échoué. Veuillez réessayer."
+
+msgid "Notifications on this device"
+msgstr "Notifications sur cet appareil"
+
+msgid "Turning notifications on needs JavaScript in your browser."
+msgstr "L'activation des notifications nécessite JavaScript dans votre navigateur."
+
+msgid "Turn on notifications"
+msgstr "Activer les notifications"
+
+msgid "Turn off on this device"
+msgstr "Désactiver sur cet appareil"
+
+msgid "The lock screen never shows customer names or phone numbers: only day, time, service and town."
+msgstr "L'écran de verrouillage n'affiche jamais les noms ni les numéros de téléphone des clients : seulement le jour, l'heure, le service et la commune."
+
+msgid "Devices with notifications"
+msgstr "Appareils avec notifications"
+
+msgid "Unknown device"
+msgstr "Appareil inconnu"
+
+msgid "since %s"
+msgstr "depuis le %s"
+
+msgid "Remove %s"
+msgstr "Supprimer %s"
+
+msgid "Send a test notification"
+msgstr "Envoyer une notification de test"
+
+msgid "This link is no longer valid. Please contact us."
+msgstr "Ce lien n'est plus valable. Veuillez nous contacter."
+
+msgid "Thank you. Your approval has been recorded. We will carry out the extra work."
+msgstr "Merci. Votre accord a été enregistré. Nous effectuerons les travaux supplémentaires."
+
+msgid "Your answer has been recorded. We will not carry out this extra work."
+msgstr "Votre réponse a été enregistrée. Nous n'effectuerons pas ces travaux supplémentaires."
+
+msgid "Extra work for your approval"
+msgstr "Travaux supplémentaires à approuver"
+
+msgid "During the work we found extra work that is not in the quote. We only carry it out with your approval."
+msgstr "Pendant l'intervention, nous avons constaté des travaux supplémentaires qui ne figurent pas dans le devis. Nous ne les effectuons qu'avec votre accord."
+
+msgid "VAT %d%%"
+msgstr "TVA %d%%"
+
+msgid "Approve"
+msgstr "Approuver"
+
+msgid "Your full name"
+msgstr "Votre nom complet"
+
+msgid "Sign with your finger, a pen or the mouse."
+msgstr "Signez avec le doigt, un stylet ou la souris."
+
+msgid "I approve the extra work"
+msgstr "J'approuve les travaux supplémentaires"
+
+msgid "I do not want this extra work"
+msgstr "Je ne veux pas ces travaux supplémentaires"
+
+msgid "Reason (optional)"
+msgstr "Motif (facultatif)"
+
+msgid "Decline this extra work?"
+msgstr "Refuser ces travaux supplémentaires ?"
+
+msgid "Decline"
+msgstr "Refuser"
+
+msgid "The work is done. You can download the work order with everything we did."
+msgstr "Les travaux sont terminés. Vous pouvez télécharger le bon d'intervention avec tout ce que nous avons fait."
+
+msgid "Download the work order (PDF)"
+msgstr "Télécharger le bon d'intervention (PDF)"
+
+msgid "There is no extra work waiting for your approval."
+msgstr "Aucun travail supplémentaire n'attend votre accord."
+
+msgid "Your session has expired. Please reload the page."
+msgstr "Votre session a expiré. Veuillez recharger la page."
+
+msgid "Too many attempts. Please wait a few minutes."
+msgstr "Trop de tentatives. Veuillez patienter quelques minutes."
+
+msgid "This link is no longer valid."
+msgstr "Ce lien n'est plus valable."
+
+msgid "This work order cannot be shown. Please contact us."
+msgstr "Ce bon d'intervention ne peut pas être affiché. Veuillez nous contacter."
+
+msgid "This payment request has been paid. Thank you."
+msgstr "Cette demande de paiement a été payée. Merci."
+
+msgid "This payment request has been cancelled. Do not pay it. If you already paid, please contact us."
+msgstr "Cette demande de paiement a été annulée. Ne la payez pas. Si vous avez déjà payé, veuillez nous contacter."
+
+msgid "Thank you. Your payment is being processed. You will receive a confirmation by email."
+msgstr "Merci. Votre paiement est en cours de traitement. Vous recevrez une confirmation par e-mail."
+
+msgid "The online payment was not completed. You can try again or pay by bank transfer."
+msgstr "Le paiement en ligne n'a pas abouti. Vous pouvez réessayer ou payer par virement."
+
+msgid "Still to pay"
+msgstr "Reste à payer"
+
+msgid "Already received"
+msgstr "Déjà reçu"
+
+msgid "Due date"
+msgstr "Échéance"
+
+msgid "Pay %s online"
+msgstr "Payer %s en ligne"
+
+msgid "Bancontact, payment app or card, via Mollie."
+msgstr "Bancontact, application de paiement ou carte, via Mollie."
+
+msgid "The online payment needs a check by the business. Please contact them before paying again."
+msgstr "Le paiement en ligne doit être vérifié par l'entreprise. Veuillez la contacter avant de payer à nouveau."
+
+msgid "Pay by bank transfer"
+msgstr "Payer par virement"
+
+msgid "Account (IBAN)"
+msgstr "Compte (IBAN)"
+
+msgid "In the name of"
+msgstr "Au nom de"
+
+msgid "Amount"
+msgstr "Montant"
+
+msgid "Structured reference"
+msgstr "Communication structurée"
+
+msgid "Scan with your banking app"
+msgstr "Scannez avec votre application bancaire"
+
+msgid "Account, amount and structured reference are filled in for you. Check them before you confirm."
+msgstr "Le compte, le montant et la communication structurée sont remplis pour vous. Vérifiez-les avant de confirmer."
+
+msgid "Use exactly this structured reference, so we can link your payment. A bank transfer can take one or two working days to arrive."
+msgstr "Utilisez exactement cette communication structurée, afin que nous puissions associer votre paiement. Un virement peut mettre un ou deux jours ouvrables à arriver."
+
+msgid "This is a payment request, not an invoice."
+msgstr "Ceci est une demande de paiement, pas une facture."
+
+msgid "No preference"
+msgstr "Sans préférence"
+
+msgid "Choose"
+msgstr "Choisir"
+
+msgid "No free times on this day."
+msgstr "Aucun créneau libre ce jour-là."
+
+msgid "Loading free times…"
+msgstr "Chargement des créneaux libres…"
+
+msgid "Something went wrong. Please try again."
+msgstr "Une erreur s'est produite. Veuillez réessayer."
+
+msgid "Earlier"
+msgstr "Plus tôt"
+
+msgid "Later"
+msgstr "Plus tard"
+
+msgid "Do you really want to cancel this appointment?"
+msgstr "Voulez-vous vraiment annuler ce rendez-vous ?"
+
+msgid "Move your appointment to %s?"
+msgstr "Déplacer votre rendez-vous au %s ?"
+
+msgid "min"
+msgstr "min"
+
+msgid "At my place"
+msgstr "Chez moi"
+
+msgid "At your place"
+msgstr "Dans l'établissement"
+
+msgid "Full"
+msgstr "Complet"
+
+msgid "This day is fully booked."
+msgstr "Cette journée est complète."
+
+msgid "Join the waitlist"
+msgstr "S'inscrire sur la liste d'attente"
+
+msgid "%d left"
+msgstr "encore %d"
+
+msgid "per person"
+msgstr "par personne"
+
+msgid "%d persons"
+msgstr "%d personnes"
+
+msgid "Any time"
+msgstr "Peu importe"
+
+msgid "Morning"
+msgstr "Matin"
+
+msgid "Afternoon"
+msgstr "Après-midi"
+
+msgid "Evening"
+msgstr "Soir"
+
+msgid "Deposit %s when booking"
+msgstr "Acompte de %s lors de la réservation"
+
+msgid "Book an appointment"
+msgstr "Prendre rendez-vous"
+
+msgid "Online booking is not available at the moment."
+msgstr "La réservation en ligne n'est pas disponible pour le moment."
+
+msgid "Choose a time for your maintenance: %s."
+msgstr "Choisissez un créneau pour votre entretien : %s."
+
+msgid "This planning link is no longer valid. You can still choose a free time below."
+msgstr "Ce lien de planification n'est plus valable. Vous pouvez quand même choisir un créneau libre ci-dessous."
+
+msgid "This waitlist link is no longer valid."
+msgstr "Ce lien de liste d'attente n'est plus valable."
+
+msgid "You are no longer on the waitlist."
+msgstr "Vous n'êtes plus sur la liste d'attente."
+
+msgid "We are holding this place for you until %s."
+msgstr "Nous vous réservons cette place jusqu'à %s."
+
+msgid "You pay %s online when you confirm."
+msgstr "Vous payez %s en ligne lors de la confirmation."
+
+msgid "A place became free! This offer is reserved for you until %s."
+msgstr "Une place s'est libérée ! Cette offre vous est réservée jusqu'à %s."
+
+msgid "You already booked this place. Check your email for the confirmation."
+msgstr "Vous avez déjà réservé cette place. Consultez vos e-mails pour la confirmation."
+
+msgid "This offer has expired. You can still choose another free time below."
+msgstr "Cette offre a expiré. Vous pouvez encore choisir un autre créneau libre ci-dessous."
+
+msgid "Steps"
+msgstr "Étapes"
+
+msgid "Your details"
+msgstr "Vos coordonnées"
+
+msgid "A place is free for you"
+msgstr "Une place est libre pour vous"
+
+msgid "Confirm this place"
+msgstr "Confirmer cette place"
+
+msgid "No thanks, give it to the next person"
+msgstr "Non merci, la donner à la personne suivante"
+
+msgid "Stop all waitlist emails?"
+msgstr "Arrêter tous les e-mails de la liste d'attente ?"
+
+msgid "You will no longer receive waitlist offers for any day or time. You can join a waitlist again later."
+msgstr "Vous ne recevrez plus d'offres de la liste d'attente, pour aucun jour ni aucune heure. Vous pourrez vous réinscrire sur une liste d'attente plus tard."
+
+msgid "Stop all waitlist emails"
+msgstr "Arrêter tous les e-mails de la liste d'attente"
+
+msgid "Leave the waitlist?"
+msgstr "Quitter la liste d'attente ?"
+
+msgid "Remove me from the waitlist"
+msgstr "Me retirer de la liste d'attente"
+
+msgid "Which part of the day suits you?"
+msgstr "Quel moment de la journée vous convient ?"
+
+msgid "Yes, I want to receive waitlist offers again."
+msgstr "Oui, je veux à nouveau recevoir les offres de la liste d'attente."
+
+msgid "Put me on the waitlist"
+msgstr "M'inscrire sur la liste d'attente"
+
+msgid "When a place becomes free, we hold it for you for a short time and email you a link to confirm it. The first person who fits gets the offer."
+msgstr "Quand une place se libère, nous vous la réservons un court instant et vous envoyons par e-mail un lien pour la confirmer. La première personne pour qui cela convient reçoit l'offre."
+
+msgid "You only get offers for this day and part of the day. Every email has a link to stop all waitlist emails."
+msgstr "Vous ne recevez des offres que pour ce jour et ce moment de la journée. Chaque e-mail contient un lien pour arrêter tous les e-mails de la liste d'attente."
+
+msgid "You are on the waitlist"
+msgstr "Vous êtes sur la liste d'attente"
+
+msgid "We will email you as soon as a place becomes free."
+msgstr "Nous vous enverrons un e-mail dès qu'une place se libère."
+
+msgid "With whom?"
+msgstr "Avec qui ?"
+
+msgid "Where?"
+msgstr "Où ?"
+
+msgid "How many persons?"
+msgstr "Combien de personnes ?"
+
+msgid "Fewer"
+msgstr "Moins"
+
+msgid "More"
+msgstr "Plus"
+
+msgid "Day"
+msgstr "Jour"
+
+msgid "Anything we should know? (optional)"
+msgstr "Quelque chose à nous signaler ? (facultatif)"
+
+msgid "Confirm appointment"
+msgstr "Confirmer le rendez-vous"
+
+msgid "We only use your details for this appointment."
+msgstr "Nous utilisons vos coordonnées uniquement pour ce rendez-vous."
+
+msgid "Your appointment is confirmed"
+msgstr "Votre rendez-vous est confirmé"
+
+msgid "You will receive a confirmation by email with a link to change or cancel."
+msgstr "Vous recevrez une confirmation par e-mail avec un lien pour modifier ou annuler."
+
+msgid "View my appointment"
+msgstr "Voir mon rendez-vous"
+
+msgid "Please enable JavaScript to book online, or contact us."
+msgstr "Veuillez activer JavaScript pour réserver en ligne, ou contactez-nous."
+
+msgid "You have been removed from the waitlist."
+msgstr "Vous avez été retiré de la liste d'attente."
+
+msgid "Done. You will not receive any more waitlist emails at this address."
+msgstr "C'est fait. Vous ne recevrez plus d'e-mails de la liste d'attente à cette adresse."
+
+msgid "Welcome! %s knows you are here."
+msgstr "Bienvenue ! %s sait que vous êtes là."
+
+msgid "Open this page with the link from your confirmation email."
+msgstr "Ouvrez cette page avec le lien de votre e-mail de confirmation."
+
+msgid "Reference"
+msgstr "Référence"
+
+msgid "%s paid"
+msgstr "%s payé"
+
+msgid "We are waiting for confirmation of your payment. Refresh this page in a moment."
+msgstr "Nous attendons la confirmation de votre paiement. Actualisez cette page dans un instant."
+
+msgid "I have arrived"
+msgstr "Je suis arrivé"
+
+msgid "You are checked in. We will be with you shortly."
+msgstr "Votre arrivée est enregistrée. Nous sommes à vous dans un instant."
+
+msgid "Add to calendar"
+msgstr "Ajouter au calendrier"
+
+msgid "Choose a new time"
+msgstr "Choisir un nouveau créneau"
+
+msgid "Change time"
+msgstr "Changer de créneau"
+
+msgid "Cancel appointment"
+msgstr "Annuler le rendez-vous"
+
+msgid "Changes are possible up to %d hours before the appointment. Please contact us."
+msgstr "Les modifications sont possibles jusqu'à %d heures avant le rendez-vous. Veuillez nous contacter."
+
+msgid "Welcome! Let us know you have arrived"
+msgstr "Bienvenue ! Signalez-nous votre arrivée"
+
+msgid "Email address or phone number of your booking"
+msgstr "Adresse e-mail ou numéro de téléphone de votre réservation"
+
+msgid "Payments"
+msgstr "Paiements"
+
+msgid "This list could not be loaded. Please try again."
+msgstr "Cette liste n'a pas pu être chargée. Veuillez réessayer."
+
+msgid "New"
+msgstr "Nouveau"
+
+msgid "All recent"
+msgstr "Tous les récents"
+
+msgid "No new requests."
+msgstr "Aucune nouvelle demande."
+
+msgid "A request stays here until the file gets a quote, an appointment or another stage."
+msgstr "Une demande reste ici jusqu'à ce que le dossier reçoive un devis, un rendez-vous ou une autre étape."
+
+msgid "%s ago"
+msgstr "il y a %s"
+
+msgid "Followed up"
+msgstr "Suivi"
+
+msgid "Not followed up yet"
+msgstr "Pas encore suivi"
+
+msgid "Call the customer"
+msgstr "Appeler le client"
+
+msgid "overdue"
+msgstr "en retard"
+
+msgid "Paid or cancelled"
+msgstr "Payé ou annulé"
+
+msgid "No open payment requests."
+msgstr "Aucune demande de paiement ouverte."
+
+msgid "Nothing paid or cancelled in the last 90 days."
+msgstr "Rien de payé ou d'annulé au cours des 90 derniers jours."
+
+msgid "Ask for a payment from a file on the customer card."
+msgstr "Demandez un paiement depuis un dossier sur la fiche client."
+
+msgid "Open the customer"
+msgstr "Ouvrir le client"
+
+msgid "A payment request is not an invoice."
+msgstr "Une demande de paiement n'est pas une facture."
+
+msgid "Payment request"
+msgstr "Demande de paiement"
+
+msgid "%d new request not followed up yet"
+msgid_plural "%d new requests not followed up yet"
+msgstr[0] "%d nouvelle demande pas encore suivie"
+msgstr[1] "%d nouvelles demandes pas encore suivies"
+
+msgid "This service card is no longer valid. Please contact us."
+msgstr "Cette carte de service n'est plus valable. Veuillez nous contacter."
+
+msgid "Thank you. We received your request and will contact you soon."
+msgstr "Merci. Nous avons reçu votre demande et vous contacterons bientôt."
+
+msgid "If this address is known to us, the customer will receive an email with the link to their customer page in a few minutes. It only goes to the email address in our file. Check the spam folder too."
+msgstr "Si cette adresse nous est connue, le client recevra dans quelques minutes un e-mail avec le lien vers son espace client. Il part uniquement à l'adresse e-mail de notre dossier. Vérifiez aussi le dossier des courriers indésirables."
+
+msgid "Last work"
+msgstr "Dernière intervention"
+
+msgid "Next maintenance"
+msgstr "Prochain entretien"
+
+msgid "Ask for maintenance or a repair"
+msgstr "Demander un entretien ou une réparation"
+
+msgid "What can we do for you?"
+msgstr "Que pouvons-nous faire pour vous ?"
+
+msgid "The address of this card is filled in for you."
+msgstr "L'adresse de cette carte est déjà remplie pour vous."
+
+msgid "I agree that my details are used to handle my request."
+msgstr "J'accepte que mes données soient utilisées pour traiter ma demande."
+
+msgid "Send request"
+msgstr "Envoyer la demande"
+
+msgid "Are you the customer?"
+msgstr "Vous êtes le client ?"
+
+msgid "Your customer page shows your quotes, work orders, payment requests and appointments. We only email the link to the email address in our file."
+msgstr "Votre espace client regroupe vos devis, bons d'intervention, demandes de paiement et rendez-vous. Nous envoyons le lien uniquement à l'adresse e-mail de notre dossier."
+
+msgid "Email me my customer page"
+msgstr "M'envoyer mon espace client par e-mail"
+
+msgid "Follow-up planned. You will find it in Today on that day."
+msgstr "Suivi planifié. Vous le trouverez ce jour-là dans Aujourd'hui."
+
+msgid "The customer received the link to their customer page by email."
+msgstr "Le client a reçu par e-mail le lien vers son espace client."
+
+msgid "The customer already received this link."
+msgstr "Le client a déjà reçu ce lien."
+
+msgid "QR service card made. Print it from the file in the management screen."
+msgstr "Carte de service QR créée. Imprimez-la depuis le dossier dans l'écran de gestion."
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d dossier"
+msgstr[1] "%d dossiers"
+
+msgid "Call"
+msgstr "Appeler"
+
+msgid "Route"
+msgstr "Itinéraire"
+
+msgid "What (optional)"
+msgstr "Quoi (facultatif)"
+
+msgid "Call back %s"
+msgstr "Rappeler %s"
+
+msgid "Plan follow-up"
+msgstr "Planifier un suivi"
+
+msgid "Follow up"
+msgstr "Suivre"
+
+msgid "Email the customer the link to their customer page?"
+msgstr "Envoyer au client le lien vers son espace client ?"
+
+msgid "Send link"
+msgstr "Envoyer le lien"
+
+msgid "QR card"
+msgstr "Carte QR"
+
+msgid "This link is no longer valid. Please contact us for a new link."
+msgstr "Ce lien n'est plus valable. Veuillez nous demander un nouveau lien."
+
+msgid "Your customer page"
+msgstr "Votre espace client"
+
+msgid "Please choose a new time."
+msgstr "Veuillez choisir un nouveau créneau."
+
+msgid "Waiting for payment"
+msgstr "En attente de paiement"
+
+msgid "Change or cancel"
+msgstr "Modifier ou annuler"
+
+msgid "%1$s to pay by %2$s"
+msgstr "%1$s à payer avant le %2$s"
+
+msgid "Pay"
+msgstr "Payer"
+
+msgid "%s, paid. Thank you."
+msgstr "%s, payé. Merci."
+
+msgid "View and approve"
+msgstr "Consulter et approuver"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "Extra work: decide"
+msgstr "Travaux supplémentaires : décider"
+
+msgid "Extra work is waiting for your approval."
+msgstr "Des travaux supplémentaires attendent votre accord."
+
+msgid "An appointment has been made."
+msgstr "Un rendez-vous a été pris."
+
+msgid "Next maintenance around %s"
+msgstr "Prochain entretien vers le %s"
+
+msgid "Choose a time"
+msgstr "Choisir un créneau"
+
+msgid "Earlier appointments"
+msgstr "Rendez-vous précédents"
+
+msgid "There is nothing here yet. As soon as we send you a quote, an appointment or a document, you will find it here."
+msgstr "Il n'y a encore rien ici. Dès que nous vous envoyons un devis, un rendez-vous ou un document, vous le trouverez ici."
+
+msgid "Do not share this link: anyone with the link can see these documents."
+msgstr "Ne partagez pas ce lien : toute personne qui a le lien peut voir ces documents."
+
+msgid "What is open"
+msgstr "Ce qui est en cours"
+
+msgid "Nothing to do for you right now."
+msgstr "Rien à faire pour vous en ce moment."
+
+msgid "Put this page on your home screen"
+msgstr "Ajoutez cette page à votre écran d'accueil"
+
+msgid "iPhone: Share › Add to Home Screen. Android: menu ⋮ › Install app or Add to Home screen. You then open your customer page with one tap, like an app."
+msgstr "iPhone : Partager › Sur l'écran d'accueil. Android : menu ⋮ › Installer l'application ou Ajouter à l'écran d'accueil. Vous ouvrez alors votre espace client d'un seul geste, comme une application."
+
+msgid "This link is no longer valid. Open the quote with the link from our most recent email, or contact us."
+msgstr "Ce lien n'est plus valable. Ouvrez le devis avec le lien de notre e-mail le plus récent, ou contactez-nous."
+
+msgid "This quote cannot be shown. Please contact us."
+msgstr "Ce devis ne peut pas être affiché. Veuillez nous contacter."
+
+msgid "VAT %s%%"
+msgstr "TVA %s%%"
+
+msgid "Choose an option to see your total."
+msgstr "Choisissez une formule pour voir votre total."
+
+msgid "Choose one of the options."
+msgstr "Choisissez l'une des formules."
+
+msgid "Tick the box to confirm your approval."
+msgstr "Cochez la case pour confirmer votre accord."
+
+msgid "Tell us briefly why, so we can improve our offer."
+msgstr "Dites-nous brièvement pourquoi, afin que nous puissions améliorer notre offre."
+
+msgid "Show the new version"
+msgstr "Afficher la nouvelle version"
+
+msgid "Do you really want to decline this quote?"
+msgstr "Voulez-vous vraiment refuser ce devis ?"
+
+msgid "For %s"
+msgstr "Pour %s"
+
+msgid "Valid until %s"
+msgstr "Valable jusqu'au %s"
+
+msgid "Thank you, your approval has been recorded"
+msgstr "Merci, votre accord a été enregistré"
+
+msgid "Approved by %1$s on %2$s."
+msgstr "Approuvé par %1$s le %2$s."
+
+msgid "Total incl. VAT: %s"
+msgstr "Total TTC : %s"
+
+msgid "We will contact you to plan the work."
+msgstr "Nous vous contacterons pour planifier les travaux."
+
+msgid "Download the signed quote (PDF)"
+msgstr "Télécharger le devis signé (PDF)"
+
+msgid "You declined this quote on %s. Thank you for letting us know."
+msgstr "Vous avez refusé ce devis le %s. Merci de nous l'avoir fait savoir."
+
+msgid "This quote expired on %s and can no longer be approved online. Please contact us for a new quote."
+msgstr "Ce devis a expiré le %s et ne peut plus être approuvé en ligne. Veuillez nous demander un nouveau devis."
+
+msgid "You approved version %1$d on %2$s. We have changed the quote since then: please review version %3$d and approve it again."
+msgstr "Vous avez approuvé la version %1$d le %2$s. Nous avons modifié le devis depuis : veuillez consulter la version %3$d et l'approuver à nouveau."
+
+msgid "Approve the quote"
+msgstr "Approuver le devis"
+
+msgid "Your signature"
+msgstr "Votre signature"
+
+msgid "Sign with your finger or mouse."
+msgstr "Signez avec le doigt ou la souris."
+
+msgid "I approve this quote with the chosen option and extras."
+msgstr "J'approuve ce devis avec la formule et les options choisies."
+
+msgid "Approve quote"
+msgstr "Approuver le devis"
+
+msgid "Not what you want? Decline this quote"
+msgstr "Ce n'est pas ce que vous voulez ? Refusez ce devis"
+
+msgid "Why do you decline? We use this to improve our offer."
+msgstr "Pourquoi refusez-vous ? Cela nous aide à améliorer notre offre."
+
+msgid "Decline the quote"
+msgstr "Refuser le devis"
+
+msgid "Download as PDF"
+msgstr "Télécharger en PDF"
+
+msgid "Please enable JavaScript to approve the quote online, or contact us."
+msgstr "Veuillez activer JavaScript pour approuver le devis en ligne, ou contactez-nous."
+
+msgid "Amounts per line excl. VAT."
+msgstr "Montants par ligne HT."
+
+msgid "Included in every option"
+msgstr "Inclus dans chaque formule"
+
+msgid "Description of the work"
+msgstr "Description des travaux"
+
+msgid "Choose your option"
+msgstr "Choisissez votre formule"
+
+msgid "Your option"
+msgstr "Votre formule"
+
+msgid "Planning for file %1$s (quote %2$s). The appointment is added to this file."
+msgstr "Planification pour le dossier %1$s (devis %2$s). Le rendez-vous est ajouté à ce dossier."
+
+msgid "My workspace"
+msgstr "Mon espace de travail"
+
+msgid "Log in"
+msgstr "Se connecter"
+
+msgid "Your appointments, work orders and tasks are in the workspace of Zeplanix Flow."
+msgstr "Vos rendez-vous, bons d'intervention et tâches se trouvent dans l'espace de travail de Zeplanix Flow."
+
+msgid "Open the workspace"
+msgstr "Ouvrir l'espace de travail"
+
+msgid "Tell us what you need"
+msgstr "Dites-nous ce dont vous avez besoin"
+
+msgid "Sending…"
+msgstr "Envoi en cours…"
+
+msgid "You can add at most %d files."
+msgstr "Vous pouvez ajouter %d fichiers au maximum."
+
+msgid "Each file can be at most %d MB."
+msgstr "Chaque fichier peut faire %d Mo au maximum."
+
+msgid "Your request could not be sent. Please try again."
+msgstr "Votre demande n'a pas pu être envoyée. Veuillez réessayer."
+
+msgid "Thank you, we received your request."
+msgstr "Merci, nous avons reçu votre demande."
+
+msgid "You will receive a confirmation by email. We will get back to you as soon as possible."
+msgstr "Vous recevrez une confirmation par e-mail. Nous reviendrons vers vous dès que possible."
+
+msgid "Your reference:"
+msgstr "Votre référence :"
+
+msgid "Your request could not be sent. Please check the fields and try again."
+msgstr "Votre demande n'a pas pu être envoyée. Veuillez vérifier les champs et réessayer."
+
+msgid "Website"
+msgstr "Site web"
+
+msgid "Company (optional)"
+msgstr "Entreprise (facultatif)"
+
+msgid "Photos or documents (optional)"
+msgstr "Photos ou documents (facultatif)"
+
+msgid "Add photos"
+msgstr "Ajouter des photos"
+
+msgid "Up to %1$d files, %2$d MB each. JPG, PNG, WEBP or PDF."
+msgstr "Jusqu'à %1$d fichiers de %2$d Mo chacun. JPG, PNG, WEBP ou PDF."
+
+msgid "I agree that my details are used to handle this request."
+msgstr "J'accepte que mes données soient utilisées pour traiter cette demande."
+
+msgid "Workspace"
+msgstr "Espace de travail"
+
+msgid "The user name or password is not correct."
+msgstr "Le nom d'utilisateur ou le mot de passe est incorrect."
+
+msgid "You are logged out."
+msgstr "Vous êtes déconnecté."
+
+msgid "Handled."
+msgstr "Traité."
+
+msgid "Too many failed attempts. Please try again in %d minute."
+msgid_plural "Too many failed attempts. Please try again in %d minutes."
+msgstr[0] "Trop de tentatives échouées. Veuillez réessayer dans %d minute."
+msgstr[1] "Trop de tentatives échouées. Veuillez réessayer dans %d minutes."
+
+msgid "Your work of today, in one place."
+msgstr "Votre travail du jour, au même endroit."
+
+msgid "Only for staff of %s"
+msgstr "Réservé au personnel de %s"
+
+msgid "Email address or user name"
+msgstr "Adresse e-mail ou nom d'utilisateur"
+
+msgid "Password"
+msgstr "Mot de passe"
+
+msgid "Stay logged in on this device"
+msgstr "Rester connecté sur cet appareil"
+
+msgid "Forgot your password?"
+msgstr "Mot de passe oublié ?"
+
+msgid "Back to the website"
+msgstr "Retour au site"
+
+msgid "No access"
+msgstr "Pas d'accès"
+
+msgid "Your account has no access to the workspace. Ask the owner to add you to the team."
+msgstr "Votre compte n'a pas accès à l'espace de travail. Demandez au propriétaire de vous ajouter à l'équipe."
+
+msgid "Log out"
+msgstr "Se déconnecter"
+
+msgid "Main menu"
+msgstr "Menu principal"
+
+msgid "%d new request"
+msgid_plural "%d new requests"
+msgstr[0] "%d nouvelle demande"
+msgstr[1] "%d nouvelles demandes"
+
+msgid "Good morning, %s"
+msgstr "Bonjour, %s"
+
+msgid "Good afternoon, %s"
+msgstr "Bon après-midi, %s"
+
+msgid "Good evening, %s"
+msgstr "Bonsoir, %s"
+
+msgid "Summary"
+msgstr "Résumé"
+
+msgid "today"
+msgstr "aujourd'hui"
+
+msgid "appointment"
+msgid_plural "appointments"
+msgstr[0] "rendez-vous"
+msgstr[1] "rendez-vous"
+
+msgid "Working now · clock running"
+msgstr "En cours · chronomètre en marche"
+
+msgid "%1$d min travel · leave around %2$s"
+msgstr "%1$d min de trajet · partir vers %2$s"
+
+msgid "Next: %s"
+msgstr "Ensuite : %s"
+
+msgid "Nothing left to do today."
+msgstr "Plus rien à faire aujourd'hui."
+
+msgid "%d more task later this week or after."
+msgid_plural "%d more tasks later this week or after."
+msgstr[0] "Encore %d tâche plus tard cette semaine ou après."
+msgstr[1] "Encore %d tâches plus tard cette semaine ou après."
+
+msgid "Open the payment request"
+msgstr "Ouvrir la demande de paiement"
+
+msgid "Owner"
+msgstr "Propriétaire"
+
+msgid "Vehicles (Zeplanix One)"
+msgstr "Véhicules (Zeplanix One)"
+
+msgid "Management (WordPress)"
+msgstr "Gestion (WordPress)"
+
+msgid "Put it on your home screen"
+msgstr "Ajoutez-le à votre écran d'accueil"
+
+msgid "iPhone: Share › Add to Home Screen. Android: menu ⋮ › Install app. The workspace then opens like an app."
+msgstr "iPhone : Partager › Sur l'écran d'accueil. Android : menu ⋮ › Installer l'application. L'espace de travail s'ouvre alors comme une application."
+
+msgctxt "schedule"
+msgid "Now"
+msgstr "Maintenant"
+
+msgid "%1$s · week %2$d"
+msgstr "%1$s · semaine %2$d"
+
+msgid "Whose appointments"
+msgstr "Rendez-vous de qui"
+
+msgid "Only me"
+msgstr "Moi seulement"
+
+msgid "Days of the week"
+msgstr "Jours de la semaine"
+
+msgid "Previous week"
+msgstr "Semaine précédente"
+
+msgid "%d appointment"
+msgid_plural "%d appointments"
+msgstr[0] "%d rendez-vous"
+msgstr[1] "%d rendez-vous"
+
+msgid "%1$d appointment · first at %2$s"
+msgid_plural "%1$d appointments · first at %2$s"
+msgstr[0] "%1$d rendez-vous · à %2$s"
+msgstr[1] "%1$d rendez-vous · premier à %2$s"
+
+msgid "%d min travel"
+msgstr "%d min de trajet"
+
+msgid "Open a work order from an appointment in the schedule."
+msgstr "Ouvrez un bon d'intervention depuis un rendez-vous du planning."
+
+msgid "Navigate"
+msgstr "Naviguer"
+
+msgid "Clock running since %s"
+msgstr "Chronomètre en marche depuis %s"
+
+msgid "Clock stopped · %s recorded"
+msgstr "Chronomètre arrêté · %s enregistré"
+
+msgid "Clock stopped"
+msgstr "Chronomètre arrêté"
+
+msgid "Start"
+msgstr "Démarrer"
+
+msgid "%1$d of %2$d done"
+msgstr "%1$d sur %2$d faits"
+
+msgid "Less"
+msgstr "Moins"
+
+msgid "Material"
+msgstr "Matériel"
+
+msgid "Customer signs for the extra work"
+msgstr "Faire signer le client pour les travaux supplémentaires"
+
+msgid "Not here: send link"
+msgstr "Absent : envoyer le lien"
+
+msgid "The customer approves it first, on your phone or by email."
+msgstr "Le client les approuve d'abord, sur votre téléphone ou par e-mail."
+
+msgid "%1$d · %2$d in the PDF for the customer"
+msgstr "%1$d · %2$d dans le PDF pour le client"
+
+msgid "Take a photo"
+msgstr "Prendre une photo"
+
+msgid "First let the customer decide on the extra work"
+msgstr "Laissez d'abord le client décider des travaux supplémentaires"
+
+msgid "Customer signs and complete"
+msgstr "Faire signer le client et terminer"
+
+msgid "Everything ticked off. Ready for the signature."
+msgstr "Tout est coché. Prêt pour la signature."
+
+msgid "%d line not ticked off yet: it appears as \"not carried out\" on the work order."
+msgid_plural "%d lines not ticked off yet: they appear as \"not carried out\" on the work order."
+msgstr[0] "%d ligne pas encore cochée : elle figure comme « non réalisé » sur le bon d'intervention."
+msgstr[1] "%d lignes pas encore cochées : elles figurent comme « non réalisé » sur le bon d'intervention."
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Customer signs"
+msgstr "Le client signe"
+
+msgid "work"
+msgstr "travaux"
+
+msgid "hours"
+msgstr "heures"
+
+msgid "materials"
+msgstr "matériel"
+
+msgid "photos"
+msgstr "photos"
+
+msgid "extra work"
+msgstr "travaux supplémentaires"
+
+msgid "Carried out, for approval"
+msgstr "Réalisé, pour accord"
+
+msgid "Complete and email the PDF"
+msgstr "Terminer et envoyer le PDF par e-mail"
+
+msgid "The customer receives the work order as a PDF. After that you can no longer change it; a planner can reopen it."
+msgstr "Le client reçoit le bon d'intervention en PDF. Ensuite, vous ne pouvez plus le modifier ; un planificateur peut le rouvrir."
+
+msgid "Extra work: approval"
+msgstr "Travaux supplémentaires : accord du client"
+
+msgid "signed by %s"
+msgstr "signé par %s"
+
+msgid "No email sent: the customer has no valid email address. The PDF is in the file."
+msgstr "Aucun e-mail envoyé : le client n'a pas d'adresse e-mail valide. Le PDF se trouve dans le dossier."
+
+msgid "The email to the customer could not be sent. The PDF is in the file; let the office send it."
+msgstr "L'e-mail au client n'a pas pu être envoyé. Le PDF se trouve dans le dossier ; demandez au bureau de l'envoyer."
+
+msgid "PDF emailed to the customer · %s"
+msgstr "PDF envoyé au client par e-mail · %s"
+
+msgid "PDF emailed to the customer"
+msgstr "PDF envoyé au client par e-mail"
+
+msgid "%1$d h %2$02d min recorded"
+msgstr "%1$d h %2$02d min enregistrées"
+
+msgid "Appointment set to done"
+msgstr "Rendez-vous marqué comme terminé"
+
+msgid "Maintenance followed up · next one by %s"
+msgstr "Entretien suivi · prochain au plus tard le %s"
+
+msgid "Next appointment"
+msgstr "Rendez-vous suivant"
+
+msgid "To Today"
+msgstr "Vers Aujourd'hui"
+
+msgid "View the work order"
+msgstr "Voir le bon d'intervention"
+
+msgid "Reminder for quotes without an answer"
+msgstr "Rappel pour les devis sans réponse"
+
+msgid "Sends the customer a reminder with the link to the quote when there is no answer after the set number of days. Once per version, not for expired quotes."
+msgstr "Envoie au client un rappel avec le lien vers le devis s'il n'y a pas de réponse après le nombre de jours défini. Une fois par version, pas pour les devis expirés."
+
+msgid "Reminder before a quote expires"
+msgstr "Rappel avant l'expiration d'un devis"
+
+msgid "Reminds the customer the set number of days before an unanswered quote expires. Once per version and validity date, at least two days after the previous email about this quote."
+msgstr "Rappelle le client le nombre de jours défini avant qu'un devis sans réponse expire. Une fois par version et date de validité, au moins deux jours après le précédent e-mail concernant ce devis."
+
+msgid "Days before the quote expires"
+msgstr "Jours avant l'expiration du devis"
+
+msgid "Invite to plan after approval"
+msgstr "Inviter à planifier après accord"
+
+msgid "Sends the customer a link to choose a time when the quote is approved but no appointment has been made after the set number of days. Needs the booking page."
+msgstr "Envoie au client un lien pour choisir un créneau lorsque le devis est approuvé mais qu'aucun rendez-vous n'a été pris après le nombre de jours défini. Nécessite la page de réservation."
+
+msgid "Ask for a review"
+msgstr "Demander un avis"
+
+msgid "Asks the customer for a review a few days after the last work order of the file is completed. Once per file. Needs the link to your review page."
+msgstr "Demande un avis au client quelques jours après la fin du dernier bon d'intervention du dossier. Une fois par dossier. Nécessite le lien vers votre page d'avis."
+
+msgid "Invite to plan maintenance"
+msgstr "Inviter à planifier l'entretien"
+
+msgid "Sends the customer a link to plan maintenance, the set number of days before the due date. Once per round, only when no appointment has been made yet. Needs the booking page and a service that can be booked online. Off by default: you approve each email first."
+msgstr "Envoie au client, à l'avance, un lien pour planifier l'entretien. Flow utilise le nombre de jours défini avant la date d'entretien. Une fois par tournée d'entretien, uniquement si aucun rendez-vous n'est encore pris. Vous avez besoin d'une page de réservation et d'un service réservable en ligne. Désactivé par défaut ; vous approuvez d'abord chaque e-mail."
+
+msgid "Days before the due date"
+msgstr "Jours avant la date d'entretien"
+
+msgid "Message ready to send: %s"
+msgstr "Message prêt à envoyer : %s"
+
+msgid "Subject: \"%s\". Check the message and send it, or ignore it."
+msgstr "Objet : « %s ». Vérifiez le message et envoyez-le, ou ignorez-le."
+
+msgid "Check the message and send it, or ignore it."
+msgstr "Vérifiez le message et envoyez-le, ou ignorez-le."
+
+msgid "Sending was interrupted. Check in the file whether the customer received the message; Flow does not send it again by itself."
+msgstr "L'envoi a été interrompu. Vérifiez dans le dossier si le client a reçu le message ; Flow ne le renvoie pas de lui-même."
+
+msgid "You are not allowed to change this task."
+msgstr "Vous n'êtes pas autorisé à modifier cette tâche."
+
+msgid "This task was already handled or changed in the meantime."
+msgstr "Cette tâche a déjà été traitée ou modifiée entre-temps."
+
+msgid "The message could not be sent (no valid email address or the mail server refused it). Contact the customer in another way."
+msgstr "Le message n'a pas pu être envoyé (pas d'adresse e-mail valide ou le serveur de messagerie l'a refusé). Contactez le client autrement."
+
+msgid "Message not sent: %s"
+msgstr "Message non envoyé : %s"
+
+msgid "The file was cancelled."
+msgstr "Le dossier a été annulé."
+
+msgid "An appointment has already been made, or the maintenance plan changed."
+msgstr "Un rendez-vous a déjà été pris, ou le plan d'entretien a changé."
+
+msgid "The customer has no valid email address."
+msgstr "Le client n'a pas d'adresse e-mail valide."
+
+msgid "There is no booking page, or this service cannot be booked online."
+msgstr "Il n'y a pas de page de réservation, ou ce service ne peut pas être réservé en ligne."
+
+msgid "Hello %s,"
+msgstr "Bonjour %s,"
+
+msgid "Hello,"
+msgstr "Bonjour,"
+
+msgid "On %2$s we did this for you: %1$s. The next maintenance is due around %3$s."
+msgstr "Le %2$s, nous avons réalisé ceci pour vous : %1$s. Le prochain entretien est prévu vers le %3$s."
+
+msgid "The next maintenance (%1$s) is due around %2$s."
+msgstr "Le prochain entretien (%1$s) est prévu vers le %2$s."
+
+msgid "Choose a time that suits you. It only takes a minute."
+msgstr "Choisissez le créneau qui vous convient. Cela ne prend qu'une minute."
+
+msgid "Would you rather plan by phone, or is the maintenance no longer needed? Just reply to this email."
+msgstr "Vous préférez planifier par téléphone, ou l'entretien n'est plus nécessaire ? Répondez simplement à cet e-mail."
+
+msgid "Time for maintenance: %s"
+msgstr "C'est l'heure de l'entretien : %s"
+
+msgid "The customer has already decided, or there is a newer version."
+msgstr "Le client a déjà décidé, ou il existe une version plus récente."
+
+msgid "The quote has expired."
+msgstr "Le devis a expiré."
+
+msgid "The customer received an email about this quote less than two days ago."
+msgstr "Le client a reçu un e-mail concernant ce devis il y a moins de deux jours."
+
+msgid "The quote has no customer link."
+msgstr "Le devis n'a pas de lien client."
+
+msgid "An appointment has already been made, or the quote changed."
+msgstr "Un rendez-vous a déjà été pris, ou le devis a changé."
+
+msgid "There is no booking page."
+msgstr "Il n'y a pas de page de réservation."
+
+msgid "Thank you for approving quote %s. You can now choose a time that suits you for the work."
+msgstr "Merci d'avoir approuvé le devis %s. Vous pouvez maintenant choisir vous-même un créneau qui vous convient pour les travaux."
+
+msgid "The link is valid for 7 days. Would you rather plan by phone? Just reply to this email."
+msgstr "Le lien est valable 7 jours. Vous préférez planifier par téléphone ? Répondez simplement à cet e-mail."
+
+msgid "Choose a time for your job (%s)"
+msgstr "Choisissez un créneau pour votre intervention (%s)"
+
+msgid "There is no link to a review page."
+msgstr "Il n'y a pas de lien vers une page d'avis."
+
+msgid "The work in this file is not completed."
+msgstr "Les travaux de ce dossier ne sont pas terminés."
+
+msgid "Thank you for your trust. We have completed the work: %s."
+msgstr "Merci pour votre confiance. Nous avons terminé les travaux : %s."
+
+msgid "Thank you for your trust. We have completed the work."
+msgstr "Merci pour votre confiance. Nous avons terminé les travaux."
+
+msgid "Would you take a minute to share your experience? It helps other customers and helps us a lot."
+msgstr "Prendriez-vous une minute pour partager votre expérience ? Cela aide d'autres clients et nous aide beaucoup."
+
+msgid "Write a review"
+msgstr "Écrire un avis"
+
+msgid "How did we do? %s"
+msgstr "Qu'avez-vous pensé de notre travail ? %s"
+
+msgid "Q%1$d %2$s"
+msgstr "T%1$d %2$s"
+
+msgid "Draft"
+msgstr "Brouillon"
+
+msgid "Awaiting approval"
+msgstr "En attente d'accord"
+
+msgid "Basic"
+msgstr "Essentiel"
+
+msgid "Comfort"
+msgstr "Confort"
+
+msgid "Complete"
+msgstr "Complet"
+
+msgid "pcs"
+msgstr "pcs"
+
+msgid "hrs"
+msgstr "h"
+
+msgid "days"
+msgstr "jours"
+
+msgid "lump sum"
+msgstr "forfait"
+
+msgid "Option %d"
+msgstr "Formule %d"
+
+msgid "One of the chosen extras is not part of this quote."
+msgstr "L'une des options choisies ne fait pas partie de ce devis."
+
+msgid "The change could not be saved. Nothing was changed."
+msgstr "La modification n'a pas pu être enregistrée. Rien n'a été modifié."
+
+msgid "Give the quote a title."
+msgstr "Donnez un titre au devis."
+
+msgid "Add at least one line to the quote."
+msgstr "Ajoutez au moins une ligne au devis."
+
+msgid "Enter a valid-until date."
+msgstr "Saisissez une date de validité."
+
+msgid "The valid-until date is in the past."
+msgstr "La date de validité est dans le passé."
+
+msgid "The total of an option cannot be negative."
+msgstr "Le total d'une formule ne peut pas être négatif."
+
+msgid "Nothing changed since the last version. Change the quote first."
+msgstr "Rien n'a changé depuis la dernière version. Modifiez d'abord le devis."
+
+msgid "The quote could not be sent. Nothing was changed. Please try again."
+msgstr "Le devis n'a pas pu être envoyé. Rien n'a été modifié. Veuillez réessayer."
+
+msgid "This quote is not available yet."
+msgstr "Ce devis n'est pas encore disponible."
+
+msgid "This quote was changed in the meantime. Please review the new version before you decide."
+msgstr "Ce devis a été modifié entre-temps. Veuillez consulter la nouvelle version avant de décider."
+
+msgid "You already approved this version of the quote."
+msgstr "Vous avez déjà approuvé cette version du devis."
+
+msgid "You already declined this version of the quote."
+msgstr "Vous avez déjà refusé cette version du devis."
+
+msgid "This quote cannot be approved online. Please contact us."
+msgstr "Ce devis ne peut pas être approuvé en ligne. Veuillez nous contacter."
+
+msgid "This quote has expired and can no longer be approved. Please contact us for a new quote."
+msgstr "Ce devis a expiré et ne peut plus être approuvé. Veuillez nous demander un nouveau devis."
+
+msgid "A decision was already recorded for this version."
+msgstr "Une décision a déjà été enregistrée pour cette version."
+
+msgid "A short reminder: your quote is valid until %s. After that date we cannot guarantee the prices and planning. Would you like to go ahead? You can approve it online."
+msgstr "Petit rappel : votre devis est valable jusqu'au %s. Après cette date, nous ne pouvons plus garantir les prix ni le planning. Souhaitez-vous donner suite ? Vous pouvez l'approuver en ligne."
+
+msgid "On %s we sent you a quote. Have you had a chance to look at it? If you have any questions, just reply to this email."
+msgstr "Le %s, nous vous avons envoyé un devis. Avez-vous eu l'occasion de le consulter ? Si vous avez des questions, répondez simplement à cet e-mail."
+
+msgid "We have updated your quote. The new version replaces the previous one and needs your approval."
+msgstr "Nous avons mis à jour votre devis. La nouvelle version remplace la précédente et nécessite votre accord."
+
+msgid "Thank you for your request. Here is our quote for: %s."
+msgstr "Merci pour votre demande. Voici notre devis pour : %s."
+
+msgid "You can choose the option that suits you best and approve the quote online."
+msgstr "Vous pouvez choisir la formule qui vous convient le mieux et approuver le devis en ligne."
+
+msgid "This quote is valid until %s."
+msgstr "Ce devis est valable jusqu'au %s."
+
+msgid "View and approve the quote"
+msgstr "Consulter et approuver le devis"
+
+msgid "Your quote %1$s is valid until %2$s"
+msgstr "Votre devis %1$s est valable jusqu'au %2$s"
+
+msgid "Your quote %1$s from %2$s"
+msgstr "Votre devis %1$s de %2$s"
+
+msgid "Option: %s"
+msgstr "Formule : %s"
+
+msgid "Extra: %s"
+msgstr "Option : %s"
+
+msgid "Thank you! We have received your approval of quote %s."
+msgstr "Merci ! Nous avons bien reçu votre accord sur le devis %s."
+
+msgid "Confirmation: quote %s approved"
+msgstr "Confirmation : devis %s approuvé"
+
+msgid "%1$s approved quote %2$s (version %3$d)."
+msgstr "%1$s a approuvé le devis %2$s (version %3$d)."
+
+msgid "Open the quote and plan the work"
+msgstr "Ouvrir le devis et planifier les travaux"
+
+msgid "Quote %1$s approved by %2$s"
+msgstr "Devis %1$s approuvé par %2$s"
+
+msgid "%1$s declined quote %2$s (version %3$d)."
+msgstr "%1$s a refusé le devis %2$s (version %3$d)."
+
+msgid "Reason:"
+msgstr "Motif :"
+
+msgid "Open the quote"
+msgstr "Ouvrir le devis"
+
+msgid "Quote %s declined"
+msgstr "Devis %s refusé"
+
+msgid "The waitlist is not available."
+msgstr "La liste d'attente n'est pas disponible."
+
+msgid "This service cannot be booked online."
+msgstr "Ce service ne peut pas être réservé en ligne."
+
+msgid "Please check the highlighted fields."
+msgstr "Veuillez vérifier les champs signalés."
+
+msgid "There are free times on this day. Please choose one to book directly."
+msgstr "Il reste des créneaux libres ce jour-là. Choisissez-en un pour réserver directement."
+
+msgid "This email address has stopped all waitlist emails. Tick the box to receive offers again."
+msgstr "Cette adresse e-mail a arrêté tous les e-mails de la liste d'attente. Cochez la case pour recevoir à nouveau des offres."
+
+msgid "You are already on the waitlist for this day."
+msgstr "Vous êtes déjà sur la liste d'attente pour ce jour."
+
+msgid "It is very busy right now. Please try again."
+msgstr "Il y a beaucoup de monde en ce moment. Veuillez réessayer."
+
+msgid "Sorry, this place is no longer available. You stay on the waitlist and we will email you when another place becomes free."
+msgstr "Désolé, cette place n'est plus disponible. Vous restez sur la liste d'attente et nous vous enverrons un e-mail dès qu'une autre place se libère."
+
+msgid "%s: no places became free while people were waiting."
+msgstr "%s : aucune place ne s'est libérée pendant que des personnes attendaient."
+
+msgid "%1$s: %2$d place became free while people were waiting, %3$d filled again via the waitlist (%4$d%%)."
+msgid_plural "%1$s: %2$d places became free while people were waiting, %3$d filled again via the waitlist (%4$d%%)."
+msgstr[0] "%1$s : %2$d place s'est libérée pendant que des personnes attendaient, %3$d à nouveau occupée via la liste d'attente (%4$d%%)."
+msgstr[1] "%1$s : %2$d places se sont libérées pendant que des personnes attendaient, %3$d à nouveau occupées via la liste d'attente (%4$d%%)."
+
+msgid "You are on the waitlist for %1$s on %2$s (%3$s). As soon as a place becomes free, we will email you a link to book it."
+msgstr "Vous êtes sur la liste d'attente pour %1$s le %2$s (%3$s). Dès qu'une place se libère, nous vous enverrons par e-mail un lien pour la réserver."
+
+msgid "Good news: a place became free for %1$s on %2$s with %3$s."
+msgstr "Bonne nouvelle : une place s'est libérée pour %1$s le %2$s avec %3$s."
+
+msgid "We are holding this place for you for %1$d minutes, until %2$s. After that, we offer it to the next person."
+msgstr "Nous vous réservons cette place pendant %1$d minutes, jusqu'à %2$s. Ensuite, nous la proposons à la personne suivante."
+
+msgid "A place became free"
+msgstr "Une place s'est libérée"
+
+msgid "Waiting"
+msgstr "En attente"
+
+msgid "Offer sent"
+msgstr "Offre envoyée"
+
+msgid "Booked"
+msgstr "Réservé"
+
+msgid "Did not respond"
+msgstr "Pas de réponse"
+
+msgid "Left the waitlist"
+msgstr "A quitté la liste d'attente"
+
+msgid "Removed"
+msgstr "Retiré"
+
+msgid "Advance payment"
+msgstr "Acompte"
+
+msgid "Partial payment"
+msgstr "Paiement partiel"
+
+msgid "Balance payment"
+msgstr "Solde"
+
+msgid "Paid"
+msgstr "Payé"
+
+msgid "There is no completed work or registered invoice in this file yet. Ask for an advance payment instead."
+msgstr "Ce dossier ne contient encore aucun travail terminé ni facture enregistrée. Demandez plutôt un acompte."
+
+msgid "You are not allowed to do this."
+msgstr "Vous n'êtes pas autorisé à faire cela."
+
+msgid "This file is closed. Reopen the file first."
+msgstr "Ce dossier est clôturé. Rouvrez d'abord le dossier."
+
+msgid "This customer has no valid email address. Add one to the file first."
+msgstr "Ce client n'a pas d'adresse e-mail valide. Ajoutez-en une au dossier d'abord."
+
+msgid "Enter your bank account (IBAN) in Settings, or set up Mollie, before you ask for a payment."
+msgstr "Saisissez votre compte bancaire (IBAN) dans les réglages, ou configurez Mollie, avant de demander un paiement."
+
+msgid "Choose what the payment is for."
+msgstr "Choisissez l'objet du paiement."
+
+msgid "Enter the amount including VAT."
+msgstr "Saisissez le montant TVA comprise."
+
+msgid "Choose a due date from today up to one year ahead."
+msgstr "Choisissez une échéance entre aujourd'hui et dans un an."
+
+msgid "The form has expired. Reload the page and try again."
+msgstr "Le formulaire a expiré. Rechargez la page et réessayez."
+
+msgid "Someone else is changing this file. Please try again."
+msgstr "Quelqu'un d'autre modifie ce dossier. Veuillez réessayer."
+
+msgid "This is more than can still be asked: at most %s, counting what was already received or asked in open requests."
+msgstr "C'est plus que ce qui peut encore être demandé : au maximum %s, en tenant compte de ce qui a déjà été reçu ou demandé dans des demandes ouvertes."
+
+msgid "Payment request not found."
+msgstr "Demande de paiement introuvable."
+
+msgid "This payment request is no longer open."
+msgstr "Cette demande de paiement n'est plus ouverte."
+
+msgid "This message is being sent right now."
+msgstr "Ce message est en cours d'envoi."
+
+msgid "This payment request was sent less than a day ago. Send a reminder later."
+msgstr "Cette demande de paiement a été envoyée il y a moins d'un jour. Envoyez un rappel plus tard."
+
+msgid "The email could not be sent. Check the email address and your mail settings, then send it again."
+msgstr "L'e-mail n'a pas pu être envoyé. Vérifiez l'adresse e-mail et vos réglages de messagerie, puis renvoyez-le."
+
+msgid "Reminder: payment request %1$s from %2$s"
+msgstr "Rappel : demande de paiement %1$s de %2$s"
+
+msgid "Payment request %1$s from %2$s"
+msgstr "Demande de paiement %1$s de %2$s"
+
+msgid "We kindly ask you for a payment: %1$s of %2$s, by %3$s."
+msgstr "Nous vous prions de bien vouloir effectuer un paiement : %1$s de %2$s, avant le %3$s."
+
+msgid "View payment request"
+msgstr "Voir la demande de paiement"
+
+msgid "Or pay by bank transfer:"
+msgstr "Ou payez par virement :"
+
+msgid "Enter the amount that was received."
+msgstr "Saisissez le montant reçu."
+
+msgid "Enter the reference of the bank transaction (from your bank statement)."
+msgstr "Saisissez la référence de la transaction bancaire (de votre extrait de compte)."
+
+msgid "Enter the date of the payment (not in the future)."
+msgstr "Saisissez la date du paiement (pas dans le futur)."
+
+msgid "This bank transaction is already registered. Check the reference."
+msgstr "Cette transaction bancaire est déjà enregistrée. Vérifiez la référence."
+
+msgid "We received your payment of %1$s for %2$s. Thank you."
+msgstr "Nous avons reçu votre paiement de %1$s pour %2$s. Merci."
+
+msgid "Payment received: %s"
+msgstr "Paiement reçu : %s"
+
+msgid "Online payment is not available. Please pay by bank transfer."
+msgstr "Le paiement en ligne n'est pas disponible. Veuillez payer par virement."
+
+msgid "Your payment is being processed. Please do not pay again."
+msgstr "Votre paiement est en cours de traitement. Veuillez ne pas payer à nouveau."
+
+msgid "Your payment is being prepared. Please wait a moment and reload this page."
+msgstr "Votre paiement est en préparation. Patientez un instant et rechargez cette page."
+
+msgid "The online payment could not be started. Please try again in a moment."
+msgstr "Le paiement en ligne n'a pas pu démarrer. Veuillez réessayer dans un instant."
+
+msgid "Online payment is already possible for this request."
+msgstr "Le paiement en ligne est déjà possible pour cette demande."
+
+msgid "Good to know"
+msgstr "Bon à savoir"
+
+msgid "View or change"
+msgstr "Voir ou modifier"
+
+msgid "Your appointment is confirmed (%s)"
+msgstr "Votre rendez-vous est confirmé (%s)"
+
+msgid "Hello %s, your appointment is confirmed. See you soon!"
+msgstr "Bonjour %s, votre rendez-vous est confirmé. À bientôt !"
+
+msgid "New booking: %1$s, %2$s"
+msgstr "Nouvelle réservation : %1$s, %2$s"
+
+msgid "Open the schedule"
+msgstr "Ouvrir le planning"
+
+msgid "Hello %s, this is a reminder of your appointment."
+msgstr "Bonjour %s, ceci est un rappel de votre rendez-vous."
+
+msgid "I will be there"
+msgstr "Je serai là"
+
+msgid "Reminder: your appointment on %s"
+msgstr "Rappel : votre rendez-vous du %s"
+
+msgid "Hello %s, your appointment now takes place at the time below."
+msgstr "Bonjour %s, votre rendez-vous a désormais lieu à l'horaire ci-dessous."
+
+msgid "Hello %s, your appointment has been cancelled."
+msgstr "Bonjour %s, votre rendez-vous a été annulé."
+
+msgid "We are refunding %s. It can take a few working days to arrive."
+msgstr "Nous vous remboursons %s. Il peut s'écouler quelques jours ouvrables avant que le montant arrive sur votre compte."
+
+msgid "Book a new appointment"
+msgstr "Prendre un nouveau rendez-vous"
+
+msgid "Your appointment has been cancelled"
+msgstr "Votre rendez-vous a été annulé"
+
+msgid "Cancelled by the customer: %1$s, %2$s"
+msgstr "Annulé par le client : %1$s, %2$s"
+
+msgid "%1$s has arrived (%2$s)"
+msgstr "%1$s est là (%2$s)"
+
+msgid "Hello %s, unfortunately your appointment below cannot go ahead at this time. We are sorry. Please choose a new time that suits you."
+msgstr "Bonjour %s, votre rendez-vous ci-dessous ne peut malheureusement pas avoir lieu à ce moment. Nous en sommes désolés. Veuillez choisir un nouveau créneau qui vous convient."
+
+msgid "Full name (first name first)"
+msgstr "Nom complet (prénom d'abord)"
+
+msgid "Second phone (mobile)"
+msgstr "Deuxième téléphone (mobile)"
+
+msgid "Street (or street and number)"
+msgstr "Rue (ou rue et numéro)"
+
+msgid "Postcode and city in one column"
+msgstr "Code postal et commune dans une seule colonne"
+
+msgid "New customer"
+msgstr "Nouveau client"
+
+msgid "Possible duplicate: same name and postcode"
+msgstr "Doublon possible : même nom et code postal"
+
+msgid "The file is empty."
+msgstr "Le fichier est vide."
+
+msgid "The file can be at most %d MB. Split it into smaller files."
+msgstr "Le fichier peut faire %d Mo au maximum. Répartissez-le en fichiers plus petits."
+
+msgid "Old Excel files (.xls) cannot be read. In Excel, choose Save as › Excel workbook (.xlsx) or CSV."
+msgstr "Les anciens fichiers Excel (.xls) ne peuvent pas être lus. Dans Excel, choisissez Enregistrer sous › Classeur Excel (.xlsx) ou CSV."
+
+msgid "Only CSV and Excel files (.csv, .xlsx) can be imported."
+msgstr "Seuls les fichiers CSV et Excel (.csv, .xlsx) peuvent être importés."
+
+msgid "This server cannot read Excel files. In Excel, choose Save as › CSV and import that file."
+msgstr "Ce serveur ne peut pas lire les fichiers Excel. Dans Excel, choisissez Enregistrer sous › CSV et importez ce fichier."
+
+msgid "This Excel file could not be read. In Excel, choose Save as › CSV and import that file."
+msgstr "Ce fichier Excel n'a pas pu être lu. Dans Excel, choisissez Enregistrer sous › CSV et importez ce fichier."
+
+msgid "The file has more than %d rows. Split it into smaller files."
+msgstr "Le fichier compte plus de %d lignes. Répartissez-le en fichiers plus petits."
+
+msgid "No rows found. The first row must contain the column names, the customers start on the second row."
+msgstr "Aucune ligne trouvée. La première ligne doit contenir les noms des colonnes, les clients commencent à la deuxième ligne."
+
+msgid "Email from the import (not valid): %s"
+msgstr "E-mail de l'importation (non valide) : %s"
+
+msgid "Second phone: %s"
+msgstr "Deuxième téléphone : %s"
+
+msgid "Phone from the import (too short): %s"
+msgstr "Téléphone de l'importation (trop court) : %s"
+
+msgid "box %s"
+msgstr "boîte %s"
+
+msgid "Only the owner can import customers."
+msgstr "Seul le propriétaire peut importer des clients."
+
+msgid "This form has expired. Reload the page and try again."
+msgstr "Ce formulaire a expiré. Rechargez la page et réessayez."
+
+msgid "The file could not be uploaded."
+msgstr "Le fichier n'a pas pu être téléversé."
+
+msgid "This file was already imported (%s). Nothing was changed. Undo that import first if you want to import it again."
+msgstr "Ce fichier a déjà été importé (%s). Rien n'a été modifié. Retirez d'abord cette importation si vous voulez l'importer à nouveau."
+
+msgid "still busy"
+msgstr "encore en cours"
+
+msgid "The file has too much data. Split it into smaller files."
+msgstr "Le fichier contient trop de données. Répartissez-le en fichiers plus petits."
+
+msgid "The import could not be saved. Please try again."
+msgstr "L'importation n'a pas pu être enregistrée. Veuillez réessayer."
+
+msgid "This import can no longer be changed."
+msgstr "Cette importation ne peut plus être modifiée."
+
+msgid "Link at least one column to a name or a company."
+msgstr "Associez au moins une colonne à un nom ou à une entreprise."
+
+msgid "This import can no longer be started."
+msgstr "Cette importation ne peut plus être lancée."
+
+msgid "This import can no longer be cancelled."
+msgstr "Cette importation ne peut plus être annulée."
+
+msgid "Only a finished import can be undone."
+msgstr "Seule une importation terminée peut être retirée."
+
+msgid "Imported on"
+msgstr "Importé le"
+
+msgid "You are not allowed to change labels."
+msgstr "Vous n'êtes pas autorisé à modifier les étiquettes."
+
+msgid "At most %d labels per customer."
+msgstr "%d étiquettes au maximum par client."
+
+msgid "Write a note first."
+msgstr "Écrivez d'abord une note."
+
+msgid "Choose a date from today, at most one year ahead."
+msgstr "Choisissez une date à partir d'aujourd'hui, au maximum un an à l'avance."
+
+msgid "Active"
+msgstr "Actif"
+
+msgid "Stopped"
+msgstr "Arrêté"
+
+msgid "Maintenance plan not found."
+msgstr "Plan d'entretien introuvable."
+
+msgid "Choose an appointment of this customer."
+msgstr "Choisissez un rendez-vous de ce client."
+
+msgid "This maintenance plan is stopped. Start it again first."
+msgstr "Ce plan d'entretien est arrêté. Redémarrez-le d'abord."
+
+msgid "This appointment is already linked to another maintenance plan."
+msgstr "Ce rendez-vous est déjà lié à un autre plan d'entretien."
+
+msgid "Only an appointment that still goes ahead can be linked."
+msgstr "Seul un rendez-vous qui a encore lieu peut être lié."
+
+msgid "This maintenance plan already has an appointment. Unlink that one first."
+msgstr "Ce plan d'entretien a déjà un rendez-vous. Déliez-le d'abord."
+
+msgid "Choose a date from today up to five years ahead."
+msgstr "Choisissez une date entre aujourd'hui et dans cinq ans."
+
+msgid "Notifications are not available."
+msgstr "Les notifications ne sont pas disponibles."
+
+msgid "This browser sent an unusable subscription. Try again or use another browser."
+msgstr "Ce navigateur a transmis un abonnement inutilisable. Réessayez ou utilisez un autre navigateur."
+
+msgid "This could not be saved. Please try again."
+msgstr "Impossible d'enregistrer. Veuillez réessayer."
+
+msgid "Test notification"
+msgstr "Notification de test"
+
+msgid "Notifications work on this device."
+msgstr "Les notifications fonctionnent sur cet appareil."
+
+msgid "New appointment"
+msgstr "Nouveau rendez-vous"
+
+msgid "New booking"
+msgstr "Nouvelle réservation"
+
+msgid "Appointment taken over by a colleague"
+msgstr "Rendez-vous repris par un collègue"
+
+msgid "New request"
+msgstr "Nouvelle demande"
+
+msgid "Paste the secret address in iCal format (starts with https:// or webcal://)."
+msgstr "Collez l'adresse secrète au format iCal (commence par https:// ou webcal://)."
+
+msgid "The calendar could not be reached. Check the address or try again later."
+msgstr "Le calendrier est injoignable. Vérifiez l'adresse ou réessayez plus tard."
+
+msgid "The calendar answered with code %d. Check the address."
+msgstr "Le calendrier a répondu avec le code %d. Vérifiez l'adresse."
+
+msgid "This address does not return a calendar. Use the secret address in iCal format."
+msgstr "Cette adresse ne renvoie pas de calendrier. Utilisez l'adresse secrète au format iCal."
+
+msgid "The calendar could not be saved. The previous copy is still used."
+msgstr "Le calendrier n'a pas pu être enregistré. La copie précédente est toujours utilisée."
+
+msgid "Enter a name for the service."
+msgstr "Donnez un nom au service."
+
+msgid "A service that is paid online needs a price."
+msgstr "Un service payé en ligne doit avoir un prix."
+
+msgid "The deposit must be more than 0 and not more than the price."
+msgstr "L'acompte doit être supérieur à 0 et ne pas dépasser le prix."
+
+msgid "The service could not be saved."
+msgstr "Le service n'a pas pu être enregistré."
+
+msgid "Quote (draft)"
+msgstr "Devis (brouillon)"
+
+msgid "incl. the lines included in every option"
+msgstr "y compris les lignes incluses dans chaque formule"
+
+msgid "Choose one option. Optional extras are added to the chosen option."
+msgstr "Choisissez une formule. Les options s'ajoutent à la formule choisie."
+
+msgid "You can approve this quote online with the link in our email."
+msgstr "Vous pouvez approuver ce devis en ligne avec le lien de notre e-mail."
+
+msgid "Page %1$s of %2$s"
+msgstr "Page %1$s sur %2$s"
+
+msgid "DRAFT: not sent to the customer"
+msgstr "BROUILLON : non envoyé au client"
+
+msgid "Price excl."
+msgstr "Prix HT"
+
+msgid "Approved online"
+msgstr "Approuvé en ligne"
+
+msgid "Chosen option"
+msgstr "Formule choisie"
+
+msgid "Extras"
+msgstr "Options"
+
+msgid "none"
+msgstr "aucune"
+
+msgid "Signed by"
+msgstr "Signé par"
+
+msgid "Date and time"
+msgstr "Date et heure"
+
+msgid "Fingerprint of the approved version (SHA-256): %s"
+msgstr "Empreinte de la version approuvée (SHA-256) : %s"
+
+msgid "The link could not be made. Nothing was changed. Please try again."
+msgstr "Le lien n'a pas pu être créé. Rien n'a été modifié. Veuillez réessayer."
+
+msgid "The file was changed in the meantime. Nothing was changed. Please try again."
+msgstr "Le dossier a été modifié entre-temps. Rien n'a été modifié. Veuillez réessayer."
+
+msgid "With this link you find your quotes, work orders, payment requests and appointments with us in one place, at any time."
+msgstr "Avec ce lien, vous consultez à tout moment vos devis, bons d'intervention, demandes de paiement et rendez-vous chez nous."
+
+msgid "Open my customer page"
+msgstr "Ouvrir mon espace client"
+
+msgid "Keep this email. Do not share the link: anyone with the link can see these documents. Lost it? Just ask us for a new link."
+msgstr "Conservez cet e-mail. Ne partagez pas le lien : toute personne qui a le lien peut voir ces documents. Lien perdu ? Demandez-nous simplement un nouveau lien."
+
+msgid "Your customer page at %s"
+msgstr "Votre espace client chez %s"
+
+msgid "This document cannot be shown. Please contact us."
+msgstr "Ce document ne peut pas être affiché. Veuillez nous contacter."
+
+msgid "Pay %s"
+msgstr "Payer %s"
+
+msgid "%1$s · by %2$s"
+msgstr "%1$s · avant le %2$s"
+
+msgid "Complete the payment for your appointment"
+msgstr "Finalisez le paiement de votre rendez-vous"
+
+msgid "A quote is waiting for your approval"
+msgstr "Un devis attend votre accord"
+
+msgid "View"
+msgstr "Voir"
+
+msgid "Decide"
+msgstr "Décider"
+
+msgid "Work order (preview)"
+msgstr "Bon d'intervention (aperçu)"
+
+msgid "Work address"
+msgstr "Adresse du chantier"
+
+msgid "Carried out by: %s"
+msgstr "Réalisé par : %s"
+
+msgid "Work carried out"
+msgstr "Travaux réalisés"
+
+msgid "Hours worked (%s)"
+msgstr "Heures travaillées (%s)"
+
+msgid "Approved by %1$s on %2$s (%3$s)."
+msgstr "Approuvé par %1$s le %2$s (%3$s)."
+
+msgid "online via link"
+msgstr "en ligne via un lien"
+
+msgid "signed on site"
+msgstr "signé sur place"
+
+msgid "Extra work declined by the customer (not carried out)"
+msgstr "Travaux supplémentaires refusés par le client (non réalisés)"
+
+msgid "Carried out on another work order"
+msgstr "Réalisé sur un autre bon d'intervention"
+
+msgid "Not carried out"
+msgstr "Non réalisé"
+
+msgid "Follow-up advice"
+msgstr "Conseils de suivi"
+
+msgid "%d photo is kept in the file."
+msgid_plural "%d photos are kept in the file."
+msgstr[0] "%d photo est conservée dans le dossier."
+msgstr[1] "%d photos sont conservées dans le dossier."
+
+msgid "This photo is no longer available."
+msgstr "Cette photo n'est plus disponible."
+
+msgid "This photo cannot be shown in the PDF. It is kept in the file."
+msgstr "Cette photo ne peut pas figurer dans le PDF. Elle est conservée dans le dossier."
+
+msgid "PREVIEW: work order not completed yet"
+msgstr "APERÇU : bon d'intervention pas encore terminé"
+
+msgid "Rate excl."
+msgstr "Taux HT"
+
+msgid "Completed without customer signature"
+msgstr "Terminé sans signature du client"
+
+msgid "The customer was not present when the work was completed."
+msgstr "Le client n'était pas présent à la fin des travaux."
+
+msgid "Signed for completion"
+msgstr "Signé pour exécution"
+
+msgid "Fingerprint of this work order (SHA-256): %s"
+msgstr "Empreinte de ce bon d'intervention (SHA-256) : %s"
+
+msgid "In progress"
+msgstr "En cours"
+
+msgid "Approved"
+msgstr "Approuvé"
+
+msgid "You are not allowed to change this work order."
+msgstr "Vous n'êtes pas autorisé à modifier ce bon d'intervention."
+
+msgid "This work order is completed. Ask the planner to reopen it."
+msgstr "Ce bon d'intervention est terminé. Demandez au planificateur de le rouvrir."
+
+msgid "Work order not found."
+msgstr "Bon d'intervention introuvable."
+
+msgid "%1$d:%2$02d h"
+msgstr "%1$d:%2$02d h"
+
+msgid "Appointment not found."
+msgstr "Rendez-vous introuvable."
+
+msgid "A work order can only be made for a confirmed appointment."
+msgstr "Un bon d'intervention ne peut être créé que pour un rendez-vous confirmé."
+
+msgid "Work order %s is still open. Complete the work order: that also marks the appointment as done."
+msgstr "Le bon d'intervention %s est encore ouvert. Terminez le bon d'intervention : le rendez-vous sera alors aussi marqué comme terminé."
+
+msgid "Work has already been registered on work order %s, so the customer was there."
+msgstr "Des travaux ont déjà été enregistrés sur le bon d'intervention %s : le client était donc bien présent."
+
+msgid "This work order has reached the maximum number of lines."
+msgstr "Ce bon d'intervention a atteint le nombre maximal de lignes."
+
+msgid "Enter the time worked, for example 1:30."
+msgstr "Saisissez le temps travaillé, par exemple 1:30."
+
+msgid "Describe what it is."
+msgstr "Décrivez de quoi il s'agit."
+
+msgid "Enter a quantity, for example 2 or 2,5."
+msgstr "Saisissez une quantité, par exemple 2 ou 2,5."
+
+msgid "Line not found."
+msgstr "Ligne introuvable."
+
+msgid "Someone else is changing this work at the same moment. Please try again."
+msgstr "Quelqu'un d'autre modifie ces travaux au même moment. Veuillez réessayer."
+
+msgid "This work is already ticked off on work order %s."
+msgstr "Ces travaux sont déjà cochés sur le bon d'intervention %s."
+
+msgid "The customer already decided on this extra work. It stays on the work order."
+msgstr "Le client a déjà décidé de ces travaux supplémentaires. Ils restent sur le bon d'intervention."
+
+msgid "Someone else changed this line in the meantime. Check it and try again."
+msgstr "Quelqu'un d'autre a modifié cette ligne entre-temps. Vérifiez-la et réessayez."
+
+msgid "Team member not found."
+msgstr "Membre de l'équipe introuvable."
+
+msgid "At most %d files at once."
+msgstr "%d fichiers au maximum à la fois."
+
+msgid "Photo not found."
+msgstr "Photo introuvable."
+
+msgid "A decision was already recorded for this extra work."
+msgstr "Une décision a déjà été enregistrée pour ces travaux supplémentaires."
+
+msgid "There is no extra work waiting for approval."
+msgstr "Aucun travail supplémentaire n'attend d'accord."
+
+msgid "The extra work was changed in the meantime. Please review it again before you decide."
+msgstr "Les travaux supplémentaires ont été modifiés entre-temps. Veuillez les consulter à nouveau avant de décider."
+
+msgid "During the work (%s) we found extra work that needs your approval before we do it."
+msgstr "Pendant l'intervention (%s), nous avons constaté des travaux supplémentaires qui nécessitent votre accord avant que nous les effectuions."
+
+msgid "View and approve the extra work"
+msgstr "Consulter et approuver les travaux supplémentaires"
+
+msgid "Extra work for your approval (%s)"
+msgstr "Travaux supplémentaires à approuver (%s)"
+
+msgid "Let the customer type their name, or tick that the customer is not present."
+msgstr "Faites saisir son nom au client, ou cochez que le client n'est pas présent."
+
+msgid "The work order could not be completed. Nothing was changed. Please try again."
+msgstr "Le bon d'intervention n'a pas pu être terminé. Rien n'a été modifié. Veuillez réessayer."
+
+msgid "Only a completed work order can be reopened."
+msgstr "Seul un bon d'intervention terminé peut être rouvert."
+
+msgid "Only an open work order can be cancelled."
+msgstr "Seul un bon d'intervention ouvert peut être annulé."
+
+msgid "Thank you. You approved this extra work for work order %s:"
+msgstr "Merci. Vous avez approuvé ces travaux supplémentaires pour le bon d'intervention %s :"
+
+msgid "Confirmation: extra work approved (%s)"
+msgstr "Confirmation : travaux supplémentaires approuvés (%s)"
+
+msgid "%1$s approved the extra work for work order %2$s."
+msgstr "%1$s a approuvé les travaux supplémentaires du bon d'intervention %2$s."
+
+msgid "%1$s declined the extra work for work order %2$s."
+msgstr "%1$s a refusé les travaux supplémentaires du bon d'intervention %2$s."
+
+msgid "Open the work order"
+msgstr "Ouvrir le bon d'intervention"
+
+msgid "Extra work decided (%s)"
+msgstr "Décision sur les travaux supplémentaires (%s)"
+
+msgid "The work is done. Here is the work order %s with everything we did."
+msgstr "Les travaux sont terminés. Voici le bon d'intervention %s avec tout ce que nous avons fait."
+
+msgid "This version %d replaces the previous work order."
+msgstr "Cette version %d remplace le bon d'intervention précédent."
+
+msgid "Your work order %1$s from %2$s"
+msgstr "Votre bon d'intervention %1$s de %2$s"
+
+msgid "Planned"
+msgstr "Planifié"
+
+msgid "Closed"
+msgstr "Clôturé"
+
+msgid "%d work order is not completed or cancelled yet."
+msgid_plural "%d work orders are not completed or cancelled yet."
+msgstr[0] "%d bon d'intervention n'est pas encore terminé ou annulé."
+msgstr[1] "%d bons d'intervention ne sont pas encore terminés ou annulés."
+
+msgid "%d appointment is still planned or waiting for a new time."
+msgid_plural "%d appointments are still planned or waiting for a new time."
+msgstr[0] "%d rendez-vous est encore planifié ou attend un nouveau créneau."
+msgstr[1] "%d rendez-vous sont encore planifiés ou attendent un nouveau créneau."
+
+msgid "%d quote is still waiting for the customer."
+msgid_plural "%d quotes are still waiting for the customer."
+msgstr[0] "%d devis attend encore le client."
+msgstr[1] "%d devis attendent encore le client."
+
+msgid "The payment requests could not be checked."
+msgstr "Les demandes de paiement n'ont pas pu être vérifiées."
+
+msgid "%d payment request is still open. Wait for the payment or cancel the request."
+msgid_plural "%d payment requests are still open. Wait for the payment or cancel the requests."
+msgstr[0] "%d demande de paiement est encore ouverte. Attendez le paiement ou annulez la demande."
+msgstr[1] "%d demandes de paiement sont encore ouvertes. Attendez le paiement ou annulez les demandes."
+
+msgid "Not fully invoiced yet: %s still to invoice. Register the invoice, or mark that this file is not invoiced on purpose."
+msgstr "Pas encore entièrement facturé : reste %s à facturer. Enregistrez la facture, ou indiquez que ce dossier n'est volontairement pas facturé."
+
+msgid "More invoiced than completed (%s too much). Check whether a credit note is needed."
+msgstr "Plus facturé que réalisé (%s de trop). Vérifiez si une note de crédit est nécessaire."
+
+msgid "You are not allowed to close files."
+msgstr "Vous n'êtes pas autorisé à clôturer des dossiers."
+
+msgid "This file is already closed."
+msgstr "Ce dossier est déjà clôturé."
+
+msgid "Only a closed file can be reopened."
+msgstr "Seul un dossier clôturé peut être rouvert."
+
+msgid "Too many requests in a short time. Please wait a few minutes."
+msgstr "Trop de demandes en peu de temps. Veuillez patienter quelques minutes."
+
+msgid "Please enter your name."
+msgstr "Veuillez saisir votre nom."
+
+msgid "Please enter a valid email address."
+msgstr "Veuillez saisir une adresse e-mail valide."
+
+msgid "Please tell us briefly what we can do for you."
+msgstr "Dites-nous brièvement ce que nous pouvons faire pour vous."
+
+msgid "Please agree that we use your details to handle your request."
+msgstr "Veuillez accepter que nous utilisions vos données pour traiter votre demande."
+
+msgid "We received your request (%s)"
+msgstr "Nous avons reçu votre demande (%s)"
+
+msgid "Thank you for your request. We will get back to you as soon as possible."
+msgstr "Merci pour votre demande. Nous reviendrons vers vous dès que possible."
+
+msgid "Your reference: %s"
+msgstr "Votre référence : %s"
+
+msgid "New request %1$s from %2$s"
+msgstr "Nouvelle demande %1$s de %2$s"
+
+msgid "Nothing to invoice"
+msgstr "Rien à facturer"
+
+msgid "Not invoiced"
+msgstr "Non facturé"
+
+msgid "Partly invoiced"
+msgstr "Partiellement facturé"
+
+msgid "Invoiced more than completed"
+msgstr "Plus facturé que réalisé"
+
+msgid "Not invoiced, on purpose"
+msgstr "Volontairement non facturé"
+
+msgid "You are not allowed to change invoicing."
+msgstr "Vous n'êtes pas autorisé à modifier la facturation."
+
+msgid "Enter the number from your accounting software."
+msgstr "Saisissez le numéro de votre logiciel de comptabilité."
+
+msgid "Enter the date of the invoice (not in the future)."
+msgstr "Saisissez la date de la facture (pas dans le futur)."
+
+msgid "This number is already registered. Check the number, or remove the earlier registration first."
+msgstr "Ce numéro est déjà enregistré. Vérifiez le numéro, ou supprimez d'abord l'enregistrement précédent."
+
+msgid "This registration no longer exists."
+msgstr "Cet enregistrement n'existe plus."
+
+msgid "Write briefly why this file is not invoiced."
+msgstr "Écrivez brièvement pourquoi ce dossier n'est pas facturé."
+
+msgid "Choose a date in the future (at most one year ahead)."
+msgstr "Choisissez une date dans le futur (au maximum un an à l'avance)."
+
+msgid "Quantity"
+msgstr "Quantité"
+
+msgid "Unit price excl. VAT"
+msgstr "Prix unitaire HT"
+
+msgid "VAT %"
+msgstr "TVA %"
+
+msgid "Enter a name."
+msgstr "Saisissez un nom."
+
+msgid "Enter a name for the location."
+msgstr "Donnez un nom à l'établissement."
+
+msgid "This appointment does not need a payment."
+msgstr "Ce rendez-vous ne nécessite pas de paiement."
+
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+msgid "The payment could not be started. Please try again."
+msgstr "Le paiement n'a pas pu démarrer. Veuillez réessayer."
+
+msgid "Absence"
+msgstr "Absence"
+
+msgid "Calendar link"
+msgstr "Liaison du calendrier"
+
+msgid "Automation"
+msgstr "Automatisation"
+
+msgid "Added by hand"
+msgstr "Ajouté manuellement"
+
+msgid "Appointment without a team member: %1$s on %2$s"
+msgstr "Rendez-vous sans membre de l'équipe : %1$s le %2$s"
+
+msgid "%s is absent that day. The appointment has no replacement or new time yet."
+msgstr "%s n'est pas disponible ce jour-là. Le rendez-vous n'a pas encore de remplaçant ni de nouveau créneau."
+
+msgid "Quote %s expired without an answer"
+msgstr "Devis %s expiré sans réponse"
+
+msgid "The quote was valid until %s and the customer has not decided. Call the customer, send a new version or close the file."
+msgstr "Le devis était valable jusqu'au %s et le client n'a pas décidé. Appelez le client, envoyez une nouvelle version ou clôturez le dossier."
+
+msgid "Quote %1$s: no answer after %2$d day"
+msgid_plural "Quote %1$s: no answer after %2$d days"
+msgstr[0] "Devis %1$s : pas de réponse après %2$d jour"
+msgstr[1] "Devis %1$s : pas de réponse après %2$d jours"
+
+msgid "Sent on %s. Call the customer or send a reminder."
+msgstr "Envoyé le %s. Appelez le client ou envoyez un rappel."
+
+msgid "Quote %s approved, no appointment yet"
+msgstr "Devis %s approuvé, pas encore de rendez-vous"
+
+msgid "The customer approved on %s. Plan the work so the customer is not left waiting."
+msgstr "Le client a donné son accord le %s. Planifiez les travaux pour que le client n'attende pas."
+
+msgid "Extra work waiting for the customer (%s)"
+msgstr "Travaux supplémentaires en attente du client (%s)"
+
+msgid "%1$d line of extra work has been waiting for approval since %2$s. The work order cannot be completed until the customer decides."
+msgid_plural "%1$d lines of extra work have been waiting for approval since %2$s. The work order cannot be completed until the customer decides."
+msgstr[0] "%1$d ligne de travaux supplémentaires attend un accord depuis le %2$s. Le bon d'intervention ne peut pas être terminé tant que le client n'a pas décidé."
+msgstr[1] "%1$d lignes de travaux supplémentaires attendent un accord depuis le %2$s. Le bon d'intervention ne peut pas être terminé tant que le client n'a pas décidé."
+
+msgid "Work order %s is not completed"
+msgstr "Le bon d'intervention %s n'est pas terminé"
+
+msgid "The appointment was on %s. Complete the work order with the customer's signature, or cancel it."
+msgstr "Le rendez-vous était le %s. Terminez le bon d'intervention avec la signature du client, ou annulez-le."
+
+msgid "Work started on %s. Complete the work order with the customer's signature, or cancel it."
+msgstr "Les travaux ont commencé le %s. Terminez le bon d'intervention avec la signature du client, ou annulez-le."
+
+msgid "The clock is still running on work order %s"
+msgstr "Le chronomètre tourne encore sur le bon d'intervention %s"
+
+msgid "Started on %1$s by %2$s. Stop the clock or correct the hours; a forgotten clock counts at most 16 hours."
+msgstr "Démarré le %1$s par %2$s. Arrêtez le chronomètre ou corrigez les heures ; un chronomètre oublié compte au maximum 16 heures."
+
+msgid "Started on %s. Stop the clock or correct the hours; a forgotten clock counts at most 16 hours."
+msgstr "Démarré le %s. Arrêtez le chronomètre ou corrigez les heures ; un chronomètre oublié compte au maximum 16 heures."
+
+msgid "Refund not done yet: %s"
+msgstr "Remboursement pas encore effectué : %s"
+
+msgid "The appointment was cancelled, but the paid amount has not been refunded. Flow retries every hour for up to 7 days after the payment. Check the payment in Mollie."
+msgstr "Le rendez-vous a été annulé, mais le montant payé n'a pas été remboursé. Flow réessaie toutes les heures, jusqu'à 7 jours après le paiement. Vérifiez le paiement dans Mollie."
+
+msgid "Payment %s needs checking"
+msgstr "Paiement %s à vérifier"
+
+msgid "Mollie reports this payment as paid, but not for the expected %s. Flow did not mark the payment request as paid. Check the payment in Mollie and refund or contact the customer."
+msgstr "Mollie indique ce paiement comme payé, mais pas pour le montant attendu de %s. Flow n'a pas marqué la demande de paiement comme payée. Vérifiez le paiement dans Mollie et remboursez ou contactez le client."
+
+msgid "Mollie reports this payment as paid, but not for the expected %s. Flow did not confirm the appointment. Check the payment in Mollie and refund or contact the customer."
+msgstr "Mollie indique ce paiement comme payé, mais pas pour le montant attendu de %s. Flow n'a pas confirmé le rendez-vous. Vérifiez le paiement dans Mollie et remboursez ou contactez le client."
+
+msgid "Calendar link of %s has a problem"
+msgstr "La liaison du calendrier de %s a un problème"
+
+msgid "Flow uses the last good copy from %s; newer appointments in that calendar are not blocked."
+msgstr "Flow utilise la dernière copie valide du %s ; les rendez-vous plus récents de ce calendrier ne sont pas bloqués."
+
+msgid "Busy times from that calendar are not blocked yet."
+msgstr "Les heures occupées de ce calendrier ne sont pas encore bloquées."
+
+msgid "File %s: more invoiced than completed"
+msgstr "Dossier %s : plus facturé que réalisé"
+
+msgid "File %s is not fully invoiced"
+msgstr "Le dossier %s n'est pas entièrement facturé"
+
+msgid "Invoiced %1$s, but the completed work orders come to %2$s. Check whether a credit note is needed."
+msgstr "Facturé : %1$s, mais les bons d'intervention terminés s'élèvent à %2$s. Vérifiez si une note de crédit est nécessaire."
+
+msgid "%1$s still to invoice for work completed on %2$s. Make the invoice in your accounting software and register its number here, or postpone it on purpose."
+msgstr "Reste %1$s à facturer pour des travaux terminés le %2$s. Établissez la facture dans votre logiciel de comptabilité et enregistrez son numéro ici, ou reportez-la volontairement."
+
+msgid "Payment request %s is overdue"
+msgstr "La demande de paiement %s est en retard"
+
+msgid "%1$s is still unpaid; the due date was %2$s. Send a reminder or contact the customer. A bank transfer can take one or two working days."
+msgstr "%1$s n'est toujours pas payé ; l'échéance était le %2$s. Envoyez un rappel ou contactez le client. Un virement peut mettre un ou deux jours ouvrables à arriver."
+
+msgid "Money received on cancelled payment request %s"
+msgstr "Argent reçu sur la demande de paiement annulée %s"
+
+msgid "%s was received after the request was cancelled. Refund the customer or agree what happens with the money."
+msgstr "%s a été reçu après l'annulation de la demande. Remboursez le client ou convenez de ce qu'il advient de l'argent."
+
+msgid "Too much received on payment request %s"
+msgstr "Trop reçu sur la demande de paiement %s"
+
+msgid "%1$s was received, %2$s was asked (for example paid twice). Refund the difference or deduct it on the invoice."
+msgstr "%1$s reçu, %2$s demandé (par exemple payé deux fois). Remboursez la différence ou déduisez-la sur la facture."
+
+msgid "Online payment for %s needs checking"
+msgstr "Paiement en ligne pour %s à vérifier"
+
+msgid "Starting the online payment gave an unclear answer. Check in Mollie whether the customer paid. If not, allow online payment again in the file."
+msgstr "Le démarrage du paiement en ligne a donné une réponse peu claire. Vérifiez dans Mollie si le client a payé. Sinon, autorisez à nouveau le paiement en ligne dans le dossier."
+
+msgid "Payment request %s was not sent"
+msgstr "La demande de paiement %s n'a pas été envoyée"
+
+msgid "Sending was interrupted. Check whether the customer received the email before you send it again."
+msgstr "L'envoi a été interrompu. Vérifiez si le client a reçu l'e-mail avant de le renvoyer."
+
+msgid "The customer got a link to plan maintenance on %s. Call the customer if no appointment follows."
+msgstr "Le client a reçu le %s un lien pour planifier l'entretien. Appelez le client si aucun rendez-vous ne suit."
+
+msgid "Send the customer the link from the file to plan maintenance, or plan an appointment yourself."
+msgstr "Envoyez au client le lien du dossier pour planifier l'entretien, ou planifiez vous-même un rendez-vous."
+
+msgid "Maintenance due: %1$s (%2$s)"
+msgstr "Entretien à faire : %1$s (%2$s)"
+
+msgid "Last done on %1$s, next maintenance by %2$s."
+msgstr "Dernier entretien le %1$s. Prochain entretien au plus tard le %2$s."
+
+msgid "Next maintenance by %s."
+msgstr "Prochain entretien au plus tard le %s."
+
+msgid "File %s can be closed"
+msgstr "Le dossier %s peut être clôturé"
+
+msgid "All work is completed and invoiced, and nothing is waiting any more. Close the file."
+msgstr "Tous les travaux sont terminés et facturés, et plus rien n'est en attente. Clôturez le dossier."
+
+msgid "Send or ignore this message."
+msgstr "Envoyez ou ignorez ce message."
+
+msgid "Write briefly why this can be ignored."
+msgstr "Écrivez brièvement pourquoi ceci peut être ignoré."
+
+msgid "Choose a moment in the future (at most one year ahead)."
+msgstr "Choisissez un moment dans le futur (au maximum un an à l'avance)."
+
+msgid "A message from an automation cannot be put back."
+msgstr "Un message d'une automatisation ne peut pas être remis."
+
+msgid "Describe the task."
+msgstr "Décrivez la tâche."
+
+msgid "This person has no access to Flow."
+msgstr "Cette personne n'a pas accès à Flow."
+
+msgid "The date is not valid."
+msgstr "La date n'est pas valide."
+
+msgid "Ignored"
+msgstr "Ignoré"
+
+msgid "Solved"
+msgstr "Résolu"
+
+msgid "Awaiting payment"
+msgstr "En attente de paiement"
+
+msgid "Held for a waitlist offer"
+msgstr "Retenu pour une offre de la liste d'attente"
+
+msgid "Confirmed"
+msgstr "Confirmé"
+
+msgid "Needs a new time"
+msgstr "Nouveau créneau nécessaire"
+
+msgid "Sorry, we do not work in this area."
+msgstr "Désolé, nous n'intervenons pas dans cette zone."
+
+msgid "Choose a time."
+msgstr "Choisissez un créneau."
+
+msgid "Someone just booked this time. Please choose another time."
+msgstr "Quelqu'un vient de réserver ce créneau. Veuillez en choisir un autre."
+
+msgid "Your booking could not be saved. Please try again."
+msgstr "Votre réservation n'a pas pu être enregistrée. Veuillez réessayer."
+
+msgid "This appointment can no longer be changed online. Please contact us."
+msgstr "Ce rendez-vous ne peut plus être modifié en ligne. Veuillez nous contacter."
+
+msgid "This time is no longer available. Please choose another time."
+msgstr "Ce créneau n'est plus disponible. Veuillez en choisir un autre."
+
+msgid "This appointment is not active."
+msgstr "Ce rendez-vous n'est pas actif."
+
+msgid "You can check in from one hour before your appointment."
+msgstr "Vous pouvez signaler votre arrivée à partir d'une heure avant votre rendez-vous."
+
+msgid "Enter the email address or phone number you booked with."
+msgstr "Saisissez l'adresse e-mail ou le numéro de téléphone utilisé pour la réservation."
+
+msgid "We could not find an appointment for now. Please tell us at the desk."
+msgstr "Nous ne trouvons pas de rendez-vous pour le moment. Veuillez vous adresser à l'accueil."
+
+msgid "Choose a service."
+msgstr "Choisissez un service."
+
+msgid "Choose a team member."
+msgstr "Choisissez un membre de l'équipe."
+
+msgid "Choose a valid date and time."
+msgstr "Choisissez une date et une heure valides."
+
+msgid "%s does not do this service."
+msgstr "%s ne réalise pas ce service."
+
+msgid "This time is in the past."
+msgstr "Ce créneau est dans le passé."
+
+msgid "Too soon: customers must book at least %d minutes ahead."
+msgstr "Trop tôt : les clients doivent réserver au moins %d minutes à l'avance."
+
+msgid "Too far ahead: customers can book up to %d days ahead."
+msgstr "Trop loin : les clients peuvent réserver jusqu'à %d jours à l'avance."
+
+msgid "%s is absent on this day (sick, leave or closed)."
+msgstr "%s n'est pas disponible ce jour-là (maladie, congé ou fermeture)."
+
+msgid "%s does not work on this day."
+msgstr "%s ne travaille pas ce jour-là."
+
+msgid "Outside the working hours of %1$s (%2$s)."
+msgstr "En dehors des heures de travail de %1$s (%2$s)."
+
+msgid "Not a start time: this service starts every %d minutes from the start of the working hours."
+msgstr "Pas une heure de début : ce service commence toutes les %d minutes à partir du début des heures de travail."
+
+msgid "Existing appointment %1$s–%2$s: %3$s for %4$s (%5$s)."
+msgstr "Rendez-vous existant %1$s–%2$s : %3$s pour %4$s (%5$s)."
+
+msgid "Busy %1$s–%2$s including preparation and clean-up time."
+msgstr "Occupé %1$s–%2$s, temps de préparation et de rangement compris."
+
+msgid "Busy in the external calendar of %1$s: %2$s–%3$s."
+msgstr "Occupé dans le calendrier externe de %1$s : %2$s–%3$s."
+
+msgid "Travel time: %1$d minutes are kept free around the appointment on location %2$s–%3$s."
+msgstr "Temps de trajet : %1$d minutes restent libres autour du rendez-vous sur place %2$s–%3$s."
+
+msgid "The schedule could not be read, so Flow treats this time as busy."
+msgstr "Le planning n'a pas pu être lu ; Flow considère donc ce créneau comme occupé."
+
+msgid "The room or equipment \"%s\" is not in use."
+msgstr "La salle ou l'équipement « %s » n'est pas en service."
+
+msgid "The room or equipment \"%s\" is out of order on this day."
+msgstr "La salle ou l'équipement « %s » est hors service ce jour-là."
+
+msgid "The room or equipment \"%1$s\" is fully in use at this time (%2$d at the same time)."
+msgstr "La salle ou l'équipement « %1$s » est entièrement utilisé à ce moment (%2$d en même temps)."
+
+msgid "All places are taken: %1$d left, %2$d needed."
+msgstr "Toutes les places sont prises : encore %1$d libres, %2$d nécessaires."
+
+msgid "The card could not be made. Nothing was changed. Please try again."
+msgstr "La carte n'a pas pu être créée. Rien n'a été modifié. Veuillez réessayer."
+
+msgid "Service card not found."
+msgstr "Carte de service introuvable."
+
+msgid "Service card: %s"
+msgstr "Carte de service : %s"
+
+msgid "The QR code could not be made. Please try again."
+msgstr "Le code QR n'a pas pu être créé. Veuillez réessayer."
+
+msgid "Scan for maintenance or a repair"
+msgstr "Scannez pour un entretien ou une réparation"
+
+msgid "Customer details"
+msgstr "Coordonnées du client"
+
+msgid "Addresses"
+msgstr "Adresses"
+
+msgid "Notes and labels"
+msgstr "Notes et étiquettes"
+
+msgid "Device or place"
+msgstr "Appareil ou emplacement"
+
+msgid "Switched off"
+msgstr "Désactivée"
+
+msgid "Every (months)"
+msgstr "Tous les (mois)"
+
+msgid "Last done"
+msgstr "Dernier entretien"
+
+msgid "Requests and files"
+msgstr "Demandes et dossiers"
+
+msgid "Attachments"
+msgstr "Pièces jointes"
+
+msgid "Decisions"
+msgstr "Décisions"
+
+msgid "Received"
+msgstr "Reçu"
+
+msgid "Link made on"
+msgstr "Lien créé le"
+
+msgid "Tasks"
+msgstr "Tâches"
+
+msgid "Task"
+msgstr "Tâche"
+
+msgid "Extra work approved"
+msgstr "Travaux supplémentaires approuvés"
+
+msgid "Extra work declined"
+msgstr "Travaux supplémentaires refusés"
+
+msgid "Turned on"
+msgstr "Activé"
+
+msgid "Last delivered"
+msgstr "Dernière remise"
+
+msgid "Task (details erased)"
+msgstr "Tâche (détails effacés)"
+
+msgid "(erased)"
+msgstr "(effacé)"
+
+msgid "Payment records were kept without personal details because of the legal retention period for accounting."
+msgstr "Les paiements ont été conservés sans données personnelles en raison de la durée légale de conservation comptable."
+
+msgid "Quotes were kept without personal details (numbers, lines and amounts only) because of the legal retention period for accounting."
+msgstr "Les devis ont été conservés sans données personnelles (uniquement numéros, lignes et montants) en raison de la durée légale de conservation comptable."
+
+msgid "Work orders were kept without personal details (numbers, lines, hours and amounts only) because of the legal retention period for accounting."
+msgstr "Les bons d'intervention ont été conservés sans données personnelles (uniquement numéros, lignes, heures et montants) en raison de la durée légale de conservation comptable."
+
+msgid "A file could not be uploaded."
+msgstr "Un fichier n'a pas pu être téléversé."
+
+msgid "Only photos (JPG, PNG, WEBP) and PDF files are allowed."
+msgstr "Seuls les photos (JPG, PNG, WEBP) et les fichiers PDF sont autorisés."
+
+msgid "My appointment"
+msgstr "Mon rendez-vous"
+
+msgid "Check in"
+msgstr "Signaler mon arrivée"
+
+msgid "Your quote"
+msgstr "Votre devis"
+
+msgctxt "discard a proposal"
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "%1$d card of %2$s × %3$s mm (cut lines)"
+msgid_plural "%1$d cards of %2$s × %3$s mm (cut lines)"
+msgstr[0] "%1$d carte de %2$s × %3$s mm (traits de coupe)"
+msgstr[1] "%1$d cartes de %2$s × %3$s mm (traits de coupe)"
+
+msgid "%1$d sticker of %2$s × %3$s mm"
+msgid_plural "%1$d stickers of %2$s × %3$s mm"
+msgstr[0] "%1$d autocollant de %2$s × %3$s mm"
+msgstr[1] "%1$d autocollants de %2$s × %3$s mm"
+
+msgid "Stickers (PDF):"
+msgstr "Autocollants (PDF) :"
+
+msgid "Margin per job"
+msgstr "Marge par intervention"
+
+msgid "Budgeted"
+msgstr "Prévu"
+
+msgid "Actual"
+msgstr "Réel"
+
+msgid "Difference"
+msgstr "Écart"
+
+msgid "Revenue excl. VAT"
+msgstr "Chiffre d'affaires HT"
+
+msgid "Cost price"
+msgstr "Prix de revient"
+
+msgid "Margin"
+msgstr "Marge"
+
+msgid "Margin (internal)"
+msgstr "Marge (interne)"
+
+msgid "Budgeted from the approved quote: %s"
+msgstr "Prévu d'après le devis accepté : %s"
+
+msgid "Budgeted: %d quote line has no cost price and counts as 0. Add it in the quote."
+msgid_plural "Budgeted: %d quote lines have no cost price and count as 0. Add them in the quote."
+msgstr[0] "Prévu : %d ligne du devis n'a pas de prix de revient et compte pour 0. Complétez-la dans le devis."
+msgstr[1] "Prévu : %d lignes du devis n'ont pas de prix de revient et comptent pour 0. Complétez-les dans le devis."
+
+msgid "Actual: %d line has no cost price and counts as 0."
+msgid_plural "Actual: %d lines have no cost price and count as 0."
+msgstr[0] "Réel : %d ligne n'a pas de prix de revient et compte pour 0."
+msgstr[1] "Réel : %d lignes n'ont pas de prix de revient et comptent pour 0."
+
+msgid "%d work order is not completed yet: the actual figures can still change."
+msgid_plural "%d work orders are not completed yet: the actual figures can still change."
+msgstr[0] "%d bon d'intervention n'est pas encore clôturé : les chiffres réels peuvent encore changer."
+msgstr[1] "%d bons d'intervention ne sont pas encore clôturés : les chiffres réels peuvent encore changer."
+
+msgid "No approved quote yet: nothing is budgeted."
+msgstr "Pas encore de devis accepté : rien n'est prévu."
+
+msgid "No work order yet: no actual figures yet."
+msgstr "Pas encore de bon d'intervention : aucun chiffre réel pour le moment."
+
+msgid "Only visible to whoever may see cost prices. Cost prices never go to the customer."
+msgstr "Visible uniquement par les personnes autorisées à voir les prix de revient. Les prix de revient ne sont jamais transmis au client."
+
+msgid "* Lines without a cost price count as 0. Cost prices are internal: they never go to the customer."
+msgstr "* Les lignes sans prix de revient comptent pour 0. Les prix de revient sont internes : ils ne sont jamais transmis au client."
+
+msgid "All ticked rooms and equipment must be free at the same time."
+msgstr "Toutes les salles et tous les équipements cochés doivent être libres en même temps."
+
+msgid "%s (not in use)"
+msgstr "%s (non utilisé)"
+
+msgid "Choose at most %d room or piece of equipment."
+msgid_plural "Choose at most %d rooms or pieces of equipment."
+msgstr[0] "Choisissez au maximum %d salle ou équipement."
+msgstr[1] "Choisissez au maximum %d salles ou équipements."
+
+msgid "This room or equipment cannot be chosen."
+msgstr "Cette salle ou cet équipement ne peut pas être choisi."
+
+msgid "Email to tasks"
+msgstr "E-mails vers tâches"
+
+msgid "Available in Flow Pro."
+msgstr "Disponible dans Flow Pro."
+
+msgid "Flow reads one folder of a mailbox and makes a task of every new email from a customer. Use a separate address or folder for Flow (for example a forwarding rule). Flow only reads: it marks nothing as read and moves or deletes nothing. Only emails that arrive after you switch this on count."
+msgstr "Flow lit un dossier d'une boîte mail et crée une tâche pour chaque nouvel e-mail d'un client. Utilisez une adresse ou un dossier distinct pour Flow (par exemple avec une règle de transfert). Flow ne fait que lire : rien n'est marqué comme lu, déplacé ou supprimé. Seuls les e-mails reçus après l'activation comptent."
+
+msgid "Last checked on %s."
+msgstr "Dernière vérification le %s."
+
+msgid "Mail server (IMAP, port 993 with SSL)"
+msgstr "Serveur mail (IMAP, port 993 avec SSL)"
+
+msgid "Port"
+msgstr "Port"
+
+msgid "User name (often the email address)"
+msgstr "Nom d'utilisateur (souvent l'adresse e-mail)"
+
+msgid "Password (leave empty to keep the saved one)"
+msgstr "Mot de passe (laisser vide pour garder celui enregistré)"
+
+msgid "Folder"
+msgstr "Dossier"
+
+msgid "Make tasks from new emails in this folder"
+msgstr "Créer des tâches à partir des nouveaux e-mails de ce dossier"
+
+msgid "Test connection"
+msgstr "Tester la connexion"
+
+msgid "Add an email as a task…"
+msgstr "Ajouter un e-mail comme tâche…"
+
+msgid "Upload the email as an .eml file (in your mail program: save or drag the message), or paste the whole message including the header lines. Adding the same email twice makes only one task."
+msgstr "Chargez l'e-mail sous forme de fichier .eml (dans votre logiciel de messagerie : enregistrez ou glissez le message), ou collez le message entier avec les lignes d'en-tête. Ajouter deux fois le même e-mail ne crée qu'une tâche."
+
+msgid "Email file (.eml)"
+msgstr "Fichier e-mail (.eml)"
+
+msgid "Or paste the message"
+msgstr "Ou collez le message"
+
+msgid "Make a task"
+msgstr "Créer une tâche"
+
+msgid "View email"
+msgstr "Voir l'e-mail"
+
+msgid "From %1$s · %2$s"
+msgstr "De %1$s · %2$s"
+
+msgid "The text of this email was erased (privacy or older than 90 days)."
+msgstr "Le texte de cet e-mail a été effacé (confidentialité ou plus de 90 jours)."
+
+msgid "Shortened: the full email is in your mailbox."
+msgstr "Raccourci : l'e-mail complet se trouve dans votre boîte mail."
+
+msgid "Attachments (not stored in Flow): %s"
+msgstr "Pièces jointes (non enregistrées dans Flow) : %s"
+
+msgid "Make a file of it"
+msgstr "En faire un dossier"
+
+msgid "Connection works: Flow can read this folder."
+msgstr "La connexion fonctionne : Flow peut lire ce dossier."
+
+msgid "The email is now a task."
+msgstr "L'e-mail est maintenant une tâche."
+
+msgid "This email was already added. Nothing new was made."
+msgstr "Cet e-mail avait déjà été ajouté. Rien de nouveau n'a été créé."
+
+msgid "No task: this is an automatic reply, a newsletter or an email from your own business."
+msgstr "Pas de tâche : il s'agit d'une réponse automatique, d'une newsletter ou d'un e-mail de votre propre entreprise."
+
+msgid "Check the mailbox settings"
+msgstr "Vérifier les réglages de la boîte mail"
+
+msgid "Only the owner can change this."
+msgstr "Seul le propriétaire peut modifier ceci."
+
+msgid "Enter the name of the mail server, for example imap.example.com."
+msgstr "Saisissez le nom du serveur mail, par exemple imap.example.com."
+
+msgid "The password could not be stored safely on this server. Ask your web host to turn on OpenSSL in PHP."
+msgstr "Le mot de passe n'a pas pu être enregistré de façon sûre sur ce serveur. Demandez à votre hébergeur d'activer OpenSSL dans PHP."
+
+msgid "Fill in the server, the user name and the password before you switch this on."
+msgstr "Indiquez le serveur, le nom d'utilisateur et le mot de passe avant d'activer cette option."
+
+msgid "This is not an email. Paste the whole message including the header lines, or upload an .eml file."
+msgstr "Ce n'est pas un e-mail. Collez le message entier avec les lignes d'en-tête, ou chargez un fichier .eml."
+
+msgid "Email not found."
+msgstr "E-mail introuvable."
+
+msgid "Someone else is changing this right now. Try again in a moment."
+msgstr "Quelqu'un d'autre modifie ceci en ce moment. Réessayez dans un instant."
+
+msgid "Email from %1$s: %2$s"
+msgstr "E-mail de %1$s : %2$s"
+
+msgid "Email from a new sender (%1$s): %2$s"
+msgstr "E-mail d'un nouvel expéditeur (%1$s) : %2$s"
+
+msgid "Received on %s. Read the email in the task and answer the customer, then mark the task as handled."
+msgstr "Reçu le %s. Lisez l'e-mail dans la tâche et répondez au client, puis marquez la tâche comme traitée."
+
+msgid "Flow does not know %s yet. Make a file of it if it is a customer, or ignore it."
+msgstr "Flow ne connaît pas encore %s. S'il s'agit d'un client, créez-en un dossier. Sinon, vous pouvez ignorer cet e-mail."
+
+msgid "Email did not arrive at %s"
+msgstr "L'e-mail n'est pas arrivé chez %s"
+
+msgid "The mail server returned an email as undeliverable. Check the email address of the customer and contact them in another way."
+msgstr "Le serveur mail a renvoyé un e-mail comme non distribuable. Vérifiez l'adresse e-mail du client et contactez-le autrement."
+
+msgid "Flow cannot read the mailbox for tasks"
+msgstr "Flow ne peut pas lire la boîte mail des tâches"
+
+msgid "Emails received"
+msgstr "E-mails reçus"
+
+msgid "Text"
+msgstr "Texte"
+
+msgid "The mail server did not answer as an IMAP server. Check the server name and the port (IMAP, usually 993)."
+msgstr "Le serveur mail n'a pas répondu comme un serveur IMAP. Vérifiez le nom du serveur et le port (IMAP, en général 993)."
+
+msgid "The connection to the mail server was interrupted or too slow. Flow tries again later."
+msgstr "La connexion au serveur mail a été interrompue ou était trop lente. Flow réessaiera plus tard."
+
+msgid "The mail server refused the user name or password. Check both in the mailbox settings."
+msgstr "Le serveur mail a refusé le nom d'utilisateur ou le mot de passe. Vérifiez ces deux informations dans les réglages de la boîte mail."
+
+msgid "The folder \"%s\" does not exist in this mailbox. Check the folder name in your mail program and copy it into Flow."
+msgstr "Le dossier « %s » n'existe pas dans cette boîte mail. Vérifiez le nom du dossier dans votre logiciel de messagerie et recopiez-le dans Flow."
+
+msgid "The mail server did not answer the search. Flow tries again later."
+msgstr "Le serveur mail n'a pas répondu à la recherche. Flow réessaiera plus tard."
+
+msgid "Flow could not fetch the message from the mail server and tries again later."
+msgstr "Flow n'a pas pu récupérer le message sur le serveur mail et réessaiera plus tard."
+
+msgid "%1$d email in this conversation, the last one on %2$s."
+msgid_plural "%1$d emails in this conversation, the last one on %2$s."
+msgstr[0] "%1$d e-mail dans cette conversation, le dernier le %2$s."
+msgstr[1] "%1$d e-mails dans cette conversation, le dernier le %2$s."
+
+msgid "Flow cannot find the mail server %s. Check the server name."
+msgstr "Flow ne trouve pas le serveur mail %s. Vérifiez le nom du serveur."
+
+msgid "The mail server %s did not show a valid security certificate for this name. Use the IMAP server name (with SSL) that your mail provider gives."
+msgstr "Le serveur mail %s n'a pas présenté de certificat de sécurité valide pour ce nom. Utilisez le nom du serveur IMAP (avec SSL) indiqué par votre fournisseur de messagerie."
+
+msgid "Could not connect to %1$s on port %2$d. Check the server name and the port (usually 993)."
+msgstr "Impossible de se connecter à %1$s sur le port %2$d. Vérifiez le nom du serveur et le port (en général 993)."
+
+msgid "Hello %1$s,\n\nUnfortunately your appointment on %2$s cannot go ahead because equipment we need is out of order. We are sorry. Please choose a new time that suits you with the button below."
+msgstr "Bonjour %1$s,\n\nMalheureusement, votre rendez-vous du %2$s ne peut pas avoir lieu car un équipement dont nous avons besoin est hors service. Nous en sommes désolés. Veuillez choisir un nouveau créneau qui vous convient avec le bouton ci-dessous."
+
+msgid "Out of order today. Appointments of today that need it are listed in Today."
+msgstr "Hors service aujourd'hui. Les rendez-vous du jour qui en ont besoin figurent dans Aujourd'hui."
+
+msgid "Back in use. Customers can book it again today."
+msgstr "De nouveau en service. Les clients peuvent à nouveau le réserver aujourd'hui."
+
+msgid "Back in use"
+msgstr "De nouveau en service"
+
+msgid "This room or equipment no longer exists."
+msgstr "Cette salle ou cet équipement n'existe plus."
+
+msgid "%s is also out of order that day."
+msgid_plural "%s are also out of order that day."
+msgstr[0] "%s est aussi hors service ce jour-là."
+msgstr[1] "%s sont aussi hors service ce jour-là."
+
+msgid "%s is out of order that day. Ask the customer to choose a new time, or ignore this with a reason if the work can go ahead (for example with a spare)."
+msgid_plural "%s are out of order that day. Ask the customer to choose a new time, or ignore this with a reason if the work can go ahead (for example with a spare)."
+msgstr[0] "%s est hors service ce jour-là. Demandez au client de choisir un nouveau créneau, ou ignorez ceci avec une raison si le travail peut quand même avoir lieu (par exemple avec un appareil de réserve)."
+msgstr[1] "%s sont hors service ce jour-là. Demandez au client de choisir un nouveau créneau, ou ignorez ceci avec une raison si le travail peut quand même avoir lieu (par exemple avec un appareil de réserve)."
+
+msgid "%1$s out of order: %2$s on %3$s"
+msgstr "%1$s hors service : %2$s le %3$s"
+
+msgid "Hello %1$s,\n\nUnfortunately %2$s cannot be there for your appointment on %3$s, and equipment we need is out of order that day. We have planned you on %4$s with %5$s instead. Does this not suit you? Use the button below to choose another time.\n\nWe are sorry for the change."
+msgstr "Bonjour %1$s,\n\nMalheureusement, %2$s ne sera pas disponible pour votre rendez-vous du %3$s, et un équipement dont nous avons besoin est hors service ce jour-là. Nous vous avons planifié à la place le %4$s avec %5$s. Cela ne vous convient pas ? Choisissez un autre créneau avec le bouton ci-dessous.\n\nNous sommes désolés pour ce changement."
+
+msgid "Hello %1$s,\n\nUnfortunately your appointment on %2$s cannot go ahead because %3$s is absent and equipment we need is out of order. We are sorry. Please choose a new time that suits you with the button below."
+msgstr "Bonjour %1$s,\n\nMalheureusement, votre rendez-vous du %2$s ne peut pas avoir lieu car %3$s n'est pas disponible et un équipement dont nous avons besoin est hors service. Nous en sommes désolés. Veuillez choisir un nouveau créneau qui vous convient avec le bouton ci-dessous."
+
+msgid "The customer unsubscribed from review requests."
+msgstr "Le client s’est désinscrit des demandes d’avis."
+
+msgid "Rather not receive these emails?"
+msgstr "Vous ne souhaitez plus recevoir ces e-mails ?"
+
+msgid "Stop review requests"
+msgstr "Ne plus recevoir de demandes d’avis"
+
+msgid "Do you no longer want to receive emails asking for a review?"
+msgstr "Vous ne souhaitez plus recevoir d’e-mails vous demandant un avis ?"
+
+msgid "Other emails about your appointments, quotes and work orders keep coming."
+msgstr "Vous continuerez à recevoir les autres e-mails concernant vos rendez-vous, devis et bons d'intervention."
+
+msgid "Review requests"
+msgstr "Demandes d’avis"
+
+msgid "Done. We will not ask you for a review again."
+msgstr "C’est fait. Nous ne vous demanderons plus d’avis."
+
+msgid "No review requests"
+msgstr "Pas de demandes d’avis"
+
+msgid "Since %s. Applies to every customer with this email address."
+msgstr "Depuis le %s. S’applique à chaque client ayant cette adresse e-mail."
+
+msgid "Review requests setting saved."
+msgstr "Réglage des demandes d’avis enregistré."

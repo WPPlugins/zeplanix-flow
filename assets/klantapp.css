@@ -1,0 +1,226 @@
+/* Zeplanix Flow 0.15.0 – klantapp light: de klantomgeving als app op het beginscherm. Alleen geladen bij een geldige
+   klantlink. Werkt zonder JavaScript; geen service worker. */
+.zfc-app-body {
+	padding: max(14px, env(safe-area-inset-top)) 14px max(48px, env(safe-area-inset-bottom));
+}
+.zfc-app {
+	--zfc-card: #fff;
+	--zfc-r: 18px;
+}
+.zfc-top {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0 0 18px;
+}
+.zfc-logo,
+.zfc-mono {
+	flex: none;
+	width: 44px;
+	height: 44px;
+	border-radius: 12px;
+	object-fit: contain;
+	background: var(--zfc-card);
+	border: 1px solid var(--zf-line);
+}
+.zfc-mono {
+	display: grid;
+	place-items: center;
+	background: var(--zf-acc);
+	border-color: transparent;
+	color: var(--zf-acc-ink);
+	font-weight: 700;
+	font-size: 16px;
+	letter-spacing: 0.02em;
+}
+.zfc-top-txt {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	line-height: 1.25;
+}
+.zfc-top-txt b {
+	font-size: 17px;
+	overflow-wrap: anywhere;
+}
+.zfc-top-txt small {
+	color: var(--zf-mute);
+	font-size: 13px;
+}
+.zfc-app .zfq-head {
+	margin-bottom: 14px;
+}
+
+/* Wat staat er open */
+.zfc-open {
+	margin: 0 0 14px;
+	padding: 16px;
+	border-radius: var(--zfc-r);
+	background: var(--zfc-card);
+	border: 1px solid var(--zf-line);
+	box-shadow: 0 1px 2px rgba(23, 32, 29, 0.05);
+}
+.zfc-open h3 {
+	margin: 0 0 10px;
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--zf-mute);
+}
+.zfc-open-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.zfc-open-list li {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 10px 12px;
+	align-items: center;
+	padding: 12px 0;
+	border-top: 1px solid var(--zf-line);
+}
+.zfc-open-list li:first-child {
+	border-top: 0;
+	padding-top: 2px;
+}
+.zfc-open-list .zfc-strong {
+	grid-column: 2;
+	justify-self: start;
+	min-height: 44px;
+	display: inline-flex;
+	align-items: center;
+	padding: 0 20px;
+	font-size: 15px;
+}
+.zfc-ico {
+	display: grid;
+	place-items: center;
+	width: 38px;
+	height: 38px;
+	border-radius: 12px;
+	background: color-mix(in srgb, var(--zf-acc) 12%, #fff);
+	color: var(--zf-acc);
+	align-self: start;
+}
+.zfc-open-txt {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	line-height: 1.3;
+}
+.zfc-open-txt b {
+	font-size: 16px;
+	overflow-wrap: anywhere;
+}
+.zfc-open-txt small {
+	color: var(--zf-mute);
+	font-size: 14px;
+	overflow-wrap: anywhere;
+}
+.zfc-allok {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 0;
+	font-weight: 600;
+	color: var(--zf-acc);
+}
+.zfc-allok svg {
+	flex: none;
+}
+
+/* Contact met één tik */
+.zfc-contact {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+	gap: 10px;
+	margin: 0 0 18px;
+}
+.zfc-cbtn {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	min-height: 56px;
+	padding: 10px 14px;
+	border-radius: var(--zfc-r);
+	background: var(--zfc-card);
+	border: 1px solid var(--zf-line);
+	color: var(--zf-ink);
+	text-decoration: none;
+}
+.zfc-cbtn svg {
+	flex: none;
+	color: var(--zf-acc);
+}
+.zfc-cbtn span {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	line-height: 1.25;
+}
+.zfc-cbtn small {
+	color: var(--zf-mute);
+	font-size: 13px;
+	overflow-wrap: anywhere;
+}
+.zfc-cbtn:focus-visible,
+.zfc-open-list a:focus-visible,
+.zfc-faq summary:focus-visible {
+	outline: 3px solid color-mix(in srgb, var(--zf-acc) 55%, #fff);
+	outline-offset: 2px;
+}
+
+/* Veelgestelde vragen */
+.zfc-faq details {
+	border-top: 1px solid var(--zf-line);
+}
+.zfc-faq details:last-child {
+	border-bottom: 1px solid var(--zf-line);
+}
+.zfc-faq summary {
+	-webkit-tap-highlight-color: transparent;
+	cursor: pointer;
+	padding: 13px 28px 13px 0;
+	font-weight: 600;
+	list-style: none;
+	position: relative;
+}
+.zfc-faq summary::-webkit-details-marker {
+	display: none;
+}
+.zfc-faq summary::after {
+	content: "+";
+	position: absolute;
+	right: 4px;
+	top: 10px;
+	font-size: 20px;
+	color: var(--zf-mute);
+}
+.zfc-faq details[open] summary::after {
+	content: "−";
+}
+.zfc-faq details p {
+	margin: 0 0 14px;
+	color: var(--zf-ink);
+}
+
+/* Op het beginscherm: verborgen zodra de pagina als app open staat. */
+.zfc-tip {
+	margin: 18px 0 0;
+	padding: 14px 16px;
+	border-radius: var(--zfc-r);
+	background: var(--zfc-card);
+	border: 1px dashed var(--zf-line);
+	font-size: 14px;
+}
+.zfc-tip p {
+	margin: 4px 0 0;
+	color: var(--zf-mute);
+}
+@media (display-mode: standalone) {
+	.zfc-tip {
+		display: none;
+	}
+}

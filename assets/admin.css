@@ -1,0 +1,621 @@
+/* Zeplanix Flow – beheer. Eigen identiteit: groen (#0E7C66, contrast 5:1 met wit; One = blauw, Estate = goud), rustig en licht. */
+.zfa {
+	--zfa-acc: #0e7c66;
+	--zfa-acc-soft: #e3f4ef;
+	--zfa-ink: #15201d;
+	--zfa-mute: #66736f;
+	--zfa-line: #e3e8e6;
+	--zfa-bg: #f6f8f7;
+	--zfa-card: #fff;
+	--zfa-r: 16px;
+	--zfa-shadow: 0 1px 2px rgba(10, 30, 25, 0.04), 0 10px 28px -16px rgba(10, 30, 25, 0.18);
+	max-width: 1280px;
+	color: var(--zfa-ink);
+	font: 14px/1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+.zfa h1 {
+	margin: 0;
+	padding: 0;
+	font-size: 28px;
+	line-height: 1.15;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+}
+.zfa h2 {
+	margin: 0 0 12px;
+	font-size: 15px;
+	font-weight: 650;
+}
+.zfa-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: 16px;
+	margin: 18px 0 20px;
+}
+.zfa-eyebrow {
+	margin: 0 0 4px;
+	color: var(--zfa-acc);
+	font-weight: 700;
+	letter-spacing: 0.02em;
+}
+.zfa-sub {
+	margin: 6px 0 0;
+	color: var(--zfa-mute);
+	font-size: 15px;
+}
+.zfa-back {
+	display: inline-block;
+	margin-top: 14px;
+	color: var(--zfa-mute);
+	text-decoration: none;
+}
+.zfa-back:hover {
+	color: var(--zfa-acc);
+}
+.zfa-search {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+.zfa-search input[type='search'],
+.zfa-search select {
+	min-height: 40px;
+	padding: 0 14px;
+	border: 1px solid var(--zfa-line);
+	border-radius: 999px;
+	background: #fff;
+}
+.zfa-search input[type='search'] {
+	width: min(340px, 70vw);
+}
+.zfa-btn {
+	min-height: 40px;
+	padding: 0 18px;
+	border: 0;
+	border-radius: 999px;
+	background: var(--zfa-acc);
+	color: #fff;
+	font-weight: 600;
+	cursor: pointer;
+}
+.zfa-btn:hover {
+	filter: brightness(1.08);
+}
+.zfa-card {
+	background: var(--zfa-card);
+	border: 1px solid var(--zfa-line);
+	border-radius: var(--zfa-r);
+	box-shadow: var(--zfa-shadow);
+	padding: 20px 22px;
+}
+.zfa-table-wrap {
+	padding: 0;
+	overflow-x: auto;
+}
+.zfa-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+.zfa-table th {
+	padding: 12px 18px;
+	border-bottom: 1px solid var(--zfa-line);
+	color: var(--zfa-mute);
+	font-size: 12px;
+	font-weight: 600;
+	text-align: left;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+.zfa-table td {
+	padding: 14px 18px;
+	border-bottom: 1px solid var(--zfa-line);
+	vertical-align: top;
+}
+.zfa-table tr:last-child td {
+	border-bottom: 0;
+}
+.zfa-table tbody tr:hover {
+	background: #fafcfb;
+}
+.zfa-table td small {
+	display: block;
+	color: var(--zfa-mute);
+}
+.zfa-num {
+	color: var(--zfa-acc);
+	font-weight: 700;
+	text-decoration: none;
+}
+.zfa-pill {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 999px;
+	background: #eef1f0;
+	color: var(--zfa-ink);
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+.zfa-big {
+	padding: 7px 14px;
+	font-size: 13px;
+}
+.zfa-stage-new {
+	background: var(--zfa-acc-soft);
+	color: var(--zfa-acc);
+}
+.zfa-stage-quote {
+	background: #f1e9ff;
+	color: #5b21b6;
+}
+.zfa-stage-planned,
+.zfa-stage-in_work {
+	background: #e7efff;
+	color: #2848a8;
+}
+.zfa-stage-done {
+	background: #e6f6ea;
+	color: #1d7a35;
+}
+.zfa-stage-cancelled {
+	background: #fdecec;
+	color: #b3261e;
+}
+.zfa-warn {
+	background: #fff7cc;
+	color: #6b5200;
+}
+.zfa-note {
+	margin: 0 0 16px;
+	padding: 12px 16px;
+	border-radius: 12px;
+}
+.zfa-note a {
+	font-weight: 700;
+	color: inherit;
+}
+.zfa-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 16px;
+}
+.zfa-wide {
+	grid-column: span 2;
+}
+@media (max-width: 1100px) {
+	.zfa-grid {
+		grid-template-columns: 1fr;
+	}
+	.zfa-wide {
+		grid-column: auto;
+	}
+}
+.zfa-dl {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 8px 14px;
+	margin: 0;
+}
+.zfa-dl dt {
+	color: var(--zfa-mute);
+}
+.zfa-dl dd {
+	margin: 0;
+	word-break: break-word;
+}
+.zfa-dl a {
+	color: var(--zfa-acc);
+}
+.zfa-meta {
+	margin: 0 0 6px;
+	color: var(--zfa-mute);
+	font-size: 12px;
+}
+.zfa-message {
+	padding: 14px 16px;
+	border-radius: 12px;
+	background: var(--zfa-bg);
+	font-size: 15px;
+}
+.zfa-files {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin: 14px 0 0;
+	padding: 0;
+	list-style: none;
+}
+.zfa-files a {
+	display: block;
+	width: 96px;
+	height: 96px;
+	border-radius: 12px;
+	overflow: hidden;
+	background: var(--zfa-bg);
+}
+.zfa-files img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+.zfa-doc {
+	display: grid;
+	place-items: center;
+	height: 100%;
+	color: var(--zfa-mute);
+	font-weight: 700;
+}
+.zfa-timeline {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.zfa-timeline li {
+	position: relative;
+	padding: 0 0 12px 18px;
+}
+.zfa-timeline li::before {
+	content: '';
+	position: absolute;
+	top: 7px;
+	left: 0;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: var(--zfa-acc);
+}
+.zfa-timeline small {
+	display: block;
+	color: var(--zfa-mute);
+}
+.zfa-empty {
+	padding: 48px 24px;
+	border: 1px dashed var(--zfa-line);
+	border-radius: var(--zfa-r);
+	background: #fff;
+	text-align: center;
+}
+.zfa-empty code {
+	padding: 2px 8px;
+	border-radius: 6px;
+	background: var(--zfa-acc-soft);
+	color: var(--zfa-acc);
+}
+.zfa-pages {
+	margin-top: 14px;
+}
+
+/* Huisstijlbalk (familie One/Estate, eigen accent). */
+.zfa-bar {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 14px 20px 0 2px;
+	padding: 12px 18px;
+	border-radius: 12px;
+	background: #0a0d0c;
+	color: #fff;
+}
+.zfa-bar img {
+	display: block;
+	height: 28px;
+	width: auto;
+}
+.zfa-bar em {
+	padding: 4px 10px;
+	border-radius: 99px;
+	background: linear-gradient(90deg, #0b6e5b, #1fae8c);
+	color: #fff;
+	font: 800 10px/1 -apple-system, Segoe UI, Arial, sans-serif;
+	font-style: normal;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+.zfa-bar small {
+	margin-left: auto;
+	color: #8a918f;
+	font-size: 12px;
+}
+@media (max-width: 782px) {
+	.zfa-bar {
+		margin: 56px 10px 0 0;
+	}
+	.zfa-bar img {
+		max-width: 52vw;
+		height: auto;
+	}
+}
+.zfa-form .zfa-card {
+	max-width: 720px;
+	margin-bottom: 16px;
+}
+.zfa-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin: 0 0 14px;
+}
+.zfa-field > span {
+	color: var(--zfa-mute);
+	font-weight: 600;
+}
+.zfa-field input,
+.zfa-field select {
+	max-width: 420px;
+	min-height: 40px;
+	padding: 0 12px;
+	border: 1px solid var(--zfa-line);
+	border-radius: 10px;
+}
+.zfa-check {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 10px;
+	align-items: start;
+}
+.zfa-check input {
+	margin-top: 3px;
+	accent-color: var(--zfa-acc);
+}
+.zfa-ok {
+	background: var(--zfa-acc-soft);
+	color: var(--zfa-acc);
+	font-weight: 600;
+}
+/* Boeken (M3) */
+.zfa-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.zfa-hours th { text-align: left; font-weight: 600; padding: 4px 10px 4px 0; }
+.zfa-hours td { padding: 3px 8px 3px 0; white-space: nowrap; }
+.zfa-hours input[type=time] { width: 7.5em; }
+.zfa fieldset.zfa-field { border: 0; padding: 0; margin: 0 0 14px; }
+.zfa fieldset.zfa-field legend { font-weight: 600; margin-bottom: 6px; }
+.zfa-st-confirmed { background: #e3f4ef; color: #0e7c66; }
+.zfa-st-in { background: #0e7c66; color: #fff; }
+.zfa-st-cancelled, .zfa-st-expired, .zfa-st-no_show { background: #fbeaea; color: #b4232a; }
+.zfa-st-needs_reschedule, .zfa-st-pending_payment { background: #fff4e0; color: #8a5300; }
+.zfa-st-done { background: #eceff1; color: #37474f; }
+.zfa-affected { border-top: 1px solid #e3e7e5; padding: 8px 0; }
+.zfa-table td form { margin: 2px 0; }
+@media (max-width: 782px) { .zfa-row { grid-template-columns: 1fr; } }
+.zfa-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 16px; align-items: start; }
+.zfa-split > * { min-width: 0; }
+@media (max-width: 1100px) { .zfa-split { grid-template-columns: 1fr; } }
+.zfa-row .zfa-field input, .zfa-row .zfa-field select { max-width: none; width: 100%; min-width: 0; }
+.zfa-field textarea { border: 1px solid var(--zfa-line); border-radius: 10px; padding: 8px 12px; max-width: 100%; }
+.zfa-field .zfa-check input, .zfa-check input[type=checkbox] { min-height: 0; width: auto; height: auto; padding: 0; border-radius: 4px; max-width: none; }
+a.zfa-btn { display: inline-flex; align-items: center; color: #fff; text-decoration: none; } /* ook binnen .zfa-note (die zet links op color: inherit) */
+a.zfa-btn:focus { box-shadow: 0 0 0 3px rgba(14, 124, 102, .3); }
+.zfa-hours input[type=time] { width: 6.8em; min-height: 34px; padding: 0 6px; }
+.zfa-hours td { padding-right: 4px; }
+.zfa-table td .zfa-btn.zfa-sub { min-height: 30px; padding: 0 10px; font-size: 12px; }
+.zfa .zfa-check input[type=checkbox] { -webkit-appearance: auto; appearance: auto; width: 16px; height: 16px; min-height: 16px; margin: 3px 0 0; border: 0; }
+.zfa-field > .zfa-btn, .zfa-field > button { align-self: flex-start; }
+
+/* M3b: wachtlijst in de agenda */
+.zfa-h2 {
+	margin: 28px 0 10px;
+	font-size: 18px;
+}
+.zfa-wl-offered { background: #fff3d6; color: #7a5300; }
+.zfa-wl-booked { background: #dff3ea; color: #0b5c45; }
+.zfa-wl-missed { background: #f3e3e3; color: #8a2b2b; }
+/* Wachtlijst: vastgehouden plaats, uitvalvoorstel, uitleg-controle. */
+.zfa-st-held { background: #fff3d6; color: #7a5300; }
+.zfa-cover .zfa-affected { padding: 14px 0; }
+.zfa-cover textarea { width: 100%; max-width: 640px; font: inherit; }
+.zfa-review { margin: 12px 0 16px; padding: 14px 16px; border: 2px solid #0e7c66; border-radius: 12px; background: #f4fbf8; }
+.zfa-review h3 { margin: 0 0 8px; font-size: 15px; }
+.zfa-mail { max-width: 640px; padding: 10px 14px; border: 1px solid #e3e8e6; border-radius: 10px; background: #fff; }
+.zfa-why summary { cursor: pointer; font-weight: 650; }
+.zfa-why .zfa-row { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); align-items: end; margin-top: 10px; }
+.zfa-reasons { margin: 8px 0 0 18px; list-style: disc; }
+.zfa-reasons li { margin: 4px 0; }
+.zfa .zfa-check input[type=radio] { -webkit-appearance: auto; appearance: auto; width: 16px; height: 16px; min-height: 16px; margin: 3px 0 0; padding: 0; border: 0; border-radius: 50%; max-width: none; }
+
+/* Vandaag te doen (M6). Gsm-eerst: kaarten stapelen, knoppen lopen door. Niet leunen op de beheer-CSS van WordPress. */
+.zfa-today *, .zfa-dtasks *, .zfa-auto * { box-sizing: border-box; }
+.zfa-today input, .zfa-today select, .zfa-today textarea, .zfa-today button,
+.zfa-dtasks input, .zfa-dtasks select, .zfa-dtasks textarea, .zfa-dtasks button { font-family: inherit; font-size: 14px; }
+.zfa-tabs { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--zfa-line); }
+.zfa-tabs a { padding: 6px 14px; border-radius: 999px; color: var(--zfa-ink); text-decoration: none; font-weight: 600; }
+.zfa-tabs a.is-on { background: #fff; box-shadow: var(--zfa-shadow); }
+.zfa-tgroup { margin: 0 0 22px; }
+.zfa-tgroup > h2, .zfa-fold > summary { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 650; margin: 0 0 10px; }
+.zfa-tgroup-late > h2 { color: #b4232a; }
+.zfa-fold > summary { cursor: pointer; list-style: none; }
+.zfa-fold > summary::-webkit-details-marker { display: none; }
+.zfa-fold > summary::before { content: '›'; display: inline-block; width: 1em; transition: transform .15s; }
+.zfa-fold[open] > summary::before { transform: rotate(90deg); }
+.zfa-count { display: inline-block; min-width: 22px; padding: 1px 8px; border-radius: 999px; background: var(--zfa-line); color: var(--zfa-ink); font-size: 12px; text-align: center; }
+.zfa-task { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px 20px; align-items: start; margin: 0 0 10px; padding: 14px 16px 14px 18px; background: var(--zfa-card); border: 1px solid var(--zfa-line); border-left: 4px solid var(--zfa-line); border-radius: 14px; box-shadow: var(--zfa-shadow); }
+.zfa-prio-1 { border-left-color: #c0392b; }
+.zfa-prio-2 { border-left-color: #d68a00; }
+.zfa-prio-3 { border-left-color: var(--zfa-acc); }
+.zfa-task h3 { margin: 0 0 4px; font-size: 15px; font-weight: 650; line-height: 1.35; }
+.zfa-task-meta { display: flex; flex-wrap: wrap; gap: 2px 12px; margin: 0 0 6px; color: var(--zfa-mute); font-size: 13px; }
+.zfa-task-meta a { color: var(--zfa-acc); font-weight: 600; text-decoration: none; }
+.zfa-late { color: #b4232a; font-weight: 600; }
+.zfa-task-why { margin: 0; color: var(--zfa-ink); }
+.zfa-task-do { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 8px; max-width: 420px; }
+.zfa-inline { display: inline-flex; gap: 6px; align-items: center; margin: 0; }
+.zfa-inline select { min-height: 36px; padding: 0 8px; border: 1px solid var(--zfa-line); border-radius: 10px; background: #fff; }
+.zfa-task .zfa-btn { min-height: 36px; }
+.zfa-ignore { width: 100%; text-align: right; }
+.zfa-ignore > summary { cursor: pointer; color: var(--zfa-mute); font-weight: 600; }
+.zfa-ignore form { margin-top: 8px; text-align: left; }
+.zfa-ignore textarea { width: 100%; }
+.zfa-preview { margin-top: 8px; }
+.zfa-preview > summary { cursor: pointer; color: var(--zfa-acc); font-weight: 600; }
+.zfa-mailbody { margin-top: 6px; padding: 12px 14px; border: 1px dashed var(--zfa-line); border-radius: 10px; background: var(--zfa-bg); }
+.zfa-mailbody p { margin: 0 0 8px; }
+button.zfa-link { border: 0; background: none; padding: 0; color: var(--zfa-acc); font-weight: 600; cursor: pointer; }
+.zfa-addtask { margin-top: 18px; }
+.zfa-addtask > summary { cursor: pointer; font-weight: 650; }
+.zfa-addtask[open] > summary { margin-bottom: 12px; }
+.zfa-addtask .zfa-field input, .zfa-addtask .zfa-field textarea { width: 100%; max-width: 560px; }
+.zfa-dtasks .zfa-task { box-shadow: none; }
+.zfa-close { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--zfa-line); }
+.zfa-close h3 { margin: 0 0 6px; font-size: 14px; }
+.zfa-auto { margin: 0 0 12px; padding: 12px 14px; border: 1px solid var(--zfa-line); border-radius: 12px; }
+.zfa-auto .zfa-meta { margin: 2px 0 10px; }
+@media (max-width: 782px) {
+	.zfa-task { grid-template-columns: 1fr; padding: 12px 12px 12px 14px; }
+	.zfa-task-do { justify-content: flex-start; max-width: none; }
+	.zfa-ignore { text-align: left; }
+	.zfa-tabs { margin-top: 10px; }
+}
+
+/* Facturatie (M7a). */
+.zfa-billing *, .zfa-billcard * { box-sizing: border-box; }
+.zfa-num-r { text-align: right; white-space: nowrap; }
+.zfa-bill-open, .zfa-bill-over { background: #fbeaea; color: #b4232a; }
+.zfa-bill-partial, .zfa-bill-postponed { background: #fff4e0; color: #8a5300; }
+.zfa-bill-done { background: #e3f4ef; color: #0e7c66; }
+.zfa-bill-skipped, .zfa-bill-none { background: #eceff1; color: #37474f; }
+.zfa-billcard h3 { margin: 16px 0 8px; font-size: 14px; }
+.zfa-billcard .zfa-field input, .zfa-billcard .zfa-field select, .zfa-billcard .zfa-field textarea { width: 100%; max-width: 360px; font-family: inherit; }
+.zfa-snooze-date input[type="date"] { width: 100%; max-width: 260px; }
+
+/* Betaalverzoeken (M7b) */
+.zfa-prlist { list-style: none; margin: 8px 0 12px; padding: 0; }
+.zfa-pr { border-top: 1px solid var(--zfa-line, #e3e7e5); padding: 12px 0; }
+.zfa-pr:first-child { border-top: 0; }
+.zfa-pr-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.zfa-pr-amount { margin-left: auto; font-weight: 700; }
+.zfa-pr-paid { background: #dff3ea; color: #0b5e4c; }
+.zfa-pr-cancelled { background: #f1f1f1; color: #6b6b6b; text-decoration: line-through; }
+.zfa-pr-do { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px 16px; margin-top: 8px; }
+.zfa-pr-do .zfa-ignore { width: auto; flex: 1 1 220px; }
+.zfa-copy { display: flex; flex-direction: column; gap: 4px; flex: 1 1 260px; min-width: 0; font-size: 12px; color: var(--zfa-mute, #5b6664); }
+.zfa-copy input { box-sizing: border-box; width: 100%; font: inherit; font-size: 13px; padding: 6px 8px; }
+.zfa-pr-wait { font-size: 13px; color: var(--zfa-mute, #5b6664); }
+/* M8: klantomgeving, servicekaarten en onderhoud in het dossier. */
+.zfa-h3 { margin: 18px 0 4px; font-size: 14px; }
+.zfa-cpcard .zfa-h3:first-of-type { margin-top: 6px; }
+.zfa-cardrow { display: grid; grid-template-columns: 72px 1fr; gap: 12px; align-items: start; }
+.zfa-cardqr svg { display: block; width: 72px; height: 72px; }
+.zfa-series-stopped { background: #eef0ef; color: #5b6664; }
+.zfa-series-active { background: #e3f4ef; color: #0b5c45; }
+@media (max-width: 600px) {
+	.zfa-cardrow { grid-template-columns: 56px 1fr; }
+	.zfa-cardqr svg { width: 56px; height: 56px; }
+}
+a.zfa-link { color: var(--zfa-acc); font-weight: 600; text-decoration: none; }
+a.zfa-link:hover { text-decoration: underline; }
+/* Betaald of geannuleerd verzoek: geen knop, wel een onopvallende weg voor geld dat toch binnenkwam (0.14.0). */
+.zfa-pr-receive.is-late > summary { font-size: 13px; font-weight: 400; color: var(--zfa-mute, #5b6664); text-decoration: underline; text-underline-offset: 2px; }
+.zfa-pr-receive.is-late .zfa-meta { max-width: 52ch; }
+/* C4 (0.15.0-b6): Aan de slag en klanten importeren. */
+.zfa-start .zfa-card { margin-bottom: 16px; }
+.zfa-steps { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
+.zfa-steps li { display: flex; align-items: center; gap: 10px; min-height: 36px; }
+.zfa-steps a { color: var(--zfa-ink); text-decoration: none; font-weight: 600; }
+.zfa-steps a:hover { color: var(--zfa-acc); text-decoration: underline; }
+.zfa-steps .is-done a { color: var(--zfa-mute); font-weight: 400; }
+.zfa-stepmark { flex: 0 0 22px; height: 22px; border-radius: 50%; border: 2px solid var(--zfa-line); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; box-sizing: border-box; }
+.zfa-steps .is-done .zfa-stepmark { background: var(--zfa-acc); border-color: var(--zfa-acc); color: #fff; }
+.zfa-imp-file { font-size: 13px; }
+.zfa-imp-file a { color: var(--zfa-acc); }
+.zfa-imp-map select { min-height: 36px; max-width: 100%; border: 1px solid var(--zfa-line); border-radius: 10px; background: #fff; }
+.zfa-imp-ex { color: var(--zfa-mute); font-size: 12px; overflow-wrap: anywhere; }
+.zfa-imp-counts { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.zfa-imp-counts li { display: flex; align-items: center; gap: 6px; }
+.zfa-imp-prev td small, .zfa-imp-res td small { display: block; }
+.zfa-imp-warn { color: #6b5200; }
+.zfa-row-new, .zfa-row-created, .zfa-imp-done { background: var(--zfa-acc-soft); color: var(--zfa-acc); }
+.zfa-row-exists { background: #e7efff; color: #2848a8; }
+.zfa-row-maybe, .zfa-row-dup_file, .zfa-imp-running, .zfa-imp-mapping, .zfa-imp-preview { background: #fff7cc; color: #6b5200; }
+.zfa-row-invalid, .zfa-imp-cancelled, .zfa-imp-expired { background: #fdecec; color: #b3261e; }
+.zfa-row-undone, .zfa-imp-undone { background: #eef0ef; color: #5b6664; }
+.zfa-imp-go { margin-top: 14px; }
+@media (max-width: 782px) {
+	.zfa-imp-prev th:nth-child(5), .zfa-imp-prev td:nth-child(5) { display: none; }
+}
+.zfa-imp-card { overflow-x: auto; }
+.zfa-imp-prev .zfa-pill, .zfa-imp-res .zfa-pill { white-space: normal; }
+@media (max-width: 600px) {
+	.zfa-imp-card { padding: 16px 14px; }
+	.zfa-imp-res th, .zfa-imp-res td, .zfa-imp-prev th, .zfa-imp-prev td { padding-left: 6px; padding-right: 6px; }
+}
+
+/* Statistieken (M9a). */
+.zfa-stats *, .zfa-stats *::before, .zfa-stats *::after { box-sizing: border-box; }
+.zfa-st-nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.zfa-st-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin: 0 0 16px; }
+.zfa-st-card { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.zfa-st-card h2 { margin: 0; }
+.zfa-st-tile { display: flex; flex-direction: column; gap: 2px; }
+.zfa-st-label { color: var(--zfa-mute); font-size: 13px; }
+.zfa-st-big { font-size: 30px; line-height: 1.1; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.zfa-st-prev { color: var(--zfa-mute); font-size: 13px; }
+.zfa-st-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--zfa-line); }
+.zfa-st-list li { position: relative; display: flex; justify-content: space-between; gap: 12px; margin: 0; padding: 8px 0; border-bottom: 1px solid var(--zfa-line); }
+.zfa-st-list li:last-child { border-bottom: 0; }
+.zfa-st-list li span { min-width: 0; overflow-wrap: anywhere; }
+.zfa-st-list li strong { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.zfa-st-staff li { padding-bottom: 12px; }
+.zfa-st-bar { position: absolute; left: 0; bottom: 4px; height: 4px; width: var(--zf-w, 0%); border-radius: 4px; background: var(--zfa-acc); opacity: 0.55; }
+.zfa-st-h { padding: 18px 18px 0; }
+.zfa-st-r { text-align: right !important; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.zfa-st-money { position: relative; }
+.zfa-st-money .zfa-st-bar { left: auto; right: 18px; bottom: 6px; max-width: calc(100% - 36px); }
+.zfa-st-months a { color: var(--zfa-acc); font-weight: 600; text-decoration: none; }
+@media (max-width: 600px) {
+	.zfa-st-grid { grid-template-columns: 1fr; }
+	.zfa-st-big { font-size: 26px; }
+	.zfa-st-months .zfa-table th, .zfa-st-months .zfa-table td { padding: 10px 10px; }
+}
+.zfa-st-months td:first-child { white-space: nowrap; }
+/* 0.15.0-b10: klanten in het beheer (lijst en klantenkaart). */
+.zfa-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.zfa-tag { background: var(--zfa-acc-soft); color: #0b5c45; }
+.zfa-cust-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 16px; align-items: start; }
+.zfa-cust-side, .zfa-cust-main { display: grid; gap: 16px; min-width: 0; }
+.zfa-cust .zfa-field textarea, .zfa-cust .zfa-field input[type="text"], .zfa-cust .zfa-field select { box-sizing: border-box; width: 100%; font: inherit; }
+.zfa-cust .zfa-dl dd { margin: 0; overflow-wrap: anywhere; }
+.zfa-cust .zfa-dl a, .zfa-cust .zfa-timeline a { color: var(--zfa-acc); }
+.zfa-cust h2 .zfa-meta { margin-left: 6px; font-weight: 400; font-size: 12px; }
+.zfa-cust-pad { margin: 0; padding: 0 18px 18px; }
+.zfa-cust-pages { margin-top: 16px; }
+.zfa-cust a.zfa-btn { display: inline-flex; align-items: center; text-decoration: none; }
+.zfa-cust-link { margin: 12px 0 0; }
+@media (max-width: 1100px) { .zfa-cust-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) {
+	.zfa-cust-opt { display: none; }
+	.zfa-cust .zfa-table th, .zfa-cust .zfa-table td { padding: 12px; }
+	.zfa-cust .zfa-search, .zfa-cust .zfa-search input[type="search"], .zfa-cust .zfa-search select { width: 100%; }
+}
+.zfa-cust [data-zf-section="value"] dt::first-letter { text-transform: uppercase; }
+.zfa-cust [data-zf-section="value"] dd { white-space: nowrap; }
+
+/* C5: marge per opdracht (twee kolommen breed; vier kolommen passen zonder horizontaal schuiven) */
+.zfa-warn-text {
+	color: #8a5a00;
+}
+.zfa-margin .zfa-table th,
+.zfa-margin .zfa-table td {
+	padding: 9px 10px;
+}
+.zfa-margin .zfa-table th[scope="row"] {
+	text-align: left;
+	font-weight: 400;
+	text-transform: none;
+	letter-spacing: 0;
+	color: inherit;
+	font-size: 13px;
+}
+.zfa-margin .zfa-amt {
+	text-align: right;
+	white-space: nowrap;
+	font-variant-numeric: tabular-nums;
+}
+.zfa-margin .zfa-table small {
+	color: var(--zfa-mute);
+}
+
+/* b18: een knop met zfa-sub is een tweede knop, geen ondertitel (zelfde grootte en hoogte als de knop ernaast). */
+.zfa-btn.zfa-sub { margin: 0; font-size: inherit; }
+.zfa-ask > summary { color: var(--zfa-acc); }
+.zfa-ask .zfa-field input[type='text'], .zfa-ask textarea { width: 100%; }
